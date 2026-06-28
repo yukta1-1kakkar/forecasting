@@ -1,0 +1,469 @@
+Geo,Brand,Model,MAPE,Bias %,nRMSE,Stability,Composite Score,Status
+Canada,Biktarvy,ARIMA,31.0035,30.0708,31.7982,12.6237,28.2587,Success
+Canada,Biktarvy,AdaBoost,13.6185,12.8654,15.2589,9.4306,13.2498,Success
+Canada,Biktarvy,Holt Linear,34.8583,34.0922,35.9791,13.0246,31.7102,Success
+Canada,Biktarvy,Holt Winters,46.1284,45.6583,48.4046,16.971,42.2298,Success
+Canada,Biktarvy,LightGBM,12.4628,11.236,15.5754,10.3285,12.6754,Success
+Canada,Biktarvy,Linear Regression,12.6609,11.9015,14.4158,9.3563,12.452,Success
+Canada,Biktarvy,Linear Regression + Quarterly,7.1384,3.5482,7.9454,3.7509,6.114,Success
+Canada,Biktarvy,Piecewise Regression,29.29,28.4959,30.0072,11.2573,26.6056,Success
+Canada,Biktarvy,Prophet,9.69,6.1671,11.4698,7.1732,9.0529,Success
+Canada,Biktarvy,SARIMA,10.5262,-3.2638,13.2193,7.2515,9.2558,Success
+Canada,Biktarvy,Theta,21.1137,20.2717,21.8439,10.1927,19.4897,Success
+Canada,Biktarvy,XGBoost,16.7555,16.0169,18.2125,9.8939,15.9428,Success
+Canada,Descovy,ARIMA,14.7812,-0.5314,16.95,5.5196,11.0842,Success
+Canada,Descovy,AdaBoost,14.842,7.4627,15.7045,7.8159,12.5278,Success
+Canada,Descovy,Holt Linear,9.672,-4.0276,13.9116,7.147,9.2242,Success
+Canada,Descovy,Holt Winters,15.8294,-6.1897,22.5052,12.0262,14.9999,Success
+Canada,Descovy,LightGBM,22.7538,12.708,23.8106,10.5818,19.1831,Success
+Canada,Descovy,Linear Regression,15.8467,9.1226,16.9125,9.366,13.7962,Success
+Canada,Descovy,Linear Regression + Quarterly,14.9836,6.2524,15.3349,5.4075,11.8888,Success
+Canada,Descovy,Piecewise Regression,10.1885,-3.0719,13.7954,6.6752,9.1399,Success
+Canada,Descovy,Prophet,15.365,7.6597,16.0945,7.5412,12.8328,Success
+Canada,Descovy,SARIMA,22.993,5.5444,24.6079,9.6814,17.9102,Success
+Canada,Descovy,Theta,10.8486,-6.0477,15.1152,7.2683,10.418,Success
+Canada,Descovy,XGBoost,13.6937,4.0703,14.9881,7.2714,11.1293,Success
+Canada,Trodelvy,ARIMA,14.6418,6.2572,15.6318,12.1762,12.8425,Success
+Canada,Trodelvy,AdaBoost,13.4224,-1.5192,14.5114,7.6313,10.4453,Success
+Canada,Trodelvy,Holt Linear,17.9078,11.9994,19.1474,14.165,16.4746,Success
+Canada,Trodelvy,Holt Winters,12.969,7.4575,14.6184,11.5117,12.0605,Success
+Canada,Trodelvy,LightGBM,11.4179,-2.375,14.1598,9.1235,9.9506,Success
+Canada,Trodelvy,Linear Regression,13.2542,-4.224,14.9339,7.41,10.9914,Success
+Canada,Trodelvy,Linear Regression + Quarterly,11.4992,-4.8943,13.4221,6.9516,9.9768,Success
+Canada,Trodelvy,Piecewise Regression,14.1009,2.8369,14.6487,9.3088,11.2662,Success
+Canada,Trodelvy,Prophet,12.6022,-3.3824,13.6052,6.0411,10.0248,Success
+Canada,Trodelvy,SARIMA,19.4177,-14.771,23.3662,10.6862,18.1658,Success
+Canada,Trodelvy,Theta,13.7704,-1.161,14.3958,7.4116,10.451,Success
+Canada,Trodelvy,XGBoost,13.9234,1.1486,14.3845,8.3025,10.6406,Success
+China,Biktarvy,ARIMA,39.1859,-19.5436,41.1396,29.8755,34.3493,Success
+China,Biktarvy,AdaBoost,29.2556,9.0978,34.4907,32.9145,27.0817,Success
+China,Biktarvy,Holt Linear,29.3801,6.2207,33.4009,32.6851,26.2492,Success
+China,Biktarvy,Holt Winters,57.3965,-48.1219,68.395,25.6731,53.5327,Success
+China,Biktarvy,LightGBM,42.091,15.8733,43.6891,32.8764,35.8648,Success
+China,Biktarvy,Linear Regression,29.1981,11.4512,34.3825,33.3687,27.5704,Success
+China,Biktarvy,Linear Regression + Quarterly,35.1615,21.8376,34.0224,32.5005,31.8128,Success
+China,Biktarvy,Piecewise Regression,34.3332,24.3602,39.6542,32.6488,33.4162,Success
+China,Biktarvy,Prophet,38.443,30.7528,40.5125,32.8556,36.5842,Success
+China,Biktarvy,SARIMA,36.9321,6.0324,34.4406,31.7082,29.3457,Success
+China,Biktarvy,Theta,33.8379,-12.5648,35.4967,31.7823,29.6896,Success
+China,Biktarvy,XGBoost,29.3974,4.0791,34.9008,32.6131,26.192,Success
+China,Descovy,ARIMA,2.837,2.7832,3.434,2.1482,2.8722,Success
+China,Descovy,AdaBoost,0.8565,0.7925,1.6373,1.4948,1.1347,Success
+China,Descovy,Holt Linear,3.2044,3.1418,3.9188,2.4941,3.2639,Success
+China,Descovy,Holt Winters,5.6327,5.5911,5.7881,1.6834,5.0708,Success
+China,Descovy,LightGBM,2.156,2.152,2.57,1.418,2.148,Success
+China,Descovy,Linear Regression,1.1632,1.0941,1.93,1.6595,1.4155,Success
+China,Descovy,Linear Regression + Quarterly,2.0319,1.6414,2.2842,1.0754,1.8734,Success
+China,Descovy,Piecewise Regression,2.2404,-2.113,2.4058,0.8246,2.0439,Success
+China,Descovy,Prophet,1.7267,1.529,1.8944,0.7839,1.5877,Success
+China,Descovy,SARIMA,7.7983,7.8168,7.9521,1.3427,6.8721,Success
+China,Descovy,Theta,2.8932,2.8389,3.4934,2.1765,2.9249,Success
+China,Descovy,XGBoost,1.2519,0.5221,1.9243,1.5767,1.3227,Success
+China,Trodelvy,ARIMA,82.4761,-83.056,90.1157,22.091,75.4442,Success
+China,Trodelvy,AdaBoost,19.3817,-16.6773,37.2805,14.6626,22.6077,Success
+China,Trodelvy,Holt Linear,86.2163,-86.5437,93.1429,20.0207,78.0841,Success
+China,Trodelvy,Holt Winters,72.4956,-50.5466,68.2356,29.8777,60.6481,Success
+China,Trodelvy,LightGBM,45.602,5.3651,58.1554,30.9049,38.4884,Success
+China,Trodelvy,Linear Regression,14.7822,-8.6282,35.1672,16.2158,18.8627,Success
+China,Trodelvy,Linear Regression + Quarterly,35.6055,20.7009,38.4102,23.1705,31.4605,Success
+China,Trodelvy,Piecewise Regression,46.0812,25.3272,43.8859,7.5947,35.6086,Success
+China,Trodelvy,Prophet,34.502,24.5025,39.6418,34.2499,33.7492,Success
+China,Trodelvy,SARIMA,43.3755,42.4741,99.6903,27.6858,54.9205,Success
+China,Trodelvy,Theta,21.0936,-27.0422,43.9012,17.3324,27.421,Success
+China,Trodelvy,XGBoost,22.4852,-22.6063,40.2542,15.0733,25.8399,Success
+France,Biktarvy,ARIMA,5.4498,-3.9498,6.412,3.0681,5.0331,Success
+France,Biktarvy,AdaBoost,5.2719,-3.9921,5.9048,2.3186,4.7312,Success
+France,Biktarvy,Holt Linear,3.8004,-1.2843,4.5411,2.5534,3.2953,Success
+France,Biktarvy,Holt Winters,5.3251,-5.4397,7.4162,4.8556,5.8004,Success
+France,Biktarvy,LightGBM,4.9417,-5.0649,7.0138,4.6825,5.4455,Success
+France,Biktarvy,Linear Regression,5.7591,-4.6823,6.4105,2.3968,5.2022,Success
+France,Biktarvy,Linear Regression + Quarterly,6.2453,-6.4282,8.0007,4.5238,6.4625,Success
+France,Biktarvy,Piecewise Regression,3.6811,1.4713,4.6955,3.2861,3.4335,Success
+France,Biktarvy,Prophet,5.2741,-5.4185,7.1057,4.407,5.6308,Success
+France,Biktarvy,SARIMA,7.0222,-7.1538,8.324,4.0834,6.9331,Success
+France,Biktarvy,Theta,6.3754,-5.6267,7.1399,2.7281,5.8697,Success
+France,Biktarvy,XGBoost,4.5528,-2.8394,5.199,2.3456,4.0406,Success
+France,Trodelvy,ARIMA,5.6155,-0.1877,6.1234,2.9362,4.255,Success
+France,Trodelvy,AdaBoost,5.0194,-0.9146,5.5361,2.6839,3.9773,Success
+France,Trodelvy,Holt Linear,4.7609,0.4191,5.4615,3.255,3.8418,Success
+France,Trodelvy,Holt Winters,3.8984,-3.2449,5.093,3.0055,3.9324,Success
+France,Trodelvy,LightGBM,3.6596,0.9703,4.0052,1.9181,2.9469,Success
+France,Trodelvy,Linear Regression,5.0107,-0.4327,5.5247,2.7807,3.8891,Success
+France,Trodelvy,Linear Regression + Quarterly,4.5475,1.5662,5.7489,4.2425,4.2058,Success
+France,Trodelvy,Piecewise Regression,4.7601,2.3444,6.0847,4.4881,4.5673,Success
+France,Trodelvy,Prophet,5.203,3.0974,6.383,4.477,4.968,Success
+France,Trodelvy,SARIMA,4.6183,-4.6533,6.2284,4.019,4.938,Success
+France,Trodelvy,Theta,5.9653,-4.1728,6.8511,3.0306,5.388,Success
+France,Trodelvy,XGBoost,4.8838,0.2766,5.5525,3.1876,3.8751,Success
+Germany,Biktarvy,ARIMA,6.9644,6.7614,7.9421,4.6828,6.826,Success
+Germany,Biktarvy,AdaBoost,6.219,6.1263,6.7279,2.9989,5.8447,Success
+Germany,Biktarvy,Holt Linear,8.6163,8.5062,8.9542,3.1484,7.8585,Success
+Germany,Biktarvy,Holt Winters,12.5486,12.2364,14.5686,8.8989,12.4437,Success
+Germany,Biktarvy,LightGBM,7.1619,5.1518,10.9446,9.4601,8.0503,Success
+Germany,Biktarvy,Linear Regression,3.6953,3.4131,4.7624,3.4859,3.8742,Success
+Germany,Biktarvy,Linear Regression + Quarterly,5.302,-0.0915,6.5727,4.3348,4.4325,Success
+Germany,Biktarvy,Piecewise Regression,20.4107,20.3774,20.7159,3.7212,17.9769,Success
+Germany,Biktarvy,Prophet,7.617,4.5442,9.5804,6.7189,7.3586,Success
+Germany,Biktarvy,SARIMA,10.086,-5.1311,10.8524,4.5427,8.4551,Success
+Germany,Biktarvy,Theta,3.3331,2.4567,4.5662,3.6079,3.5073,Success
+Germany,Biktarvy,XGBoost,8.0396,7.9207,8.4142,3.2084,7.3848,Success
+Germany,Descovy,ARIMA,7.5811,-3.9488,9.3582,4.964,6.9064,Success
+Germany,Descovy,AdaBoost,10.8585,-11.0606,13.2535,6.4213,10.8321,Success
+Germany,Descovy,Holt Linear,6.1801,2.8571,7.2874,4.7657,5.5802,Success
+Germany,Descovy,Holt Winters,14.3593,-5.1913,16.445,7.4349,12.0085,Success
+Germany,Descovy,LightGBM,22.114,-21.7021,25.5131,10.9771,21.2109,Success
+Germany,Descovy,Linear Regression,13.4378,-13.8594,16.2253,7.7569,13.3669,Success
+Germany,Descovy,Linear Regression + Quarterly,25.3056,-25.5459,26.9583,7.4785,23.0928,Success
+Germany,Descovy,Piecewise Regression,10.1222,9.6698,11.5378,7.1361,9.9377,Success
+Germany,Descovy,Prophet,24.8967,-25.3972,29.912,14.299,24.661,Success
+Germany,Descovy,SARIMA,15.975,-5.0353,19.4408,9.9742,13.7534,Success
+Germany,Descovy,Theta,5.8144,0.7616,7.2263,4.7178,4.9923,Success
+Germany,Descovy,XGBoost,8.3721,-6.7961,10.7645,5.9363,8.2896,Success
+Germany,Trodelvy,ARIMA,17.8577,6.6935,17.9387,9.256,14.3549,Success
+Germany,Trodelvy,AdaBoost,15.5188,1.2366,16.9531,8.2029,11.9236,Success
+Germany,Trodelvy,Holt Linear,21.0323,10.7624,21.1349,12.5285,17.7284,Success
+Germany,Trodelvy,Holt Winters,16.9755,7.6386,19.245,13.4636,15.1487,Success
+Germany,Trodelvy,LightGBM,12.2133,0.124,17.0414,12.0177,10.9731,Success
+Germany,Trodelvy,Linear Regression,15.048,0.6203,16.7068,8.0592,11.5288,Success
+Germany,Trodelvy,Linear Regression + Quarterly,13.6841,-6.9749,18.2374,9.3176,12.8256,Success
+Germany,Trodelvy,Piecewise Regression,19.7118,8.8183,19.7225,10.978,16.2257,Success
+Germany,Trodelvy,Prophet,13.4776,-3.8481,18.2159,9.6687,12.1649,Success
+Germany,Trodelvy,SARIMA,14.5373,-5.6636,19.1991,10.9144,13.3846,Success
+Germany,Trodelvy,Theta,16.3039,3.4799,16.9248,8.0027,12.6491,Success
+Germany,Trodelvy,XGBoost,16.6092,3.4886,17.2793,8.3357,12.9116,Success
+Italy,Biktarvy,ARIMA,11.4463,-4.5866,12.6544,7.1983,9.7392,Success
+Italy,Biktarvy,AdaBoost,11.1362,-6.3096,11.6598,4.2577,9.27,Success
+Italy,Biktarvy,Holt Linear,9.1199,-2.9741,10.2163,6.4712,7.7675,Success
+Italy,Biktarvy,Holt Winters,17.3028,-17.2411,19.3163,8.1362,16.4188,Success
+Italy,Biktarvy,LightGBM,7.9843,-4.5599,9.8519,5.5387,7.3995,Success
+Italy,Biktarvy,Linear Regression,8.6777,-3.7728,9.7655,5.4687,7.4873,Success
+Italy,Biktarvy,Linear Regression + Quarterly,6.9365,3.9139,7.6496,5.1476,6.242,Success
+Italy,Biktarvy,Piecewise Regression,7.3213,1.5842,8.829,7.1796,6.5296,Success
+Italy,Biktarvy,Prophet,8.6476,2.4638,10.2021,8.5433,7.7838,Success
+Italy,Biktarvy,SARIMA,11.2638,-8.6371,12.4224,6.9073,10.3746,Success
+Italy,Biktarvy,Theta,12.2035,-9.0642,12.9829,3.3275,10.4391,Success
+Italy,Biktarvy,XGBoost,9.3435,-4.2554,10.2227,5.2829,7.9366,Success
+Italy,Descovy,ARIMA,15.8125,-10.2363,23.2635,10.9562,15.8316,Success
+Italy,Descovy,AdaBoost,19.2717,-16.9907,26.9165,10.3402,19.387,Success
+Italy,Descovy,Holt Linear,17.4518,-15.1394,25.8398,11.1949,18.1478,Success
+Italy,Descovy,Holt Winters,15.9995,-13.9337,17.5537,13.6284,15.6192,Success
+Italy,Descovy,LightGBM,19.9158,-18.8108,21.5312,13.8426,19.1877,Success
+Italy,Descovy,Linear Regression,16.2885,-14.199,25.3849,11.8825,17.4838,Success
+Italy,Descovy,Linear Regression + Quarterly,11.0765,1.2682,14.3549,6.0761,9.1844,Success
+Italy,Descovy,Piecewise Regression,17.0491,-2.5653,21.567,9.0428,14.0809,Success
+Italy,Descovy,Prophet,16.2898,-3.0391,20.6039,11.6374,14.0203,Success
+Italy,Descovy,SARIMA,14.8576,10.2679,19.572,14.6846,15.0923,Success
+Italy,Descovy,Theta,17.4164,-1.1659,21.5414,9.3587,13.9889,Success
+Italy,Descovy,XGBoost,16.6621,-13.4469,24.8592,11.3365,17.2695,Success
+Italy,Trodelvy,ARIMA,8.202,5.5942,9.6386,6.1918,7.7381,Success
+Italy,Trodelvy,AdaBoost,7.3038,3.3918,9.1247,6.1774,6.8076,Success
+Italy,Trodelvy,Holt Linear,8.7863,6.1141,10.177,6.3579,8.2353,Success
+Italy,Trodelvy,Holt Winters,17.5618,-18.0597,20.857,9.5272,17.28,Success
+Italy,Trodelvy,LightGBM,13.9034,1.3191,17.8016,11.0138,11.9277,Success
+Italy,Trodelvy,Linear Regression,7.2469,3.3023,9.0551,6.125,6.7417,Success
+Italy,Trodelvy,Linear Regression + Quarterly,11.4006,4.3049,14.2145,9.0927,10.3388,Success
+Italy,Trodelvy,Piecewise Regression,29.8214,29.0887,31.5319,13.7038,27.6849,Success
+Italy,Trodelvy,Prophet,10.9248,5.6019,14.8859,11.2241,10.8954,Success
+Italy,Trodelvy,SARIMA,30.957,-24.0343,34.75,14.3863,28.0351,Success
+Italy,Trodelvy,Theta,6.7845,1.692,7.5786,3.9779,5.5436,Success
+Italy,Trodelvy,XGBoost,8.9358,7.8301,10.5046,6.8725,8.7974,Success
+Japan,Biktarvy,ARIMA,18.5573,-3.3541,20.9485,6.7466,14.3429,Success
+Japan,Biktarvy,AdaBoost,19.4873,-0.2422,21.0705,8.4809,14.3831,Success
+Japan,Biktarvy,Holt Linear,19.0535,-2.39,21.1562,7.4956,14.5128,Success
+Japan,Biktarvy,Holt Winters,11.0228,-12.4434,15.7567,7.5031,11.9624,Success
+Japan,Biktarvy,LightGBM,10.8029,2.7798,11.585,6.9155,8.8107,Success
+Japan,Biktarvy,Linear Regression,19.7676,0.9315,21.2719,9.2709,14.8019,Success
+Japan,Biktarvy,Linear Regression + Quarterly,17.3249,-3.6078,19.1241,5.6392,13.2785,Success
+Japan,Biktarvy,Piecewise Regression,19.3088,-1.2947,21.1991,7.9622,14.4766,Success
+Japan,Biktarvy,Prophet,18.0147,-0.6387,20.8707,9.3619,13.9556,Success
+Japan,Biktarvy,SARIMA,10.4325,-6.2323,13.4203,4.895,9.5088,Success
+Japan,Biktarvy,Theta,18.1631,-7.0407,22.2157,7.5434,15.3588,Success
+Japan,Biktarvy,XGBoost,19.4168,-0.6731,21.1246,8.2547,14.4207,Success
+Japan,Descovy,ARIMA,18.6866,-7.2102,22.9097,8.0968,15.8586,Success
+Japan,Descovy,AdaBoost,20.05,-4.2202,23.2588,9.808,16.15,Success
+Japan,Descovy,Holt Linear,19.6352,-6.3321,23.8276,9.4498,16.4949,Success
+Japan,Descovy,Holt Winters,13.0317,-13.5868,16.172,5.8983,12.8578,Success
+Japan,Descovy,LightGBM,6.1229,0.2543,7.695,4.8626,5.1532,Success
+Japan,Descovy,Linear Regression,20.4818,-2.4345,23.1924,9.9255,15.9665,Success
+Japan,Descovy,Linear Regression + Quarterly,16.5861,-10.6207,21.4507,8.0048,15.322,Success
+Japan,Descovy,Piecewise Regression,19.6271,-6.3414,23.8094,9.4958,16.4958,Success
+Japan,Descovy,Prophet,16.9689,-5.9068,23.0514,9.841,15.2079,Success
+Japan,Descovy,SARIMA,11.2659,9.0319,11.6794,9.7292,10.692,Success
+Japan,Descovy,Theta,19.6079,-6.7981,24.2454,9.1147,16.6313,Success
+Japan,Descovy,XGBoost,19.9535,-4.8306,23.479,9.472,16.2381,Success
+Puerto Rico,Biktarvy,ARIMA,37.4975,-38.5912,40.9202,8.9163,34.2847,Success
+Puerto Rico,Biktarvy,AdaBoost,29.5345,-30.779,33.705,9.7071,27.8519,Success
+Puerto Rico,Biktarvy,Holt Linear,44.1042,-45.0142,46.8121,7.0942,39.4117,Success
+Puerto Rico,Biktarvy,Holt Winters,59.7876,-59.2985,60.2354,10.126,52.3525,Success
+Puerto Rico,Biktarvy,LightGBM,27.0599,-27.5393,29.4732,9.1274,25.0692,Success
+Puerto Rico,Biktarvy,Linear Regression,26.8629,-28.2494,31.8905,11.0107,26.0193,Success
+Puerto Rico,Biktarvy,Linear Regression + Quarterly,36.0742,-36.7974,38.5949,8.4904,32.7114,Success
+Puerto Rico,Biktarvy,Piecewise Regression,40.2235,-41.2535,43.3617,8.0118,36.3823,Success
+Puerto Rico,Biktarvy,Prophet,36.4845,-37.5049,39.8671,9.2922,33.4554,Success
+Puerto Rico,Biktarvy,SARIMA,44.3655,-44.6595,46.7553,13.0837,40.3295,Success
+Puerto Rico,Biktarvy,Theta,44.1363,-45.1472,47.2105,7.9208,39.6747,Success
+Puerto Rico,Biktarvy,XGBoost,32.5066,-33.7247,36.5028,9.5389,30.3041,Success
+Puerto Rico,Descovy,ARIMA,42.0409,-43.6674,46.437,10.5691,38.7445,Success
+Puerto Rico,Descovy,AdaBoost,36.3365,-38.0056,40.8653,11.5398,34.083,Success
+Puerto Rico,Descovy,Holt Linear,51.5894,-52.8316,54.9208,8.9646,46.277,Success
+Puerto Rico,Descovy,Holt Winters,62.541,-52.857,64.6039,18.3684,54.494,Success
+Puerto Rico,Descovy,LightGBM,44.9072,-29.4606,46.5135,6.8278,36.5076,Success
+Puerto Rico,Descovy,Linear Regression,31.9175,-33.7899,37.1606,12.2666,30.6551,Success
+Puerto Rico,Descovy,Linear Regression + Quarterly,54.3878,-55.0573,58.7036,15.6782,49.7942,Success
+Puerto Rico,Descovy,Piecewise Regression,64.6439,-65.4503,67.1765,8.178,56.9684,Success
+Puerto Rico,Descovy,Prophet,49.7702,-50.4834,53.0147,12.137,45.079,Success
+Puerto Rico,Descovy,SARIMA,46.2379,-29.5617,45.2706,10.1345,37.2453,Success
+Puerto Rico,Descovy,Theta,46.1099,-47.5916,50.0394,9.7082,41.9284,Success
+Puerto Rico,Descovy,XGBoost,40.9029,-42.5122,45.1931,10.6061,37.7528,Success
+Rest of ACE,Biktarvy,ARIMA,32.8017,27.6474,32.2416,14.2432,28.847,Success
+Rest of ACE,Biktarvy,AdaBoost,24.7412,16.6255,23.869,6.6149,20.1811,Success
+Rest of ACE,Biktarvy,Holt Linear,31.5573,26.4045,30.7258,12.4027,27.4457,Success
+Rest of ACE,Biktarvy,Holt Winters,54.1355,51.5693,52.378,14.8187,47.2854,Success
+Rest of ACE,Biktarvy,LightGBM,20.0709,13.0295,20.9091,11.3508,17.5642,Success
+Rest of ACE,Biktarvy,Linear Regression,24.0263,15.114,23.4067,6.2367,19.4205,Success
+Rest of ACE,Biktarvy,Linear Regression + Quarterly,16.7254,6.8212,19.8635,10.4608,14.5894,Success
+Rest of ACE,Biktarvy,Piecewise Regression,20.1281,9.6696,20.949,5.6246,16.0661,Success
+Rest of ACE,Biktarvy,Prophet,14.9293,5.5696,18.0795,10.7788,13.2223,Success
+Rest of ACE,Biktarvy,SARIMA,10.2553,-1.4016,12.1548,5.3337,8.2212,Success
+Rest of ACE,Biktarvy,Theta,30.8644,22.8358,29.6563,10.4792,25.8989,Success
+Rest of ACE,Biktarvy,XGBoost,25.5585,18.8539,24.5748,7.6986,21.2927,Success
+Rest of ACE,Descovy,ARIMA,69.7468,68.5684,69.538,15.8244,61.3706,Success
+Rest of ACE,Descovy,AdaBoost,33.586,32.748,33.8718,10.9022,30.0873,Success
+Rest of ACE,Descovy,Holt Linear,62.2698,61.2373,62.3944,15.1938,55.0331,Success
+Rest of ACE,Descovy,Holt Winters,96.474,100.0,100.0,5.923,84.478,Success
+Rest of ACE,Descovy,LightGBM,32.6769,33.1111,39.9429,21.2285,32.863,Success
+Rest of ACE,Descovy,Linear Regression,29.8801,29.0726,30.1463,10.1986,26.8329,Success
+Rest of ACE,Descovy,Linear Regression + Quarterly,14.067,14.6543,18.1857,9.6049,14.5448,Success
+Rest of ACE,Descovy,Piecewise Regression,76.4943,75.3621,76.838,18.2679,67.6198,Success
+Rest of ACE,Descovy,Prophet,16.2824,16.7749,20.1596,10.5627,16.4922,Success
+Rest of ACE,Descovy,SARIMA,20.8881,19.3744,29.8354,19.4074,22.6001,Success
+Rest of ACE,Descovy,Theta,56.3208,55.35,55.9176,12.2588,49.4166,Success
+Rest of ACE,Descovy,XGBoost,41.6763,40.7775,42.1226,12.8136,37.2787,Success
+Rest of ACE,Trodelvy,ARIMA,9.8082,3.3597,11.6028,8.1704,8.7215,Success
+Rest of ACE,Trodelvy,AdaBoost,10.0527,4.1103,11.933,8.7262,9.1353,Success
+Rest of ACE,Trodelvy,Holt Linear,11.4702,7.71,13.567,10.4493,11.0892,Success
+Rest of ACE,Trodelvy,Holt Winters,11.274,4.8626,14.0575,11.0528,10.6544,Success
+Rest of ACE,Trodelvy,LightGBM,13.0016,2.3898,14.084,7.9214,10.3878,Success
+Rest of ACE,Trodelvy,Linear Regression,9.9961,3.2578,11.7699,8.1921,8.8213,Success
+Rest of ACE,Trodelvy,Linear Regression + Quarterly,9.5534,1.8048,11.483,7.8211,8.2262,Success
+Rest of ACE,Trodelvy,Piecewise Regression,11.3752,7.4497,13.4245,10.2898,10.9396,Success
+Rest of ACE,Trodelvy,Prophet,9.8133,2.7199,11.7081,8.3814,8.6535,Success
+Rest of ACE,Trodelvy,SARIMA,16.9598,-11.8421,19.5753,7.3081,15.1424,Success
+Rest of ACE,Trodelvy,Theta,9.6367,0.7367,11.6954,7.3558,8.0292,Success
+Rest of ACE,Trodelvy,XGBoost,10.6303,5.3603,12.4287,9.1354,9.8017,Success
+Rest of ICR,Biktarvy,ARIMA,45.2957,20.6787,47.3075,36.0137,39.483,Success
+Rest of ICR,Biktarvy,AdaBoost,43.8536,17.6449,42.0779,33.0773,36.5515,Success
+Rest of ICR,Biktarvy,Holt Linear,54.1876,33.4219,50.7236,33.5441,46.072,Success
+Rest of ICR,Biktarvy,Holt Winters,63.3148,54.2591,59.008,34.521,56.1079,Success
+Rest of ICR,Biktarvy,LightGBM,37.7048,15.565,35.4854,31.3165,31.7637,Success
+Rest of ICR,Biktarvy,Linear Regression,41.2133,12.8273,42.1959,34.3295,34.7492,Success
+Rest of ICR,Biktarvy,Linear Regression + Quarterly,50.7859,26.5855,48.7053,42.5772,44.1944,Success
+Rest of ICR,Biktarvy,Piecewise Regression,54.5376,33.9072,50.8141,33.3698,46.3055,Success
+Rest of ICR,Biktarvy,Prophet,50.7927,24.3402,47.2779,39.3812,42.9118,Success
+Rest of ICR,Biktarvy,SARIMA,43.0477,21.2676,47.2931,26.6581,37.2946,Success
+Rest of ICR,Biktarvy,Theta,47.3505,23.2608,46.2876,34.2548,40.3025,Success
+Rest of ICR,Biktarvy,XGBoost,47.6862,23.4364,44.4833,32.506,39.7585,Success
+Rest of ICR,Descovy,ARIMA,38.8309,31.2993,67.9769,43.8741,45.3676,Success
+Rest of ICR,Descovy,AdaBoost,84.7874,100.0,100.0,20.4052,81.9757,Success
+Rest of ICR,Descovy,Holt Linear,41.9551,33.9203,47.8312,41.4415,41.7401,Success
+Rest of ICR,Descovy,Holt Winters,55.7607,-26.7284,65.6222,37.2717,49.6462,Success
+Rest of ICR,Descovy,LightGBM,82.7949,100.0,100.0,31.1413,82.7892,Success
+Rest of ICR,Descovy,Linear Regression,85.9152,100.0,100.0,19.9252,82.3549,Success
+Rest of ICR,Descovy,Linear Regression + Quarterly,100.0,100.0,100.0,0.0,85.0,Success
+Rest of ICR,Descovy,Piecewise Regression,36.5855,9.9871,38.4059,34.3563,31.3865,Success
+Rest of ICR,Descovy,Prophet,100.0,100.0,100.0,0.0,85.0,Success
+Rest of ICR,Descovy,SARIMA,84.4675,100.0,100.0,22.8916,82.2207,Success
+Rest of ICR,Descovy,Theta,35.7892,24.6292,34.9447,31.5999,32.7177,Success
+Rest of ICR,Descovy,XGBoost,72.2973,78.4049,82.335,26.5052,69.1594,Success
+Rest of ICR,Trodelvy,ARIMA,12.339,-3.6364,16.5795,8.5063,11.0837,Success
+Rest of ICR,Trodelvy,AdaBoost,12.3793,-2.6811,16.2539,8.3716,10.8071,Success
+Rest of ICR,Trodelvy,Holt Linear,12.4931,-5.5879,17.2649,8.6339,11.7262,Success
+Rest of ICR,Trodelvy,Holt Winters,13.0021,-4.003,19.1173,10.9736,12.4268,Success
+Rest of ICR,Trodelvy,LightGBM,14.7246,-7.5171,21.3018,12.692,14.6225,Success
+Rest of ICR,Trodelvy,Linear Regression,12.6583,-3.454,16.6064,8.3322,11.1556,Success
+Rest of ICR,Trodelvy,Linear Regression + Quarterly,16.448,-9.2901,20.7345,8.2447,14.8576,Success
+Rest of ICR,Trodelvy,Piecewise Regression,14.2683,-10.5092,19.8182,8.6723,14.0646,Success
+Rest of ICR,Trodelvy,Prophet,15.4013,-11.4198,20.7526,8.8871,14.9657,Success
+Rest of ICR,Trodelvy,SARIMA,25.3571,-22.0172,32.2801,12.6028,24.5067,Success
+Rest of ICR,Trodelvy,Theta,14.0485,-8.1061,18.782,8.1818,13.1634,Success
+Rest of ICR,Trodelvy,XGBoost,12.031,-3.0215,16.1686,8.374,10.7149,Success
+Spain,Biktarvy,ARIMA,6.267,-0.401,7.8547,5.5115,5.3774,Success
+Spain,Biktarvy,AdaBoost,4.0285,0.1195,5.1162,3.6977,3.469,Success
+Spain,Biktarvy,Holt Linear,4.0116,1.5131,5.2267,4.0367,3.8194,Success
+Spain,Biktarvy,Holt Winters,8.6538,-8.6999,10.6804,5.9433,8.7631,Success
+Spain,Biktarvy,LightGBM,5.036,0.8023,6.2223,3.3589,4.2343,Success
+Spain,Biktarvy,Linear Regression,3.8562,1.0998,4.9416,3.6823,3.5502,Success
+Spain,Biktarvy,Linear Regression + Quarterly,3.8826,1.8814,4.6569,3.216,3.5759,Success
+Spain,Biktarvy,Piecewise Regression,5.3936,4.9844,6.7706,4.8939,5.5811,Success
+Spain,Biktarvy,Prophet,4.6139,1.5588,5.5079,3.6553,4.0826,Success
+Spain,Biktarvy,SARIMA,7.074,-3.1686,7.68,2.6934,5.7873,Success
+Spain,Biktarvy,Theta,6.0366,-4.1619,6.5223,2.1863,5.2056,Success
+Spain,Biktarvy,XGBoost,4.1602,1.9541,5.2138,3.8607,3.9375,Success
+Spain,Descovy,ARIMA,14.7062,-15.2471,18.4315,9.1893,14.9181,Success
+Spain,Descovy,AdaBoost,8.8493,-9.3095,11.9113,6.3817,9.3367,Success
+Spain,Descovy,Holt Linear,11.0836,-11.4929,13.8357,6.8278,11.2151,Success
+Spain,Descovy,Holt Winters,18.9996,-18.8232,19.8615,6.5975,17.3195,Success
+Spain,Descovy,LightGBM,9.924,-9.893,11.1956,5.3233,9.5456,Success
+Spain,Descovy,Linear Regression,8.9019,-9.3611,11.9517,6.3828,9.3783,Success
+Spain,Descovy,Linear Regression + Quarterly,9.5267,-9.0696,11.4448,4.8553,9.2141,Success
+Spain,Descovy,Piecewise Regression,5.4467,-4.0995,8.5361,5.2986,5.9274,Success
+Spain,Descovy,Prophet,8.0699,-7.7909,10.4522,5.4845,8.2219,Success
+Spain,Descovy,SARIMA,8.1407,1.3434,9.1199,4.2809,6.4471,Success
+Spain,Descovy,Theta,9.4795,-9.9568,12.4736,6.2905,9.8451,Success
+Spain,Descovy,XGBoost,7.8337,-7.8195,10.7946,5.972,8.2918,Success
+Spain,Trodelvy,ARIMA,10.937,10.3858,13.0671,8.677,11.0203,Success
+Spain,Trodelvy,AdaBoost,11.7206,11.213,13.2366,7.8604,11.4191,Success
+Spain,Trodelvy,Holt Linear,15.0271,14.448,16.6392,9.207,14.4413,Success
+Spain,Trodelvy,Holt Winters,6.6661,-3.6858,7.9253,3.8621,5.9643,Success
+Spain,Trodelvy,LightGBM,17.3944,16.8757,19.3884,10.3982,16.7397,Success
+Spain,Trodelvy,Linear Regression,14.4963,13.9181,16.1978,9.2037,14.0121,Success
+Spain,Trodelvy,Linear Regression + Quarterly,18.5939,17.872,21.0713,12.1631,18.1042,Success
+Spain,Trodelvy,Piecewise Regression,6.3307,2.3114,6.8319,3.5331,5.2325,Success
+Spain,Trodelvy,Prophet,21.2872,20.5878,23.322,12.1237,20.2815,Success
+Spain,Trodelvy,SARIMA,9.6848,4.5916,13.5989,10.1649,9.7167,Success
+Spain,Trodelvy,Theta,7.511,4.6559,8.6609,5.3975,6.9104,Success
+Spain,Trodelvy,XGBoost,11.4713,10.9491,13.1835,8.1313,11.2939,Success
+UK,Biktarvy,ARIMA,9.086,5.0744,10.2206,5.5523,8.0373,Success
+UK,Biktarvy,AdaBoost,6.6062,2.4161,8.2823,5.257,5.9848,Success
+UK,Biktarvy,Holt Linear,7.572,3.2508,9.1941,5.6151,6.8197,Success
+UK,Biktarvy,Holt Winters,9.7479,1.8328,13.2036,8.9583,8.9104,Success
+UK,Biktarvy,LightGBM,10.7024,5.6525,13.6004,9.4567,10.2301,Success
+UK,Biktarvy,Linear Regression,8.5576,4.5598,9.8259,5.5756,7.6278,Success
+UK,Biktarvy,Linear Regression + Quarterly,9.2813,5.1264,10.2812,5.2037,8.0887,Success
+UK,Biktarvy,Piecewise Regression,6.3598,-2.4707,8.2064,4.2785,5.7314,Success
+UK,Biktarvy,Prophet,10.3345,6.8606,11.6086,6.4094,9.3695,Success
+UK,Biktarvy,SARIMA,13.1294,-2.6364,15.3247,7.0635,10.6698,Success
+UK,Biktarvy,Theta,6.2947,0.5563,8.1999,5.0484,5.4363,Success
+UK,Biktarvy,XGBoost,7.3389,2.5663,9.0319,5.498,6.5315,Success
+UK,Descovy,ARIMA,12.6953,12.0845,14.2664,8.1731,12.2876,Success
+UK,Descovy,AdaBoost,8.2648,5.9487,9.1932,5.0596,7.5529,Success
+UK,Descovy,Holt Linear,10.7152,9.7606,11.9212,6.6828,10.2209,Success
+UK,Descovy,Holt Winters,12.1067,11.5744,14.1863,8.9814,12.0513,Success
+UK,Descovy,LightGBM,7.7934,4.5949,9.2018,5.8343,7.2119,Success
+UK,Descovy,Linear Regression,8.238,5.75,9.0914,4.8748,7.4493,Success
+UK,Descovy,Linear Regression + Quarterly,8.1489,2.3437,9.6835,5.6322,6.994,Success
+UK,Descovy,Piecewise Regression,11.761,11.2358,13.1585,7.4381,11.3569,Success
+UK,Descovy,Prophet,8.534,3.9785,10.628,6.9476,7.9085,Success
+UK,Descovy,SARIMA,9.3379,3.4181,9.4271,2.35,7.1281,Success
+UK,Descovy,Theta,9.8859,8.4368,10.9716,6.1024,9.3,Success
+UK,Descovy,XGBoost,9.494,7.9499,10.5382,5.8712,8.9028,Success
+UK,Trodelvy,ARIMA,7.2609,-1.7674,8.928,5.5774,6.3265,Success
+UK,Trodelvy,AdaBoost,6.9602,-4.7455,7.7383,2.9501,6.1103,Success
+UK,Trodelvy,Holt Linear,6.5872,-4.9665,7.6844,3.3817,6.0566,Success
+UK,Trodelvy,Holt Winters,10.4079,-8.9172,13.0303,6.9298,10.2437,Success
+UK,Trodelvy,LightGBM,7.3003,-2.7154,8.7804,4.636,6.3537,Success
+UK,Trodelvy,Linear Regression,5.6194,-3.2196,6.6785,3.3509,5.0639,Success
+UK,Trodelvy,Linear Regression + Quarterly,10.0919,-5.8893,10.6023,3.2906,8.3588,Success
+UK,Trodelvy,Piecewise Regression,7.6761,-6.2789,8.6679,3.2639,6.9828,Success
+UK,Trodelvy,Prophet,7.3185,-3.4698,8.5437,4.6117,6.449,Success
+UK,Trodelvy,SARIMA,9.9416,-9.9311,15.3431,10.368,11.3538,Success
+UK,Trodelvy,Theta,8.802,-8.0379,10.0234,3.869,8.2146,Success
+UK,Trodelvy,XGBoost,6.0561,-4.2079,7.2025,3.4546,5.5828,Success
+US,Biktarvy,ARIMA,15.4298,11.2348,15.9125,7.5473,13.5291,Success
+US,Biktarvy,AdaBoost,14.0517,8.735,14.6867,6.6914,12.0431,Success
+US,Biktarvy,Holt Linear,18.8313,14.3615,19.088,8.0968,16.3914,Success
+US,Biktarvy,Holt Winters,11.1669,8.4949,11.8457,5.3816,9.9344,Success
+US,Biktarvy,LightGBM,10.3575,7.3756,10.8022,4.4635,8.9882,Success
+US,Biktarvy,Linear Regression,14.3136,8.9875,14.9067,6.6961,12.254,Success
+US,Biktarvy,Linear Regression + Quarterly,5.7948,0.6842,6.8243,3.8452,4.7376,Success
+US,Biktarvy,Piecewise Regression,18.9798,14.5265,19.2355,8.154,16.5292,Success
+US,Biktarvy,Prophet,8.0099,1.6233,9.2831,4.6471,6.5465,Success
+US,Biktarvy,SARIMA,5.274,-2.0858,7.6789,4.2439,5.0831,Success
+US,Biktarvy,Theta,12.8574,7.4004,13.7419,6.6367,11.054,Success
+US,Biktarvy,XGBoost,15.7622,10.7067,16.1601,6.9895,13.5347,Success
+US,Descovy,ARIMA,8.9164,-0.0665,9.716,3.9039,6.5945,Success
+US,Descovy,AdaBoost,10.1178,3.1037,11.2166,6.0129,8.3739,Success
+US,Descovy,Holt Linear,9.5076,0.6203,10.6056,5.1596,7.3524,Success
+US,Descovy,Holt Winters,9.2655,-8.321,11.626,5.825,9.1506,Success
+US,Descovy,LightGBM,8.6984,3.8431,10.0469,6.3271,7.7088,Success
+US,Descovy,Linear Regression,10.51,3.8502,11.5663,6.1589,8.7895,Success
+US,Descovy,Linear Regression + Quarterly,7.9336,-0.8619,8.649,2.9963,5.9575,Success
+US,Descovy,Piecewise Regression,11.5369,6.1242,12.6294,7.1051,10.0627,Success
+US,Descovy,Prophet,9.0847,0.6573,10.408,4.9739,7.1134,Success
+US,Descovy,SARIMA,7.8747,-6.9464,11.6764,7.428,8.5725,Success
+US,Descovy,Theta,9.149,-3.5671,11.2645,5.2308,7.9738,Success
+US,Descovy,XGBoost,10.4441,3.7726,11.4872,6.1491,8.7263,Success
+US,Trodelvy,ARIMA,9.4734,-4.2785,11.3438,4.7593,8.1949,Success
+US,Trodelvy,AdaBoost,12.6317,-13.718,17.5672,9.5177,13.6157,Success
+US,Trodelvy,Holt Linear,7.4522,-0.3598,8.3901,4.375,5.8066,Success
+US,Trodelvy,Holt Winters,12.632,-1.056,14.3595,7.7123,10.0107,Success
+US,Trodelvy,LightGBM,19.3415,-13.3643,21.3749,7.3491,16.8556,Success
+US,Trodelvy,Linear Regression,13.3581,-14.483,18.4327,9.8368,14.3236,Success
+US,Trodelvy,Linear Regression + Quarterly,23.5815,-24.2431,26.8744,9.8169,22.4724,Success
+US,Trodelvy,Piecewise Regression,8.162,-1.9978,9.1826,3.8698,6.5405,Success
+US,Trodelvy,Prophet,21.6367,-22.2677,23.9898,6.7396,20.1166,Success
+US,Trodelvy,SARIMA,24.7924,-18.7142,25.568,6.0691,20.9622,Success
+US,Trodelvy,Theta,11.457,-10.7706,15.7078,8.172,11.8897,Success
+US,Trodelvy,XGBoost,11.1631,-11.2035,15.3725,8.136,11.7694,Success
+US Region,Biktarvy,ARIMA,15.2938,11.053,15.7776,7.469,13.3929,Success
+US Region,Biktarvy,AdaBoost,13.945,8.5932,14.5951,6.6509,11.9431,Success
+US Region,Biktarvy,Holt Linear,18.6491,14.1297,18.9008,7.9861,16.2087,Success
+US Region,Biktarvy,Holt Winters,10.9591,8.2516,11.6418,5.2911,9.7381,Success
+US Region,Biktarvy,LightGBM,10.2491,7.2503,10.694,4.4033,8.8837,Success
+US Region,Biktarvy,Linear Regression,14.2155,8.8538,14.8212,6.654,12.1604,Success
+US Region,Biktarvy,Linear Regression + Quarterly,5.7693,0.5497,6.8006,3.7948,4.687,Success
+US Region,Biktarvy,Piecewise Regression,18.8116,14.3099,19.0616,8.0472,16.3591,Success
+US Region,Biktarvy,Prophet,7.9799,1.4829,9.2495,4.5722,6.4867,Success
+US Region,Biktarvy,SARIMA,5.2083,-2.2386,7.7142,4.37,5.1151,Success
+US Region,Biktarvy,Theta,12.7172,7.2119,13.6335,6.604,10.9282,Success
+US Region,Biktarvy,XGBoost,15.6422,10.5473,16.0479,6.9289,13.4176,Success
+US Region,Descovy,ARIMA,8.898,-0.1472,9.6999,3.8514,6.5913,Success
+US Region,Descovy,AdaBoost,10.0709,3.019,11.1766,5.9727,8.3222,Success
+US Region,Descovy,Holt Linear,9.4895,0.5295,10.5844,5.0951,7.3121,Success
+US Region,Descovy,Holt Winters,9.2451,-8.4127,11.6406,5.8962,9.1751,Success
+US Region,Descovy,LightGBM,8.6055,3.7745,9.9456,6.2654,7.6233,Success
+US Region,Descovy,Linear Regression,10.4669,3.7727,11.5255,6.1134,8.7397,Success
+US Region,Descovy,Linear Regression + Quarterly,7.9034,-0.9735,8.6268,2.9511,5.9555,Success
+US Region,Descovy,Piecewise Regression,11.462,5.9765,12.5405,7.0079,9.9664,Success
+US Region,Descovy,Prophet,9.0654,0.5519,10.375,4.898,7.065,Success
+US Region,Descovy,SARIMA,7.8715,-6.993,11.6483,7.414,8.5714,Success
+US Region,Descovy,Theta,9.1313,-3.6578,11.2782,5.2493,7.9911,Success
+US Region,Descovy,XGBoost,10.3933,3.6772,11.4407,6.0988,8.6678,Success
+US Region,Trodelvy,ARIMA,9.4734,-4.2785,11.3438,4.7593,8.1949,Success
+US Region,Trodelvy,AdaBoost,12.6317,-13.718,17.5672,9.5177,13.6157,Success
+US Region,Trodelvy,Holt Linear,7.4522,-0.3598,8.3901,4.375,5.8066,Success
+US Region,Trodelvy,Holt Winters,12.632,-1.056,14.3595,7.7123,10.0107,Success
+US Region,Trodelvy,LightGBM,19.3415,-13.3643,21.3749,7.3491,16.8556,Success
+US Region,Trodelvy,Linear Regression,13.3581,-14.483,18.4327,9.8368,14.3236,Success
+US Region,Trodelvy,Linear Regression + Quarterly,23.5815,-24.2431,26.8744,9.8169,22.4724,Success
+US Region,Trodelvy,Piecewise Regression,8.162,-1.9978,9.1826,3.8698,6.5405,Success
+US Region,Trodelvy,Prophet,21.6367,-22.2677,23.9898,6.7396,20.1166,Success
+US Region,Trodelvy,SARIMA,24.7924,-18.7142,25.568,6.0691,20.9622,Success
+US Region,Trodelvy,Theta,11.457,-10.7706,15.7078,8.172,11.8897,Success
+US Region,Trodelvy,XGBoost,11.1631,-11.2035,15.3725,8.136,11.7694,Success
+WW Aggregate,Biktarvy,ARIMA,14.6688,6.6906,16.4334,10.3803,12.871,Success
+WW Aggregate,Biktarvy,AdaBoost,16.2175,10.0611,16.7849,9.1575,14.0691,Success
+WW Aggregate,Biktarvy,Holt Linear,17.2721,11.3283,17.812,9.9528,15.1204,Success
+WW Aggregate,Biktarvy,Holt Winters,13.4877,9.7825,13.9203,7.4146,11.9438,Success
+WW Aggregate,Biktarvy,LightGBM,14.566,10.9914,15.6619,9.569,13.3755,Success
+WW Aggregate,Biktarvy,Linear Regression,15.8017,9.4071,16.6078,9.4157,13.7664,Success
+WW Aggregate,Biktarvy,Linear Regression + Quarterly,17.0284,12.6441,18.1851,11.5185,15.6142,Success
+WW Aggregate,Biktarvy,Piecewise Regression,21.0556,16.6631,21.12,10.8923,18.6687,Success
+WW Aggregate,Biktarvy,Prophet,18.9637,14.5094,19.8013,11.9551,17.2309,Success
+WW Aggregate,Biktarvy,SARIMA,8.5541,4.6588,9.0706,3.6307,7.1657,Success
+WW Aggregate,Biktarvy,Theta,13.8388,6.568,15.5452,9.6144,12.1776,Success
+WW Aggregate,Biktarvy,XGBoost,17.3219,11.5326,17.6871,9.5011,15.0822,Success
+WW Aggregate,Descovy,ARIMA,8.303,1.5747,8.6509,3.3882,6.3071,Success
+WW Aggregate,Descovy,AdaBoost,9.5835,4.4776,10.6088,5.9638,8.2757,Success
+WW Aggregate,Descovy,Holt Linear,8.963,2.1171,9.6751,4.6102,7.1189,Success
+WW Aggregate,Descovy,Holt Winters,7.9639,-5.1149,9.2643,3.7084,7.0809,Success
+WW Aggregate,Descovy,LightGBM,8.8411,5.5124,9.9923,6.1019,8.0523,Success
+WW Aggregate,Descovy,Linear Regression,9.9346,5.1515,11.0151,6.2551,8.6962,Success
+WW Aggregate,Descovy,Linear Regression + Quarterly,7.5681,1.2091,7.8859,2.8378,5.6662,Success
+WW Aggregate,Descovy,Piecewise Regression,10.8377,6.9708,12.0661,7.1373,9.8164,Success
+WW Aggregate,Descovy,Prophet,8.6712,2.7337,9.7244,5.1135,7.2133,Success
+WW Aggregate,Descovy,SARIMA,6.7855,-3.134,8.5791,4.3275,6.1349,Success
+WW Aggregate,Descovy,Theta,8.6659,-1.7587,9.7062,3.4576,6.7633,Success
+WW Aggregate,Descovy,XGBoost,9.8615,4.9895,10.93,6.178,8.6017,Success
+WW Aggregate,Trodelvy,ARIMA,3.4599,-2.1764,4.2397,2.1407,3.2003,Success
+WW Aggregate,Trodelvy,AdaBoost,3.7308,-3.2873,4.8028,2.6885,3.7537,Success
+WW Aggregate,Trodelvy,Holt Linear,2.772,-0.5217,3.3666,1.8051,2.3256,Success
+WW Aggregate,Trodelvy,Holt Winters,4.5576,-3.0562,6.3155,4.0767,4.6247,Success
+WW Aggregate,Trodelvy,LightGBM,3.876,-2.6536,5.6052,3.7069,4.0384,Success
+WW Aggregate,Trodelvy,Linear Regression,3.6714,-3.1814,4.7102,2.6204,3.6755,Success
+WW Aggregate,Trodelvy,Linear Regression + Quarterly,6.2495,-6.3682,7.4677,3.5547,6.1736,Success
+WW Aggregate,Trodelvy,Piecewise Regression,2.8582,1.1706,3.4449,2.0236,2.5422,Success
+WW Aggregate,Trodelvy,Prophet,4.6666,-4.7961,6.2891,3.7693,4.9635,Success
+WW Aggregate,Trodelvy,SARIMA,12.1966,-12.1241,14.0958,6.9368,11.8679,Success
+WW Aggregate,Trodelvy,Theta,4.6174,-4.7725,6.1279,3.6288,4.8778,Success
+WW Aggregate,Trodelvy,XGBoost,3.2856,-2.0232,3.988,1.9764,3.0123,Success

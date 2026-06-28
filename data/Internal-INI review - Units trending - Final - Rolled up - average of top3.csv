@@ -1,0 +1,4027 @@
+﻿geo,brand,year_month,model,train_mo,model_rank,projection,ci_80_low,ci_80_high,ci_95_low,ci_95_high,is_winner,adjusted_winner,actual_units,june_le_units,budget_le_units
+Canada,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,17934,,
+Canada,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,21060,,
+Canada,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,20958,,
+Canada,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,23821,,
+Canada,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,27156,,
+Canada,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,22500,,
+Canada,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,31769,,
+Canada,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,17788,,
+Canada,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,24169,,
+Canada,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,24520,,
+Canada,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,29763,,
+Canada,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,27340,,
+Canada,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,23848,,
+Canada,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,23733,,
+Canada,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,23949,,
+Canada,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,23446,,
+Canada,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,30895,,
+Canada,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,23513,,
+Canada,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,28096,,
+Canada,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,26876,,
+Canada,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,26369,,
+Canada,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,29006,,
+Canada,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,34924,,
+Canada,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,29200,,
+Canada,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,23741,23741,23897.86
+Canada,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,25135,25135,26529.72
+Canada,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,29514,29514,28185.86
+Canada,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,29456,27192.45,27192.45
+Canada,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,26797,29183.11,29183.11
+Canada,Biktarvy,2026-06,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,28018,24180,33374,21794,35661,FALSE,FALSE,,28365.98,28365.98
+Canada,Biktarvy,2026-07,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,29418,24911,34354,22586,36764,FALSE,FALSE,,28469.28,28469.28
+Canada,Biktarvy,2026-08,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,29022,25052,34634,22686,37068,FALSE,FALSE,,29805.66,29805.66
+Canada,Biktarvy,2026-09,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,29095,25187,34916,22778,37376,FALSE,FALSE,,28355.48,28355.48
+Canada,Biktarvy,2026-10,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,31181,25318,37781,22862,40268,FALSE,FALSE,,29245.21,29245.21
+Canada,Biktarvy,2026-11,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,30926,25443,38068,22938,40584,FALSE,FALSE,,32776.09,32776.09
+Canada,Biktarvy,2026-12,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,30964,25564,38358,23008,40904,FALSE,FALSE,,30599.3,30599.3
+Canada,Biktarvy,2027-01,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,28017,23161,35506,21562,38116,FALSE,FALSE,,25348.62,25348.62
+Canada,Biktarvy,2027-02,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,28332,22772,35829,21702,38495,FALSE,FALSE,,28109.3,28109.3
+Canada,Biktarvy,2027-03,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,29812,24482,36156,21839,38880,FALSE,FALSE,,29730.6,29730.6
+Canada,Biktarvy,2027-04,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,31002,25971,36487,23222,39271,FALSE,FALSE,,28590.21,28590.21
+Canada,Biktarvy,2027-05,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,29239,23093,36821,22242,39667,FALSE,FALSE,,30552.31,30552.31
+Canada,Biktarvy,2027-06,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,29607,21868,37158,20982,40067,FALSE,FALSE,,29631.4,29631.4
+Canada,Biktarvy,2027-07,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,31238,26301,37873,23327,40661,FALSE,FALSE,,29653.13,29653.13
+Canada,Biktarvy,2027-08,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,30087,23497,38180,22546,41007,FALSE,FALSE,,31010.55,31010.55
+Canada,Biktarvy,2027-09,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,30708,24849,38489,23375,41356,FALSE,FALSE,,29526.84,29526.84
+Canada,Biktarvy,2027-10,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,33717,26571,41379,23394,44287,FALSE,FALSE,,30423.99,30423.99
+Canada,Biktarvy,2027-11,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,32210,25758,41691,23409,44640,FALSE,FALSE,,34073.43,34073.43
+Canada,Biktarvy,2027-12,"Average of Top 3 (LinReg + Quarterly, LightGBM, RegARIMA)",,,32770,26335,42005,23420,44997,FALSE,FALSE,,31819.13,31819.13
+China,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,205151,,
+China,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,201951,,
+China,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,123728,,
+China,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,298547,,
+China,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,59616,,
+China,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,200288,,
+China,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,244480,,
+China,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,88682,,
+China,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,89376,,
+China,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,235767,,
+China,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,208256,,
+China,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,146400,,
+China,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,267264,,
+China,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,268191,,
+China,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,268224,,
+China,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,260516,,
+China,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,266365,,
+China,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,266204,,
+China,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,267168,,
+China,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,267751,,
+China,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,238751,,
+China,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,177971,,
+China,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,89421,,
+China,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,268128,268128,354000
+China,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,237887,237887,177000
+China,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,355632,355632,295000
+China,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,208702,206500,295000
+China,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,295487,295000,265500
+China,Biktarvy,2026-06,Theta (24m),,1,269692,136962,370255,90731,400986,TRUE,TRUE,,295000,252739
+China,Biktarvy,2026-07,Theta (24m),,1,273537,136962,348037,90731,398554,TRUE,TRUE,,247801,278261
+China,Biktarvy,2026-08,Theta (24m),,1,277382,136962,359942,90731,409784,TRUE,TRUE,,251324,198373
+China,Biktarvy,2026-09,Theta (24m),,1,281227,136962,379082,90731,416344,TRUE,TRUE,,297375,303127
+China,Biktarvy,2026-10,Theta (24m),,1,285072,136962,375947,90731,420691,TRUE,TRUE,,235471,236000
+China,Biktarvy,2026-11,Theta (24m),,1,288917,62718,383522,54933,424738,TRUE,TRUE,,250665,217379
+China,Biktarvy,2026-12,Theta (24m),,1,292763,0,377500,0,441070,TRUE,TRUE,,265670,284121
+China,Biktarvy,2027-01,Theta (24m),,1,296608,136962,394196,90731,446971,TRUE,TRUE,,251693,263903
+China,Biktarvy,2027-02,Theta (24m),,1,300453,136962,395677,90731,441084,TRUE,TRUE,,305667,275002
+China,Biktarvy,2027-03,Theta (24m),,1,304298,136962,395911,90731,444423,TRUE,TRUE,,258667,248000
+China,Biktarvy,2027-04,Theta (24m),,1,308143,122559,402369,90731,451583,TRUE,TRUE,,283999,286332
+China,Biktarvy,2027-05,Theta (24m),,1,311988,136962,406375,90731,453620,TRUE,TRUE,,342286,329999
+China,Biktarvy,2027-06,Theta (24m),,1,315833,126357,400906,90731,455548,TRUE,TRUE,,247283,235000
+China,Biktarvy,2027-07,Theta (24m),,1,319679,72626,410633,47258,437768,TRUE,TRUE,,319995,357336
+China,Biktarvy,2027-08,Theta (24m),,1,323524,136962,420168,90731,463554,TRUE,TRUE,,262096,225997
+China,Biktarvy,2027-09,Theta (24m),,1,327369,136962,524885,90731,556885,TRUE,TRUE,,360001,351000
+China,Biktarvy,2027-10,Theta (24m),,1,331214,136962,311653,90731,357856,TRUE,TRUE,,208461,218460
+China,Biktarvy,2027-11,Theta (24m),,1,335059,0,441573,0,513786,TRUE,TRUE,,267999,238001
+China,Biktarvy,2027-12,Theta (24m),,1,338904,0,318676,0,357856,TRUE,TRUE,,284999,305000
+France,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,40495,,
+France,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,37680,,
+France,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,35244,,
+France,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,41598,,
+France,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,44866,,
+France,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,41178,,
+France,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,52224,,
+France,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,28493,,
+France,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,37316,,
+France,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,40439,,
+France,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,38900,,
+France,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,39821,,
+France,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,42835,,
+France,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,39152,,
+France,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,38619,,
+France,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,40186,,
+France,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,38943,,
+France,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,38405,,
+France,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,43831,,
+France,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,39977,,
+France,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,41920,,
+France,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,44001,,
+France,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,40142,,
+France,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,42548,,
+France,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,45470,45470,44588
+France,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,39706,39706,38775
+France,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,44660,44660,42841
+France,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,42727,43082,43082
+France,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,44544,44791,44791
+France,Biktarvy,2026-06,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,43550,40667,47192,38934,48925,FALSE,FALSE,,44463,44463
+France,Biktarvy,2026-07,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,44358,40692,47597,38858,49431,FALSE,FALSE,,47434,47434
+France,Biktarvy,2026-08,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,43767,40694,48023,38747,49970,FALSE,FALSE,,42187,42187
+France,Biktarvy,2026-09,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,44688,40678,48468,38609,50538,FALSE,FALSE,,43084,43084
+France,Biktarvy,2026-10,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,44083,40647,48928,38447,51128,FALSE,FALSE,,46591,46591
+France,Biktarvy,2026-11,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,44894,40603,49401,38266,51738,FALSE,FALSE,,44332,44332
+France,Biktarvy,2026-12,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,44331,40549,49885,38069,52364,FALSE,FALSE,,46947,46947
+France,Biktarvy,2027-01,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45236,40263,50377,37858,53004,FALSE,FALSE,,47582,47582
+France,Biktarvy,2027-02,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,44528,40415,50877,37636,53655,FALSE,FALSE,,43749,43749
+France,Biktarvy,2027-03,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45386,40338,51383,37404,54316,FALSE,FALSE,,45864,45864
+France,Biktarvy,2027-04,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,44782,40255,51894,37164,54985,FALSE,FALSE,,46999,46999
+France,Biktarvy,2027-05,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45602,40168,52410,36917,55661,FALSE,FALSE,,47245,47245
+France,Biktarvy,2027-06,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45168,40077,52930,36663,56344,FALSE,FALSE,,46268,46268
+France,Biktarvy,2027-07,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45869,39983,53453,36405,57031,FALSE,FALSE,,51869,51869
+France,Biktarvy,2027-08,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45416,39886,53979,36142,57723,FALSE,FALSE,,44110,44110
+France,Biktarvy,2027-09,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,46280,39786,54508,35875,58418,FALSE,FALSE,,45642,45642
+France,Biktarvy,2027-10,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45702,39684,55039,35605,59118,FALSE,FALSE,,50643,50643
+France,Biktarvy,2027-11,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,46512,39580,55572,35332,59820,FALSE,FALSE,,46974,46974
+France,Biktarvy,2027-12,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,45949,39474,56107,35056,60525,FALSE,FALSE,,52645,52645
+Germany,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,30833,,
+Germany,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,30778,,
+Germany,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,28053,,
+Germany,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,29708,,
+Germany,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,29329,,
+Germany,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,27514,,
+Germany,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,45957,,
+Germany,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,20944,,
+Germany,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,25376,,
+Germany,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,29446,,
+Germany,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,32046,,
+Germany,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,38252,,
+Germany,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,35665,,
+Germany,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,30415,,
+Germany,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,30725,,
+Germany,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,31851,,
+Germany,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,32981,,
+Germany,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,30049,,
+Germany,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,36031,,
+Germany,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,38371,,
+Germany,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,36654,,
+Germany,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,39775,,
+Germany,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,36870,,
+Germany,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,33326,,
+Germany,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,37154,37154,33888
+Germany,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,35873,35873,31178
+Germany,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,36526,36526,31361
+Germany,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,38432,34488,34488
+Germany,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,37674,31728,31728
+Germany,Biktarvy,2026-06,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,38365,30258,45047,26569,48571,FALSE,FALSE,,31911,31911
+Germany,Biktarvy,2026-07,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,38660,31190,47262,27182,50985,FALSE,FALSE,,35089,35089
+Germany,Biktarvy,2026-08,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,38997,31527,47707,27519,51468,FALSE,FALSE,,32277,32277
+Germany,Biktarvy,2026-09,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,39334,31864,48156,27856,51957,FALSE,FALSE,,32460,32460
+Germany,Biktarvy,2026-10,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,39671,31651,48550,27760,52394,FALSE,FALSE,,35689,35689
+Germany,Biktarvy,2026-11,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,40007,30676,49008,27134,52895,FALSE,FALSE,,32827,32827
+Germany,Biktarvy,2026-12,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,40344,30897,49469,27998,53403,FALSE,FALSE,,33010,33010
+Germany,Biktarvy,2027-01,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,40681,29736,51237,24962,56011,FALSE,FALSE,,36280,36280
+Germany,Biktarvy,2027-02,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,41018,29549,52097,24931,56715,FALSE,FALSE,,33360,33360
+Germany,Biktarvy,2027-03,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,41355,30607,51712,24312,58006,FALSE,FALSE,,33535,33535
+Germany,Biktarvy,2027-04,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,41692,29766,53226,25409,57582,FALSE,FALSE,,36854,36854
+Germany,Biktarvy,2027-05,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,42029,29164,54500,24108,59556,FALSE,FALSE,,33885,33885
+Germany,Biktarvy,2027-06,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,42365,29236,55101,23423,60914,FALSE,FALSE,,34060,34060
+Germany,Biktarvy,2027-07,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,42702,29399,55611,22809,62201,FALSE,FALSE,,37428,37428
+Germany,Biktarvy,2027-08,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,43039,29415,56268,20834,64849,FALSE,FALSE,,34410,34410
+Germany,Biktarvy,2027-09,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,43376,28798,57558,22151,64204,FALSE,FALSE,,34585,34585
+Germany,Biktarvy,2027-10,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,43713,28253,58775,21940,65089,FALSE,FALSE,,38002,38002
+Germany,Biktarvy,2027-11,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,44050,27602,60099,18508,69193,FALSE,FALSE,,34935,34935
+Germany,Biktarvy,2027-12,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,44387,27921,60453,18773,69601,FALSE,FALSE,,35110,35110
+Italy,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,30869,,
+Italy,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,28160,,
+Italy,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,27996,,
+Italy,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,21588,,
+Italy,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,30485,,
+Italy,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,27694,,
+Italy,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,38070,,
+Italy,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,15379,,
+Italy,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,26698,,
+Italy,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,31452,,
+Italy,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,26716,,
+Italy,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,21694,,
+Italy,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,39139,,
+Italy,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,28846,,
+Italy,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,31873,,
+Italy,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,29436,,
+Italy,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,33815,,
+Italy,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,31340,,
+Italy,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,41081,,
+Italy,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,24205,,
+Italy,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,30058,,
+Italy,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,37751,,
+Italy,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,30836,,
+Italy,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,28256,,
+Italy,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,38555,38555,43908
+Italy,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,34822,34822,32550
+Italy,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,36778,36778,35656
+Italy,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,37843,31528,31528
+Italy,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,35296,38013,38013
+Italy,Biktarvy,2026-06,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,35813,28639,45116,24262,49493,FALSE,FALSE,,37022,37022
+Italy,Biktarvy,2026-07,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,37373,28920,45555,24502,49974,FALSE,FALSE,,47291,47291
+Italy,Biktarvy,2026-08,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,34404,26642,46000,24734,50463,FALSE,FALSE,,23644,23644
+Italy,Biktarvy,2026-09,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,35949,28239,46449,24958,50960,FALSE,FALSE,,34473,34473
+Italy,Biktarvy,2026-10,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,37374,28729,46904,25174,51464,FALSE,FALSE,,37799,37799
+Italy,Biktarvy,2026-11,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,35029,25782,47363,24492,51976,FALSE,FALSE,,37256,37256
+Italy,Biktarvy,2026-12,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,35502,22413,47827,21297,52494,FALSE,FALSE,,23962,23962
+Italy,Biktarvy,2027-01,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38507,25734,48295,21788,53020,FALSE,FALSE,,48680,48680
+Italy,Biktarvy,2027-02,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38462,24718,48767,20418,53552,FALSE,FALSE,,36096,36096
+Italy,Biktarvy,2027-03,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,39339,23696,49244,19039,54090,FALSE,FALSE,,39558,39558
+Italy,Biktarvy,2027-04,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,39095,22670,49725,17653,54634,FALSE,FALSE,,34960,34960
+Italy,Biktarvy,2027-05,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38457,21640,50209,16263,55185,FALSE,FALSE,,42156,42156
+Italy,Biktarvy,2027-06,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38149,20608,50697,14868,55741,FALSE,FALSE,,41066,41066
+Italy,Biktarvy,2027-07,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38892,19573,51189,13469,56302,FALSE,FALSE,,52468,52468
+Italy,Biktarvy,2027-08,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38556,18537,51683,12068,56868,FALSE,FALSE,,26197,26197
+Italy,Biktarvy,2027-09,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38214,17499,52182,10664,57439,FALSE,FALSE,,38243,38243
+Italy,Biktarvy,2027-10,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,38943,16459,52683,9258,58016,FALSE,FALSE,,42485,42485
+Italy,Biktarvy,2027-11,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,39017,15418,53187,7850,58596,FALSE,FALSE,,41882,41882
+Italy,Biktarvy,2027-12,"Average of Top 3 (LightGBM, Linear Regression, RegARIMA)",,,37895,14377,53694,6440,59181,FALSE,FALSE,,28200,28200
+Japan,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,10077,,
+Japan,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,10468,,
+Japan,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,12465,,
+Japan,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,14536,,
+Japan,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,11596,,
+Japan,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,11546,,
+Japan,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,13451,,
+Japan,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,11796,,
+Japan,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,11620,,
+Japan,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,14480,,
+Japan,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,11892,,
+Japan,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,15382,,
+Japan,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,12254,,
+Japan,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,11479,,
+Japan,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,13881,,
+Japan,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,15706,,
+Japan,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,12600,,
+Japan,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,13290,,
+Japan,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,15684,,
+Japan,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,13591,,
+Japan,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,14085,,
+Japan,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,15168,,
+Japan,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,13265,,
+Japan,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,19469,,
+Japan,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,11306,11316.78,12517
+Japan,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,12574,12584.97,13604
+Japan,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,15395,15405.81,14707
+Japan,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,18475,18194,18194
+Japan,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,12384,14281,14281
+Japan,Biktarvy,2026-06,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,14465,12409,15916,12268,16657,FALSE,FALSE,,15740,15740
+Japan,Biktarvy,2026-07,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,15757,13492,19045,13292,20094,FALSE,FALSE,,17034,17034
+Japan,Biktarvy,2026-08,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,16016,12300,17689,11016,18417,FALSE,FALSE,,14536,14536
+Japan,Biktarvy,2026-09,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,15046,12052,17633,10569,19116,FALSE,FALSE,,15931,15931
+Japan,Biktarvy,2026-10,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,16271,12060,20163,11705,21821,FALSE,FALSE,,19033,19033
+Japan,Biktarvy,2026-11,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,15411,10891,17871,9075,19542,FALSE,FALSE,,14631,14631
+Japan,Biktarvy,2026-12,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,18349,14133,23679,13758,25641,FALSE,FALSE,,20188,18988
+Japan,Biktarvy,2027-01,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,14372,9869,17762,7772,19859,FALSE,FALSE,,15277,15277
+Japan,Biktarvy,2027-02,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,14350,9196,17568,6972,19792,FALSE,FALSE,,14499,14499
+Japan,Biktarvy,2027-03,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,15012,10801,19626,8457,21970,FALSE,FALSE,,16431,16431
+Japan,Biktarvy,2027-04,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,17066,12392,21914,10200,24373,FALSE,FALSE,,19658,19658
+Japan,Biktarvy,2027-05,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,14847,8832,18500,6265,21067,FALSE,FALSE,,15564,15564
+Japan,Biktarvy,2027-06,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,15455,10092,20154,7419,22827,FALSE,FALSE,,17497,17497
+Japan,Biktarvy,2027-07,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,16588,12485,22926,9711,25700,FALSE,FALSE,,18140,18140
+Japan,Biktarvy,2027-08,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,16799,9801,20610,6930,23480,FALSE,FALSE,,16421,16421
+Japan,Biktarvy,2027-09,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,15813,9703,20866,6738,23831,FALSE,FALSE,,16735,16735
+Japan,Biktarvy,2027-10,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,17043,11496,23251,8689,26308,FALSE,FALSE,,20021,20021
+Japan,Biktarvy,2027-11,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,16145,8731,20571,5586,23715,FALSE,FALSE,,15882,15882
+Japan,Biktarvy,2027-12,"Average of Top 3 (Holt-Winters, XGBoost, LinReg + Quarterly)",,,19112,13082,26499,11103,29730,FALSE,FALSE,,20320,20320
+Puerto Rico,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,206,,
+Puerto Rico,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,403,,
+Puerto Rico,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,294,,
+Puerto Rico,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,289,,
+Puerto Rico,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,533,,
+Puerto Rico,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,363,,
+Puerto Rico,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,193,,
+Puerto Rico,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,781,,
+Puerto Rico,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,730,,
+Puerto Rico,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,1029,,
+Puerto Rico,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,739,,
+Puerto Rico,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,1015,,
+Puerto Rico,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,536,,
+Puerto Rico,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,482,,
+Puerto Rico,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,773,,
+Puerto Rico,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,888,,
+Puerto Rico,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,747,,
+Puerto Rico,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,869,,
+Puerto Rico,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,865,,
+Puerto Rico,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,866,,
+Puerto Rico,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,770,,
+Puerto Rico,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,1057,,
+Puerto Rico,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,699,,
+Puerto Rico,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,1801,,
+Puerto Rico,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,1497,1497,0
+Puerto Rico,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,1251,1251,0
+Puerto Rico,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,1593,1593,0
+Puerto Rico,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,1253,0,0
+Puerto Rico,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,1490,0,0
+Puerto Rico,Biktarvy,2026-06,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,711,1201,610,1303,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2026-07,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,734,1179,615,1297,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2026-08,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,1548,1186,1986,999,2183,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2026-09,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,736,1177,619,1293,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2026-10,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,1625,1241,2100,1064,2308,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2026-11,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,735,1177,619,1294,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2026-12,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,1703,1324,2213,1095,2432,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-01,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,736,1177,619,1293,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-02,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,736,1176,620,1293,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-03,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,736,1176,620,1292,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-04,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,737,1175,621,1291,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-05,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,1898,1487,2490,1284,2735,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-06,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,738,1174,623,1289,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-07,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,739,1173,604,1309,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-08,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,2014,1494,2654,1375,2914,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-09,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,740,1172,626,1286,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-10,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,2092,1591,2763,1359,3031,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-11,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,956,742,1170,629,1284,FALSE,FALSE,,0,0
+Puerto Rico,Biktarvy,2027-12,"Average of Top 3 (Linear Regression, Theta, SARIMA)",,,2170,1667,2871,1336,3148,FALSE,FALSE,,0,0
+Rest of ACE,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,51016,,
+Rest of ACE,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,47501,,
+Rest of ACE,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,46755,,
+Rest of ACE,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,58652,,
+Rest of ACE,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,56596,,
+Rest of ACE,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,77152,,
+Rest of ACE,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,78350,,
+Rest of ACE,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,45790,,
+Rest of ACE,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,52672,,
+Rest of ACE,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,95655,,
+Rest of ACE,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,61542,,
+Rest of ACE,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,73363,,
+Rest of ACE,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,68017,,
+Rest of ACE,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,59709,,
+Rest of ACE,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,64350,,
+Rest of ACE,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,63545,,
+Rest of ACE,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,83719,,
+Rest of ACE,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,60646,,
+Rest of ACE,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,68421,,
+Rest of ACE,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,68155,,
+Rest of ACE,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,89574,,
+Rest of ACE,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,67424,,
+Rest of ACE,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,95667,,
+Rest of ACE,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,63618,,
+Rest of ACE,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,60708,60708,83410.26
+Rest of ACE,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,66679,66679,67439.35
+Rest of ACE,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,71654,71654,79366.72
+Rest of ACE,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,70409,78398.59,74443.53
+Rest of ACE,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,104468,109320.79,139352.06
+Rest of ACE,Biktarvy,2026-06,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,81642,56941,98786,50097,109004,FALSE,FALSE,,77790.96,79376.23
+Rest of ACE,Biktarvy,2026-07,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,82866,57784,103769,47467,113176,FALSE,FALSE,,74005.67,75861.94
+Rest of ACE,Biktarvy,2026-08,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,84330,58178,105051,47758,114622,FALSE,FALSE,,71865.88,78019.15
+Rest of ACE,Biktarvy,2026-09,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,84683,58561,106355,48030,116103,FALSE,FALSE,,106399.8,78804.07
+Rest of ACE,Biktarvy,2026-10,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,85648,60576,107071,51465,117007,FALSE,FALSE,,78664.68,82959.25
+Rest of ACE,Biktarvy,2026-11,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,86751,60235,108416,51843,118551,FALSE,FALSE,,103052.09,79980.41
+Rest of ACE,Biktarvy,2026-12,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,87120,62664,109779,49720,120123,FALSE,FALSE,,112071.27,151780.59
+Rest of ACE,Biktarvy,2027-01,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,82097,54009,106569,42978,116899,FALSE,FALSE,,81969.95,81969.95
+Rest of ACE,Biktarvy,2027-02,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,82330,54339,107971,43168,118523,FALSE,FALSE,,79091.74,79091.74
+Rest of ACE,Biktarvy,2027-03,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,82699,54658,109388,43344,120170,FALSE,FALSE,,77848.92,77848.92
+Rest of ACE,Biktarvy,2027-04,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,87884,62417,111303,52396,122568,FALSE,FALSE,,83505.06,83505.06
+Rest of ACE,Biktarvy,2027-05,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,89440,62806,112744,52564,124259,FALSE,FALSE,,147739.59,147739.59
+Rest of ACE,Biktarvy,2027-06,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,89809,64474,114198,52698,125970,FALSE,FALSE,,86532.7,86532.7
+Rest of ACE,Biktarvy,2027-07,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,89544,61820,120368,49882,132403,FALSE,FALSE,,77079.71,77079.71
+Rest of ACE,Biktarvy,2027-08,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,89492,62096,121845,49992,134149,FALSE,FALSE,,83629.05,83629.05
+Rest of ACE,Biktarvy,2027-09,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,89862,62366,123333,50090,135912,FALSE,FALSE,,86229.11,86229.11
+Rest of ACE,Biktarvy,2027-10,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,90812,63231,124223,55680,137081,FALSE,FALSE,,88236.09,88236.09
+Rest of ACE,Biktarvy,2027-11,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,91181,55773,121170,46160,134025,FALSE,FALSE,,86180.92,86180.92
+Rest of ACE,Biktarvy,2027-12,"Average of Top 3 (LinReg + Quarterly, Theta, LightGBM)",,,91550,55551,122687,45820,135825,FALSE,FALSE,,159563.9,159563.9
+Rest of ICR,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,499470,,
+Rest of ICR,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,455193,,
+Rest of ICR,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,226788,,
+Rest of ICR,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,259742,,
+Rest of ICR,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,432467,,
+Rest of ICR,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,183302,,
+Rest of ICR,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,297521,,
+Rest of ICR,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,741836,,
+Rest of ICR,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,257459,,
+Rest of ICR,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,166794,,
+Rest of ICR,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,212040,,
+Rest of ICR,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,265435,,
+Rest of ICR,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,403693,,
+Rest of ICR,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,143933,,
+Rest of ICR,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,737942,,
+Rest of ICR,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,321908,,
+Rest of ICR,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,220978,,
+Rest of ICR,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,309406,,
+Rest of ICR,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,293630,,
+Rest of ICR,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,255137,,
+Rest of ICR,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,427799,,
+Rest of ICR,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,398732,,
+Rest of ICR,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,362845,,
+Rest of ICR,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,154023,,
+Rest of ICR,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,227194,227194,417024.63
+Rest of ICR,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,201750,201750,339154
+Rest of ICR,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,508034,508034,290511.43
+Rest of ICR,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,321583,294312.34,267411.55
+Rest of ICR,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,332895,413238.68,542573.27
+Rest of ICR,Biktarvy,2026-06,"Average of Top 3 (Holt-Winters, Theta)",,,283117,98384,537681,3487,638548,FALSE,FALSE,,231001.45,326827.81
+Rest of ICR,Biktarvy,2026-07,"Average of Top 3 (Holt-Winters, Theta)",,,307659,113395,528639,3487,638548,FALSE,FALSE,,400495.65,275634.53
+Rest of ICR,Biktarvy,2026-08,"Average of Top 3 (Holt-Winters, Theta)",,,409086,113395,722901,3487,841533,FALSE,FALSE,,372282.26,307805.63
+Rest of ICR,Biktarvy,2026-09,"Average of Top 3 (Holt-Winters, Theta)",,,331395,86081,601789,0,738774,FALSE,FALSE,,455341.73,339800.33
+Rest of ICR,Biktarvy,2026-10,"Average of Top 3 (Holt-Winters, Theta)",,,301427,0,572016,0,725170,FALSE,FALSE,,211793.02,242014
+Rest of ICR,Biktarvy,2026-11,"Average of Top 3 (Holt-Winters, Theta)",,,303777,0,603956,0,771728,FALSE,FALSE,,571787.63,439471
+Rest of ICR,Biktarvy,2026-12,"Average of Top 3 (Holt-Winters, Theta)",,,264831,0,551095,0,732309,FALSE,FALSE,,414036.56,428783.1
+Rest of ICR,Biktarvy,2027-01,"Average of Top 3 (Holt-Winters, Theta)",,,268089,0,580889,0,774615,FALSE,FALSE,,400375.07,213541.07
+Rest of ICR,Biktarvy,2027-02,"Average of Top 3 (Holt-Winters, Theta)",,,246635,0,559826,0,765304,FALSE,FALSE,,195683.89,263238.89
+Rest of ICR,Biktarvy,2027-03,"Average of Top 3 (Holt-Winters, Theta)",,,471957,113395,1031119,0,1247711,FALSE,FALSE,,373746.09,229644.09
+Rest of ICR,Biktarvy,2027-04,"Average of Top 3 (Holt-Winters, Theta)",,,360756,0,828341,0,1055505,FALSE,FALSE,,152247.54,457681.54
+Rest of ICR,Biktarvy,2027-05,"Average of Top 3 (Holt-Winters, Theta)",,,299077,0,723724,0,960989,FALSE,FALSE,,431063.41,220229.41
+Rest of ICR,Biktarvy,2027-06,"Average of Top 3 (Holt-Winters, Theta)",,,284767,0,713067,0,960020,FALSE,FALSE,,332829.67,265884.67
+Rest of ICR,Biktarvy,2027-07,"Average of Top 3 (Holt-Winters, Theta)",,,309309,0,779424,0,1035700,FALSE,FALSE,,190074.83,212240.83
+Rest of ICR,Biktarvy,2027-08,"Average of Top 3 (Holt-Winters, Theta)",,,410739,276,998941,0,1264212,FALSE,FALSE,,162617.93,213283.93
+Rest of ICR,Biktarvy,2027-09,"Average of Top 3 (Holt-Winters, Theta)",,,333044,0,859652,0,1133623,FALSE,FALSE,,231961.22,243863.22
+Rest of ICR,Biktarvy,2027-10,"Average of Top 3 (Holt-Winters, Theta)",,,303075,0,815312,0,1097714,FALSE,FALSE,,297566.81,236732.81
+Rest of ICR,Biktarvy,2027-11,"Average of Top 3 (Holt-Winters, Theta)",,,305423,0,835147,0,1125736,FALSE,FALSE,,300419.54,423071.54
+Rest of ICR,Biktarvy,2027-12,"Average of Top 3 (Holt-Winters, Theta)",,,266477,0,771969,0,1070521,FALSE,FALSE,,278808.5,308458.5
+Spain,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,48547,,
+Spain,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,41439,,
+Spain,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,41977,,
+Spain,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,46687,,
+Spain,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,47611,,
+Spain,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,39981,,
+Spain,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,63201,,
+Spain,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,31487,,
+Spain,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,43489,,
+Spain,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,55296,,
+Spain,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,36848,,
+Spain,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,41892,,
+Spain,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,54500,,
+Spain,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,45206,,
+Spain,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,45449,,
+Spain,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,51698,,
+Spain,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,47750,,
+Spain,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,48002,,
+Spain,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,56649,,
+Spain,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,38624,,
+Spain,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,52388,,
+Spain,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,57845,,
+Spain,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,46226,,
+Spain,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,45251,,
+Spain,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,52548,52548,51264.26
+Spain,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,50349,50349,50617.41
+Spain,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,53478,53478,51968.67
+Spain,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,50206,50808.55,50808.55
+Spain,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,51887,49145.12,49145.12
+Spain,Biktarvy,2026-06,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,51379,42546,61767,37440,66873,FALSE,FALSE,,53479.35,53479.35
+Spain,Biktarvy,2026-07,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,51852,42812,62217,37658,67372,FALSE,FALSE,,54411.2,54411.2
+Spain,Biktarvy,2026-08,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,52091,43073,62674,37866,67880,FALSE,FALSE,,51056.52,51056.52
+Spain,Biktarvy,2026-09,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,52330,43327,63136,38066,68397,FALSE,FALSE,,53387.22,53387.22
+Spain,Biktarvy,2026-10,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,52569,43576,63604,38257,68924,FALSE,FALSE,,52718.17,52718.17
+Spain,Biktarvy,2026-11,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,52808,43820,64077,38439,69458,FALSE,FALSE,,53046.34,53046.34
+Spain,Biktarvy,2026-12,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,53047,44058,64556,38613,70001,FALSE,FALSE,,53474,53474
+Spain,Biktarvy,2027-01,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,53286,44290,65041,38779,70552,FALSE,FALSE,,53508.87,53508.87
+Spain,Biktarvy,2027-02,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,53525,44518,65530,38937,71111,FALSE,FALSE,,53690.82,53690.82
+Spain,Biktarvy,2027-03,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,53764,44741,66024,39088,71677,FALSE,FALSE,,53871.76,53871.76
+Spain,Biktarvy,2027-04,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,54003,44960,66522,39232,72250,FALSE,FALSE,,54046.55,54046.55
+Spain,Biktarvy,2027-05,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,54242,45174,67025,39369,72829,FALSE,FALSE,,54219.55,54219.55
+Spain,Biktarvy,2027-06,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,54481,45383,67532,39500,73416,FALSE,FALSE,,54391.3,54391.3
+Spain,Biktarvy,2027-07,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,54720,45589,68044,39624,74008,FALSE,FALSE,,54561.76,54561.76
+Spain,Biktarvy,2027-08,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,54959,45790,68559,39742,74607,FALSE,FALSE,,54685.52,54685.52
+Spain,Biktarvy,2027-09,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,55198,45988,69078,39855,75211,FALSE,FALSE,,54855.35,54855.35
+Spain,Biktarvy,2027-10,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,55437,46182,69601,39962,75821,FALSE,FALSE,,55025.33,55025.33
+Spain,Biktarvy,2027-11,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,55676,46373,70127,40063,76437,FALSE,FALSE,,55193.8,55193.8
+Spain,Biktarvy,2027-12,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,55915,46198,70657,40160,77057,FALSE,FALSE,,54862,54862
+UK,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,21210,,
+UK,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,21300,,
+UK,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,22133,,
+UK,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,21107,,
+UK,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,25509,,
+UK,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,21592,,
+UK,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,30172,,
+UK,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,15502,,
+UK,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,23068,,
+UK,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,25869,,
+UK,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,26910,,
+UK,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,25093,,
+UK,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,24179,,
+UK,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,28266,,
+UK,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,25118,,
+UK,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,26092,,
+UK,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,29588,,
+UK,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,26597,,
+UK,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,29215,,
+UK,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,23653,,
+UK,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,26535,,
+UK,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,28588,,
+UK,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,28283,,
+UK,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,28413,,
+UK,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,32291,32291,29285
+UK,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,25354,25354,27590
+UK,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,28815,28815,29236
+UK,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,28214,29275,29275
+UK,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,26357,29813,29813
+UK,Biktarvy,2026-06,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28510,21941,31772,20296,33579,FALSE,FALSE,,29391,29391
+UK,Biktarvy,2026-07,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28462,18951,31995,16626,33865,FALSE,FALSE,,31736,31736
+UK,Biktarvy,2026-08,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28485,15962,32230,13113,35064,FALSE,FALSE,,30068,30068
+UK,Biktarvy,2026-09,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28536,12827,32575,9538,35975,FALSE,FALSE,,31651,31651
+UK,Biktarvy,2026-10,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28599,9493,32884,5816,36686,FALSE,FALSE,,32398,32398
+UK,Biktarvy,2026-11,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28666,5930,33075,1902,37240,FALSE,FALSE,,30734,30734
+UK,Biktarvy,2026-12,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28734,2121,33269,0,37664,FALSE,FALSE,,30167,30167
+UK,Biktarvy,2027-01,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28803,0,33549,0,37977,FALSE,FALSE,,33230,33230
+UK,Biktarvy,2027-02,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28872,0,33834,0,38191,FALSE,FALSE,,31528,31528
+UK,Biktarvy,2027-03,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,28942,0,34125,0,38313,FALSE,FALSE,,31439,31439
+UK,Biktarvy,2027-04,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29011,0,34420,0,38351,FALSE,FALSE,,30873,30873
+UK,Biktarvy,2027-05,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29081,0,34720,0,38311,FALSE,FALSE,,32820,32820
+UK,Biktarvy,2027-06,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29150,0,35023,0,38195,FALSE,FALSE,,33513,33513
+UK,Biktarvy,2027-07,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29220,0,35330,0,38307,FALSE,FALSE,,33325,33325
+UK,Biktarvy,2027-08,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29289,0,35640,0,38727,FALSE,FALSE,,33802,33802
+UK,Biktarvy,2027-09,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29359,0,35953,0,39150,FALSE,FALSE,,34506,34506
+UK,Biktarvy,2027-10,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29428,0,36268,0,39577,FALSE,FALSE,,35420,35420
+UK,Biktarvy,2027-11,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29498,0,36585,0,40008,FALSE,FALSE,,31655,31655
+UK,Biktarvy,2027-12,"Average of Top 3 (Theta, Linear Regression, RegARIMA)",,,29567,0,36904,0,40441,FALSE,FALSE,,31786,31786
+US,Biktarvy,2024-01,Actual,,,,,,,,TRUE,TRUE,392071,,
+US,Biktarvy,2024-02,Actual,,,,,,,,TRUE,TRUE,340470,,
+US,Biktarvy,2024-03,Actual,,,,,,,,TRUE,TRUE,351939,,
+US,Biktarvy,2024-04,Actual,,,,,,,,TRUE,TRUE,364784,,
+US,Biktarvy,2024-05,Actual,,,,,,,,TRUE,TRUE,405914,,
+US,Biktarvy,2024-06,Actual,,,,,,,,TRUE,TRUE,354644,,
+US,Biktarvy,2024-07,Actual,,,,,,,,TRUE,TRUE,461806,,
+US,Biktarvy,2024-08,Actual,,,,,,,,TRUE,TRUE,354212,,
+US,Biktarvy,2024-09,Actual,,,,,,,,TRUE,TRUE,362531,,
+US,Biktarvy,2024-10,Actual,,,,,,,,TRUE,TRUE,480685,,
+US,Biktarvy,2024-11,Actual,,,,,,,,TRUE,TRUE,420897,,
+US,Biktarvy,2024-12,Actual,,,,,,,,TRUE,TRUE,429021,,
+US,Biktarvy,2025-01,Actual,,,,,,,,TRUE,TRUE,391398,,
+US,Biktarvy,2025-02,Actual,,,,,,,,TRUE,TRUE,324582,,
+US,Biktarvy,2025-03,Actual,,,,,,,,TRUE,TRUE,401480,,
+US,Biktarvy,2025-04,Actual,,,,,,,,TRUE,TRUE,444942,,
+US,Biktarvy,2025-05,Actual,,,,,,,,TRUE,TRUE,383667,,
+US,Biktarvy,2025-06,Actual,,,,,,,,TRUE,TRUE,388777,,
+US,Biktarvy,2025-07,Actual,,,,,,,,TRUE,TRUE,487335,,
+US,Biktarvy,2025-08,Actual,,,,,,,,TRUE,TRUE,393390,,
+US,Biktarvy,2025-09,Actual,,,,,,,,TRUE,TRUE,418237,,
+US,Biktarvy,2025-10,Actual,,,,,,,,TRUE,TRUE,471841,,
+US,Biktarvy,2025-11,Actual,,,,,,,,TRUE,TRUE,438055,,
+US,Biktarvy,2025-12,Actual,,,,,,,,TRUE,TRUE,500014,,
+US,Biktarvy,2026-01,Actual,,,,,,,,TRUE,TRUE,389273,389273,381861.39
+US,Biktarvy,2026-02,Actual,,,,,,,,TRUE,TRUE,356039,356039,367586.25
+US,Biktarvy,2026-03,Actual,,,,,,,,TRUE,TRUE,401351,401351,437432.65
+US,Biktarvy,2026-04,Actual,,,,,,,,TRUE,TRUE,436829,430590,465935.04
+US,Biktarvy,2026-05,Actual,,,,,,,,TRUE,TRUE,383409,409708.73,404790.3
+US,Biktarvy,2026-06,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,408036,363969,480123,333225,510867,FALSE,FALSE,,428202.71,444695.99
+US,Biktarvy,2026-07,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,449030,363969,496191,333225,523802,FALSE,FALSE,,491866,484722.77
+US,Biktarvy,2026-08,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,415391,363969,498556,333225,526446,FALSE,FALSE,,421298,405366.31
+US,Biktarvy,2026-09,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,421390,363969,500954,333225,529139,FALSE,FALSE,,430878,479713.17
+US,Biktarvy,2026-10,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,463367,363969,541692,333225,570189,FALSE,FALSE,,479890,447087.24
+US,Biktarvy,2026-11,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,448115,363969,544150,333225,572975,FALSE,FALSE,,449991,446212.72
+US,Biktarvy,2026-12,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,460369,363969,546637,333225,575804,FALSE,FALSE,,471773,553216.74
+US,Biktarvy,2027-01,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,406712,333992,480123,304809,510867,FALSE,FALSE,,407168,399017.17
+US,Biktarvy,2027-02,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,390506,333658,480123,303848,510867,FALSE,FALSE,,367255,388936.17
+US,Biktarvy,2027-03,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,408683,333280,480123,302821,510867,FALSE,FALSE,,413744,467862.61
+US,Biktarvy,2027-04,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,435714,363969,500659,333225,531340,FALSE,FALSE,,449234,439739.87
+US,Biktarvy,2027-05,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,422636,363969,503275,333225,534367,FALSE,FALSE,,443401,410751.67
+US,Biktarvy,2027-06,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,415460,363969,505913,333225,537429,FALSE,FALSE,,415081,484302.08
+US,Biktarvy,2027-07,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,456459,363969,526454,333225,558405,FALSE,FALSE,,517746,447629.5
+US,Biktarvy,2027-08,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,422799,363969,529135,333225,561532,FALSE,FALSE,,423700,412454.16
+US,Biktarvy,2027-09,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,428793,363969,531836,333225,564691,FALSE,FALSE,,431905,519682.24
+US,Biktarvy,2027-10,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,470771,363969,572868,333225,606190,FALSE,FALSE,,488606,441262.92
+US,Biktarvy,2027-11,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,455510,363969,575607,333225,609407,FALSE,FALSE,,429976,445228.94
+US,Biktarvy,2027-12,"Average of Top 3 (LinReg + Quarterly, SARIMA, Holt-Winters)",,,467762,363969,578365,333225,612651,FALSE,FALSE,,463564,556835.64
+US Region,Biktarvy,2024-01,Aggregate,,,,,,,,TRUE,TRUE,392277,,
+US Region,Biktarvy,2024-02,Aggregate,,,,,,,,TRUE,TRUE,340873,,
+US Region,Biktarvy,2024-03,Aggregate,,,,,,,,TRUE,TRUE,352233,,
+US Region,Biktarvy,2024-04,Aggregate,,,,,,,,TRUE,TRUE,365073,,
+US Region,Biktarvy,2024-05,Aggregate,,,,,,,,TRUE,TRUE,406447,,
+US Region,Biktarvy,2024-06,Aggregate,,,,,,,,TRUE,TRUE,355007,,
+US Region,Biktarvy,2024-07,Aggregate,,,,,,,,TRUE,TRUE,461999,,
+US Region,Biktarvy,2024-08,Aggregate,,,,,,,,TRUE,TRUE,354993,,
+US Region,Biktarvy,2024-09,Aggregate,,,,,,,,TRUE,TRUE,363261,,
+US Region,Biktarvy,2024-10,Aggregate,,,,,,,,TRUE,TRUE,481714,,
+US Region,Biktarvy,2024-11,Aggregate,,,,,,,,TRUE,TRUE,421636,,
+US Region,Biktarvy,2024-12,Aggregate,,,,,,,,TRUE,TRUE,430036,,
+US Region,Biktarvy,2025-01,Aggregate,,,,,,,,TRUE,TRUE,391934,,
+US Region,Biktarvy,2025-02,Aggregate,,,,,,,,TRUE,TRUE,325064,,
+US Region,Biktarvy,2025-03,Aggregate,,,,,,,,TRUE,TRUE,402253,,
+US Region,Biktarvy,2025-04,Aggregate,,,,,,,,TRUE,TRUE,445830,,
+US Region,Biktarvy,2025-05,Aggregate,,,,,,,,TRUE,TRUE,384414,,
+US Region,Biktarvy,2025-06,Aggregate,,,,,,,,TRUE,TRUE,389646,,
+US Region,Biktarvy,2025-07,Aggregate,,,,,,,,TRUE,TRUE,488200,,
+US Region,Biktarvy,2025-08,Aggregate,,,,,,,,TRUE,TRUE,394256,,
+US Region,Biktarvy,2025-09,Aggregate,,,,,,,,TRUE,TRUE,419007,,
+US Region,Biktarvy,2025-10,Aggregate,,,,,,,,TRUE,TRUE,472898,,
+US Region,Biktarvy,2025-11,Aggregate,,,,,,,,TRUE,TRUE,438754,,
+US Region,Biktarvy,2025-12,Aggregate,,,,,,,,TRUE,TRUE,501815,,
+US Region,Biktarvy,2026-01,Aggregate,,,,,,,,TRUE,TRUE,390770,390770,381861.39
+US Region,Biktarvy,2026-02,Aggregate,,,,,,,,TRUE,TRUE,357290,357290,367586.25
+US Region,Biktarvy,2026-03,Aggregate,,,,,,,,TRUE,TRUE,402944,402944,437432.65
+US Region,Biktarvy,2026-04,Aggregate,,,,,,,,TRUE,TRUE,438082,430590,465935.04
+US Region,Biktarvy,2026-05,Aggregate,,,,,,,,TRUE,TRUE,384899,409708.73,404790.3
+US Region,Biktarvy,2026-06,Aggregate,,,408992,350915,467070,320171,497814,TRUE,TRUE,,428202.71,444695.99
+US Region,Biktarvy,2026-07,Aggregate,,,449986,383875,516097,354697,545275,TRUE,TRUE,,491866,484722.77
+US Region,Biktarvy,2026-08,Aggregate,,,416939,349644,484233,320326,513551,TRUE,TRUE,,421298,405366.31
+US Region,Biktarvy,2026-09,Aggregate,,,422346,353853,490839,324388,520304,TRUE,TRUE,,430878,479713.17
+US Region,Biktarvy,2026-10,Aggregate,,,464992,376129,553855,346508,583476,TRUE,TRUE,,479890,447087.24
+US Region,Biktarvy,2026-11,Aggregate,,,449071,358980,539162,329196,568947,TRUE,TRUE,,449991,446212.72
+US Region,Biktarvy,2026-12,Aggregate,,,462073,370738,553407,340781,583364,TRUE,TRUE,,471773,553216.74
+US Region,Biktarvy,2027-01,Aggregate,,,407669,334603,480734,304639,510698,TRUE,TRUE,,407168,399017.17
+US Region,Biktarvy,2027-02,Aggregate,,,391462,318229,464695,287952,494972,TRUE,TRUE,,367255,388936.17
+US Region,Biktarvy,2027-03,Aggregate,,,409640,336218,483061,305616,513663,TRUE,TRUE,,413744,467862.61
+US Region,Biktarvy,2027-04,Aggregate,,,436670,368324,505015,337611,535728,TRUE,TRUE,,449234,439739.87
+US Region,Biktarvy,2027-05,Aggregate,,,424533,354879,494188,323960,525107,TRUE,TRUE,,443401,410751.67
+US Region,Biktarvy,2027-06,Aggregate,,,416417,345444,487389,314314,518519,TRUE,TRUE,,415081,484302.08
+US Region,Biktarvy,2027-07,Aggregate,,,457415,376173,538658,344825,570006,TRUE,TRUE,,517746,447629.5
+US Region,Biktarvy,2027-08,Aggregate,,,424813,342228,507398,310657,538970,TRUE,TRUE,,423700,412454.16
+US Region,Biktarvy,2027-09,Aggregate,,,429749,345815,513683,314015,545482,TRUE,TRUE,,431905,519682.24
+US Region,Biktarvy,2027-10,Aggregate,,,472863,368412,577314,336378,609348,TRUE,TRUE,,488606,441262.92
+US Region,Biktarvy,2027-11,Aggregate,,,456466,350647,562286,318375,594557,TRUE,TRUE,,429976,445228.94
+US Region,Biktarvy,2027-12,Aggregate,,,469932,362732,577131,330216,609648,TRUE,TRUE,,463564,556835.64
+WW Aggregate,Biktarvy,2024-01,Aggregate,,,,,,,,TRUE,TRUE,1347879,,
+WW Aggregate,Biktarvy,2024-02,Aggregate,,,,,,,,TRUE,TRUE,1236403,,
+WW Aggregate,Biktarvy,2024-03,Aggregate,,,,,,,,TRUE,TRUE,938330,,
+WW Aggregate,Biktarvy,2024-04,Aggregate,,,,,,,,TRUE,TRUE,1181059,,
+WW Aggregate,Biktarvy,2024-05,Aggregate,,,,,,,,TRUE,TRUE,1171678,,
+WW Aggregate,Biktarvy,2024-06,Aggregate,,,,,,,,TRUE,TRUE,1007754,,
+WW Aggregate,Biktarvy,2024-07,Aggregate,,,,,,,,TRUE,TRUE,1357194,,
+WW Aggregate,Biktarvy,2024-08,Aggregate,,,,,,,,TRUE,TRUE,1284008,,
+WW Aggregate,Biktarvy,2024-09,Aggregate,,,,,,,,TRUE,TRUE,953810,,
+WW Aggregate,Biktarvy,2024-10,Aggregate,,,,,,,,TRUE,TRUE,1055041,,
+WW Aggregate,Biktarvy,2024-11,Aggregate,,,,,,,,TRUE,TRUE,1134060,,
+WW Aggregate,Biktarvy,2024-12,Aggregate,,,,,,,,TRUE,TRUE,1186564,,
+WW Aggregate,Biktarvy,2025-01,Aggregate,,,,,,,,TRUE,TRUE,1242464,,
+WW Aggregate,Biktarvy,2025-02,Aggregate,,,,,,,,TRUE,TRUE,1003067,,
+WW Aggregate,Biktarvy,2025-03,Aggregate,,,,,,,,TRUE,TRUE,1682350,,
+WW Aggregate,Biktarvy,2025-04,Aggregate,,,,,,,,TRUE,TRUE,1317922,,
+WW Aggregate,Biktarvy,2025-05,Aggregate,,,,,,,,TRUE,TRUE,1176199,,
+WW Aggregate,Biktarvy,2025-06,Aggregate,,,,,,,,TRUE,TRUE,1237259,,
+WW Aggregate,Biktarvy,2025-07,Aggregate,,,,,,,,TRUE,TRUE,1367042,,
+WW Aggregate,Biktarvy,2025-08,Aggregate,,,,,,,,TRUE,TRUE,1190013,,
+WW Aggregate,Biktarvy,2025-09,Aggregate,,,,,,,,TRUE,TRUE,1432140,,
+WW Aggregate,Biktarvy,2025-10,Aggregate,,,,,,,,TRUE,TRUE,1429939,,
+WW Aggregate,Biktarvy,2025-11,Aggregate,,,,,,,,TRUE,TRUE,1305783,,
+WW Aggregate,Biktarvy,2025-12,Aggregate,,,,,,,,TRUE,TRUE,1035340,,
+WW Aggregate,Biktarvy,2026-01,Aggregate,,,,,,,,TRUE,TRUE,1187865,1187875.78,1475644.4
+WW Aggregate,Biktarvy,2026-02,Aggregate,,,,,,,,TRUE,TRUE,1087419,1087429.97,1172023.73
+WW Aggregate,Biktarvy,2026-03,Aggregate,,,,,,,,TRUE,TRUE,1583430,1583440.81,1336266.33
+WW Aggregate,Biktarvy,2026-04,Aggregate,,,,,,,,TRUE,TRUE,1284129,1244368.93,1337358.12
+WW Aggregate,Biktarvy,2026-05,Aggregate,,,,,,,,TRUE,TRUE,1352688,1464222.43,1589169.86
+WW Aggregate,Biktarvy,2026-06,Aggregate,,,1283543,1026761,1540324,917120,1649965,TRUE,TRUE,,1272367.45,1344011.36
+WW Aggregate,Biktarvy,2026-07,Aggregate,,,1359928,1116090,1603765,992011,1727844,TRUE,TRUE,,1475632.8,1375944.72
+WW Aggregate,Biktarvy,2026-08,Aggregate,,,1430521,1097734,1763308,969834,1891208,TRUE,TRUE,,1340344.32,1213138.27
+WW Aggregate,Biktarvy,2026-09,Aggregate,,,1364629,1070014,1659245,946858,1782401,TRUE,TRUE,,1529336.23,1440786.27
+WW Aggregate,Biktarvy,2026-10,Aggregate,,,1386887,1062882,1710893,968871,1804904,TRUE,TRUE,,1259292.08,1261533.87
+WW Aggregate,Biktarvy,2026-11,Aggregate,,,1376256,1021045,1731467,929467,1823046,TRUE,TRUE,,1621098.15,1428645.56
+WW Aggregate,Biktarvy,2026-12,Aggregate,,,1358058,1010019,1706096,911037,1805079,TRUE,TRUE,,1501898.13,1655048.73
+WW Aggregate,Biktarvy,2027-01,Aggregate,,,1303364,975277,1631450,861804,1744924,TRUE,TRUE,,1401112.51,1218337.68
+WW Aggregate,Biktarvy,2027-02,Aggregate,,,1269966,950713,1589219,833424,1706509,TRUE,TRUE,,1188729.75,1247300.92
+WW Aggregate,Biktarvy,2027-03,Aggregate,,,1522203,1038240,2006166,863280,2181126,TRUE,TRUE,,1374435.37,1273784.98
+WW Aggregate,Biktarvy,2027-04,Aggregate,,,1450104,1006036,1894172,881285,2018923,TRUE,TRUE,,1220966.36,1519239.23
+WW Aggregate,Biktarvy,2027-05,Aggregate,,,1378536,984253,1772818,852460,1904611,TRUE,TRUE,,1620931.86,1365161.53
+WW Aggregate,Biktarvy,2027-06,Aggregate,,,1361203,970609,1751797,834783,1887623,TRUE,TRUE,,1338153.07,1328146.15
+WW Aggregate,Biktarvy,2027-07,Aggregate,,,1435176,1000594,1869757,867350,2003002,TRUE,TRUE,,1382340.43,1371730.93
+WW Aggregate,Biktarvy,2027-08,Aggregate,,,1506715,979332,2034097,835116,2178313,TRUE,TRUE,,1172679.05,1176000.21
+WW Aggregate,Biktarvy,2027-09,Aggregate,,,1438971,957888,1920055,812233,2065710,TRUE,TRUE,,1364189.52,1454867.76
+WW Aggregate,Biktarvy,2027-10,Aggregate,,,1461945,1029709,1894181,877594,2046295,TRUE,TRUE,,1354890.22,1256712.14
+WW Aggregate,Biktarvy,2027-11,Aggregate,,,1451236,964780,1937692,813917,2088555,TRUE,TRUE,,1345170.69,1453077.63
+WW Aggregate,Biktarvy,2027-12,Aggregate,,,1432458,998514,1866403,847205,2017711,TRUE,TRUE,,1441677.53,1584600.17
+Canada,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,7158,,
+Canada,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,6486,,
+Canada,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,6047,,
+Canada,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,6517,,
+Canada,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,7835,,
+Canada,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,5438,,
+Canada,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,9258,,
+Canada,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,5762,,
+Canada,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,8504,,
+Canada,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,9132,,
+Canada,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,8443,,
+Canada,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,9388,,
+Canada,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,7400,,
+Canada,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,9947,,
+Canada,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,7950,,
+Canada,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,8051,,
+Canada,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,10443,,
+Canada,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,7727,,
+Canada,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,7692,,
+Canada,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,8447,,
+Canada,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,8905,,
+Canada,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,9993,,
+Canada,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,7516,,
+Canada,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,8595,,
+Canada,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,9581,9581,6924.92
+Canada,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,7922,7922,7488.39
+Canada,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,10918,10918,7487.37
+Canada,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,7492,7448.46,7448.46
+Canada,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,7911,8335.85,8335.85
+Canada,Descovy,2026-06,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,9050,7663,10297,6966,10994,FALSE,FALSE,,8201.85,8201.85
+Canada,Descovy,2026-07,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8517,7193,10530,6310,11413,FALSE,FALSE,,8760.01,8760.01
+Canada,Descovy,2026-08,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8907,6984,10390,6083,11292,FALSE,FALSE,,8356.94,8356.94
+Canada,Descovy,2026-09,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8765,6973,10385,6070,11288,FALSE,FALSE,,8349.02,8349.02
+Canada,Descovy,2026-10,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8950,6996,10411,6093,11315,FALSE,FALSE,,8415.3,8415.3
+Canada,Descovy,2026-11,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8376,7001,10416,6097,11319,FALSE,FALSE,,9878.76,9878.76
+Canada,Descovy,2026-12,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8918,6998,10413,6094,11317,FALSE,FALSE,,8818.04,8818.04
+Canada,Descovy,2027-01,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8882,6997,10412,6093,11315,FALSE,FALSE,,7215.35,7215.35
+Canada,Descovy,2027-02,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,9044,6997,10412,6094,11316,FALSE,FALSE,,7831.03,7831.03
+Canada,Descovy,2027-03,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8451,6998,10412,6094,11316,FALSE,FALSE,,7829.33,7829.33
+Canada,Descovy,2027-04,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8940,6998,10412,6094,11316,FALSE,FALSE,,7788.8,7788.8
+Canada,Descovy,2027-05,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8420,6998,10412,6094,11316,FALSE,FALSE,,8719.77,8719.77
+Canada,Descovy,2027-06,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,9021,6997,10412,6094,11316,FALSE,FALSE,,8577.51,8577.51
+Canada,Descovy,2027-07,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8390,6998,10412,6094,11316,FALSE,FALSE,,9165.33,9165.33
+Canada,Descovy,2027-08,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8900,6998,10412,6094,11316,FALSE,FALSE,,8743.1,8743.1
+Canada,Descovy,2027-09,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8778,6998,10412,6094,11316,FALSE,FALSE,,8736.74,8736.74
+Canada,Descovy,2027-10,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8968,6998,10412,6094,11316,FALSE,FALSE,,8807,8807
+Canada,Descovy,2027-11,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8378,6998,10412,6094,11316,FALSE,FALSE,,10345.92,10345.92
+Canada,Descovy,2027-12,"Average of Top 3 (XGBoost, SARIMA, Theta)",,,8923,6998,10412,6094,11316,FALSE,FALSE,,9232.7,9232.7
+China,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,1260,,
+China,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,1247,,
+China,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,1151,,
+China,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,1151,,
+China,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,1103,1103,0
+China,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,1055,1055,1920
+Germany,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,1519,,
+Germany,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,1327,,
+Germany,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,1145,,
+Germany,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,1418,,
+Germany,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,1329,,
+Germany,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,1295,,
+Germany,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,2076,,
+Germany,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,1037,,
+Germany,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,1188,,
+Germany,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,1132,,
+Germany,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,1172,,
+Germany,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,1072,,
+Germany,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,1225,,
+Germany,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,904,,
+Germany,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,961,,
+Germany,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,857,,
+Germany,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,961,,
+Germany,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,1137,,
+Germany,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,1055,,
+Germany,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,941,,
+Germany,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,1000,,
+Germany,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,1031,,
+Germany,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,990,,
+Germany,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,975,,
+Germany,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,919,919,387
+Germany,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,846,846,348
+Germany,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,995,995,341
+Germany,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,1036,363,363
+Germany,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,927,326,326
+Germany,Descovy,2026-06,"Average of Top 3 (LightGBM, SARIMA)",,,928,408,1380,151,1638,FALSE,FALSE,,318,318
+Germany,Descovy,2026-07,"Average of Top 3 (LightGBM, SARIMA)",,,946,126,1715,0,2136,FALSE,FALSE,,339,339
+Germany,Descovy,2026-08,"Average of Top 3 (LightGBM, SARIMA)",,,972,6,1865,0,2357,FALSE,FALSE,,303,303
+Germany,Descovy,2026-09,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,1953,0,2494,FALSE,FALSE,,296,296
+Germany,Descovy,2026-10,"Average of Top 3 (LightGBM, SARIMA)",,,990,0,2042,0,2633,FALSE,FALSE,,315,315
+Germany,Descovy,2026-11,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2140,0,2783,FALSE,FALSE,,282,282
+Germany,Descovy,2026-12,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2230,0,2920,FALSE,FALSE,,274,274
+Germany,Descovy,2027-01,"Average of Top 3 (LightGBM, SARIMA)",,,946,0,2311,0,3043,FALSE,FALSE,,282,282
+Germany,Descovy,2027-02,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2386,0,3158,FALSE,FALSE,,244,244
+Germany,Descovy,2027-03,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2458,0,3269,FALSE,FALSE,,229,229
+Germany,Descovy,2027-04,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2528,0,3376,FALSE,FALSE,,232,232
+Germany,Descovy,2027-05,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2595,0,3477,FALSE,FALSE,,199,199
+Germany,Descovy,2027-06,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2658,0,3575,FALSE,FALSE,,184,184
+Germany,Descovy,2027-07,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2720,0,3669,FALSE,FALSE,,183,183
+Germany,Descovy,2027-08,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2780,0,3760,FALSE,FALSE,,154,154
+Germany,Descovy,2027-09,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2837,0,3849,FALSE,FALSE,,139,139
+Germany,Descovy,2027-10,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2893,0,3934,FALSE,FALSE,,135,135
+Germany,Descovy,2027-11,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,2948,0,4018,FALSE,FALSE,,109,109
+Germany,Descovy,2027-12,"Average of Top 3 (LightGBM, SARIMA)",,,972,0,3001,0,4099,FALSE,FALSE,,94,94
+Italy,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,5251,,
+Italy,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,4648,,
+Italy,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,4854,,
+Italy,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,3970,,
+Italy,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,3641,,
+Italy,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,4357,,
+Italy,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,5357,,
+Italy,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,2651,,
+Italy,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,3159,,
+Italy,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,4085,,
+Italy,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,3651,,
+Italy,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,2166,,
+Italy,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,5003,,
+Italy,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,3180,,
+Italy,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,3275,,
+Italy,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,2915,,
+Italy,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,3891,,
+Italy,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,3788,,
+Italy,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,3712,,
+Italy,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,2099,,
+Italy,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,2791,,
+Italy,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,3042,,
+Italy,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,2948,,
+Italy,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,2292,,
+Italy,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,4099,4099,3277
+Italy,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,2943,2943,2969
+Italy,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,3167,3167,2884
+Italy,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,2336,2586,2586
+Italy,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,2395,2743,2743
+Italy,Descovy,2026-06,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,3005,1751,3809,1257,4344,FALSE,FALSE,,3052,3052
+Italy,Descovy,2026-07,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2780,1654,3808,1136,4342,FALSE,FALSE,,3217,3217
+Italy,Descovy,2026-08,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2801,1551,3806,1001,4340,FALSE,FALSE,,1846,1846
+Italy,Descovy,2026-09,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2733,1442,3805,858,4339,FALSE,FALSE,,2105,2105
+Italy,Descovy,2026-10,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2882,1329,3804,708,4338,FALSE,FALSE,,2494,2494
+Italy,Descovy,2026-11,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2702,1213,3803,553,4357,FALSE,FALSE,,2429,2429
+Italy,Descovy,2026-12,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2737,1093,3803,393,4430,FALSE,FALSE,,1719,1719
+Italy,Descovy,2027-01,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2673,971,3802,229,4506,FALSE,FALSE,,2716,2716
+Italy,Descovy,2027-02,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2823,847,3802,62,4586,FALSE,FALSE,,2360,2360
+Italy,Descovy,2027-03,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2643,721,3840,0,4668,FALSE,FALSE,,2585,2585
+Italy,Descovy,2027-04,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2679,594,3880,0,4753,FALSE,FALSE,,2231,2231
+Italy,Descovy,2027-05,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2614,465,3922,0,4840,FALSE,FALSE,,2349,2349
+Italy,Descovy,2027-06,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2764,335,3965,0,4929,FALSE,FALSE,,2038,2038
+Italy,Descovy,2027-07,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2585,205,4008,0,5019,FALSE,FALSE,,2010,2010
+Italy,Descovy,2027-08,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2620,73,4053,0,5110,FALSE,FALSE,,1284,1284
+Italy,Descovy,2027-09,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2556,0,4098,0,5202,FALSE,FALSE,,1392,1392
+Italy,Descovy,2027-10,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2706,0,4144,0,5295,FALSE,FALSE,,1282,1282
+Italy,Descovy,2027-11,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2527,0,4190,0,5390,FALSE,FALSE,,1207,1207
+Italy,Descovy,2027-12,"Average of Top 3 (LightGBM, RegARIMA, Holt Linear)",,,2562,0,4237,0,5485,FALSE,FALSE,,1068,1068
+Japan,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,5884,,
+Japan,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,6064,,
+Japan,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,6907,,
+Japan,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,7913,,
+Japan,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,5994,,
+Japan,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,6088,,
+Japan,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,7255,,
+Japan,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,5631,,
+Japan,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,6058,,
+Japan,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,6944,,
+Japan,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,5487,,
+Japan,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,7308,,
+Japan,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,5086,,
+Japan,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,5090,,
+Japan,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,5739,,
+Japan,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,7154,,
+Japan,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,5372,,
+Japan,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,5252,,
+Japan,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,6297,,
+Japan,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,5068,,
+Japan,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,5354,,
+Japan,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,5898,,
+Japan,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,4631,,
+Japan,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,7305,,
+Japan,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,3809,3809,4800.5
+Japan,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,4396,4396,4194.25
+Japan,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,5343,5343,4808.88
+Japan,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,6308,6565.87,6565.87
+Japan,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,4272,4589.6,4589.6
+Japan,Descovy,2026-06,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5043,3558,5986,2913,6628,FALSE,FALSE,,4424.28,4424.28
+Japan,Descovy,2026-07,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5588,3562,6463,2907,6823,FALSE,FALSE,,5472.61,5472.61
+Japan,Descovy,2026-08,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5204,3470,6293,2803,6680,FALSE,FALSE,,4387.94,4387.94
+Japan,Descovy,2026-09,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5314,3376,6365,2697,6643,FALSE,FALSE,,4275.16,4275.16
+Japan,Descovy,2026-10,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5649,4011,6682,3319,7308,FALSE,FALSE,,5279.99,5279.99
+Japan,Descovy,2026-11,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5244,3275,6571,2651,7277,FALSE,FALSE,,4227.3,4227.3
+Japan,Descovy,2026-12,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5888,3816,7707,3096,8381,FALSE,FALSE,,5376,5122.71
+Japan,Descovy,2027-01,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4717,2510,5860,1774,6573,FALSE,FALSE,,4225.26,4225.26
+Japan,Descovy,2027-02,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4616,2409,5902,1658,6451,FALSE,FALSE,,3558.34,3558.34
+Japan,Descovy,2027-03,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4829,2308,6498,1540,7304,FALSE,FALSE,,4067.92,4067.92
+Japan,Descovy,2027-04,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5073,2587,6937,1803,7783,FALSE,FALSE,,5517.6,5517.6
+Japan,Descovy,2027-05,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4745,2484,6079,1682,6962,FALSE,FALSE,,3853.08,3853.08
+Japan,Descovy,2027-06,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4954,2379,6522,1559,7233,FALSE,FALSE,,3701.78,3701.78
+Japan,Descovy,2027-07,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5312,2369,7331,1531,8284,FALSE,FALSE,,4565.55,4565.55
+Japan,Descovy,2027-08,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4930,2263,6594,1407,7254,FALSE,FALSE,,3646.14,3646.14
+Japan,Descovy,2027-09,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4995,2157,6671,1281,7690,FALSE,FALSE,,3538.21,3538.21
+Japan,Descovy,2027-10,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5356,2780,7381,1884,8432,FALSE,FALSE,,4356.74,4356.74
+Japan,Descovy,2027-11,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,4968,2260,6549,1179,7412,FALSE,FALSE,,3472.78,3472.78
+Japan,Descovy,2027-12,"Average of Top 3 (Holt-Winters, LinReg + Quarterly, XGBoost)",,,5593,2563,8316,1627,9427,FALSE,FALSE,,4574.81,4574.81
+Puerto Rico,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,172,,
+Puerto Rico,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,237,,
+Puerto Rico,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,444,,
+Puerto Rico,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,149,,
+Puerto Rico,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,227,,
+Puerto Rico,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,248,,
+Puerto Rico,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,307,,
+Puerto Rico,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,363,,
+Puerto Rico,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,571,,
+Puerto Rico,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,408,,
+Puerto Rico,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,419,,
+Puerto Rico,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,744,,
+Puerto Rico,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,385,,
+Puerto Rico,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,142,,
+Puerto Rico,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,247,,
+Puerto Rico,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,372,,
+Puerto Rico,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,244,,
+Puerto Rico,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,300,,
+Puerto Rico,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,288,,
+Puerto Rico,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,306,,
+Puerto Rico,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,216,,
+Puerto Rico,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,376,,
+Puerto Rico,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,228,,
+Puerto Rico,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,516,,
+Puerto Rico,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,588,588,0
+Puerto Rico,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,348,348,0
+Puerto Rico,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,504,504,0
+Puerto Rico,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,529,0,0
+Puerto Rico,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,445,0,0
+Puerto Rico,Descovy,2026-06,"Average of Top 3 (XGBoost, Theta)",,,444,251,670,164,731,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2026-07,"Average of Top 3 (XGBoost, Theta)",,,466,231,646,138,752,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2026-08,"Average of Top 3 (XGBoost, Theta)",,,479,226,671,132,763,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2026-09,"Average of Top 3 (XGBoost, Theta)",,,454,224,628,131,782,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2026-10,"Average of Top 3 (XGBoost, Theta)",,,460,224,671,130,803,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2026-11,"Average of Top 3 (XGBoost, Theta)",,,483,223,702,130,805,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2026-12,"Average of Top 3 (XGBoost, Theta)",,,516,216,718,122,812,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-01,"Average of Top 3 (XGBoost, Theta)",,,494,178,756,58,876,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-02,"Average of Top 3 (XGBoost, Theta)",,,429,223,707,81,854,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-03,"Average of Top 3 (XGBoost, Theta)",,,380,223,701,90,845,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-04,"Average of Top 3 (XGBoost, Theta)",,,407,200,735,84,851,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-05,"Average of Top 3 (XGBoost, Theta)",,,395,180,755,59,876,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-06,"Average of Top 3 (XGBoost, Theta)",,,385,190,744,64,871,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-07,"Average of Top 3 (XGBoost, Theta)",,,381,193,741,79,855,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-08,"Average of Top 3 (XGBoost, Theta)",,,391,191,744,0,945,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-09,"Average of Top 3 (XGBoost, Theta)",,,367,145,789,16,919,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-10,"Average of Top 3 (XGBoost, Theta)",,,388,167,768,13,921,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-11,"Average of Top 3 (XGBoost, Theta)",,,388,157,778,0,1026,FALSE,FALSE,,0,0
+Puerto Rico,Descovy,2027-12,"Average of Top 3 (XGBoost, Theta)",,,453,133,802,0,977,FALSE,FALSE,,0,0
+Rest of ACE,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,6882,,
+Rest of ACE,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,7429,,
+Rest of ACE,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,6960,,
+Rest of ACE,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,8527,,
+Rest of ACE,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,11657,,
+Rest of ACE,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,7165,,
+Rest of ACE,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,8121,,
+Rest of ACE,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,6166,,
+Rest of ACE,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,6958,,
+Rest of ACE,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,9160,,
+Rest of ACE,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,8691,,
+Rest of ACE,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,9979,,
+Rest of ACE,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,6584,,
+Rest of ACE,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,6450,,
+Rest of ACE,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,6234,,
+Rest of ACE,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,6606,,
+Rest of ACE,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,10041,,
+Rest of ACE,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,6556,,
+Rest of ACE,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,7396,,
+Rest of ACE,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,6250,,
+Rest of ACE,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,8831,,
+Rest of ACE,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,8203,,
+Rest of ACE,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,10870,,
+Rest of ACE,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,7031,,
+Rest of ACE,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,6102,6102,6628.69
+Rest of ACE,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,5716,5716,6620.41
+Rest of ACE,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,5806,5806,7002.41
+Rest of ACE,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,6884,6796.56,6676.56
+Rest of ACE,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,6414,7016.65,9100.65
+Rest of ACE,Descovy,2026-06,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,6269,3881,8638,2622,9897,FALSE,FALSE,,8675.74,6757.74
+Rest of ACE,Descovy,2026-07,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,6179,3176,9046,1623,10600,FALSE,FALSE,,6723.96,6700.96
+Rest of ACE,Descovy,2026-08,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,6089,2562,9364,761,11165,FALSE,FALSE,,5311,5431
+Rest of ACE,Descovy,2026-09,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5998,2003,9626,0,11643,FALSE,FALSE,,6595.93,5395.93
+Rest of ACE,Descovy,2026-10,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5908,1485,9847,0,12061,FALSE,FALSE,,5415.34,5366.34
+Rest of ACE,Descovy,2026-11,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5818,997,10039,0,12432,FALSE,FALSE,,5203.53,5209.53
+Rest of ACE,Descovy,2026-12,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5728,533,10206,0,12767,FALSE,FALSE,,6393.91,6999.91
+Rest of ACE,Descovy,2027-01,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5638,88,10354,0,13072,FALSE,FALSE,,-1062.75,3822.57
+Rest of ACE,Descovy,2027-02,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5547,0,10486,0,13352,FALSE,FALSE,,-1606.3,3279.02
+Rest of ACE,Descovy,2027-03,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5457,0,10605,0,13611,FALSE,FALSE,,-2029.56,2855.76
+Rest of ACE,Descovy,2027-04,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5367,0,10711,0,13852,FALSE,FALSE,,-2124.57,2760.75
+Rest of ACE,Descovy,2027-05,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5277,0,10806,0,14077,FALSE,FALSE,,-2466.69,2418.63
+Rest of ACE,Descovy,2027-06,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5186,0,10893,0,14288,FALSE,FALSE,,-2553.26,2332.06
+Rest of ACE,Descovy,2027-07,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5096,0,10971,0,14486,FALSE,FALSE,,-2966.37,1918.95
+Rest of ACE,Descovy,2027-08,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,5006,0,11042,0,14672,FALSE,FALSE,,-3102.98,1782.34
+Rest of ACE,Descovy,2027-09,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,4916,0,11106,0,14849,FALSE,FALSE,,-3323.48,1561.84
+Rest of ACE,Descovy,2027-10,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,4825,0,11163,0,15015,FALSE,FALSE,,-3177.66,1707.66
+Rest of ACE,Descovy,2027-11,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,4735,0,11215,0,15174,FALSE,FALSE,,-3417.6,1467.72
+Rest of ACE,Descovy,2027-12,"Average of Top 3 (ARIMA, XGBoost, Theta)",,,4645,0,11262,0,15324,FALSE,FALSE,,-2558.69,2326.63
+Rest of ICR,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,8433,,
+Rest of ICR,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,9609,,
+Rest of ICR,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,1965,,
+Rest of ICR,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,4090,,
+Rest of ICR,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,3583,,
+Rest of ICR,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,8789,,
+Rest of ICR,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,9567,,
+Rest of ICR,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,3939,,
+Rest of ICR,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,3957,,
+Rest of ICR,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,2938,,
+Rest of ICR,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,5060,,
+Rest of ICR,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,4846,,
+Rest of ICR,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,6015,,
+Rest of ICR,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,6840,,
+Rest of ICR,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,13019,,
+Rest of ICR,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,4457,,
+Rest of ICR,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,9223,,
+Rest of ICR,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,5883,,
+Rest of ICR,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,2101,,
+Rest of ICR,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,7274,,
+Rest of ICR,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,4003,,
+Rest of ICR,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,9305,,
+Rest of ICR,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,1720,,
+Rest of ICR,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,2119,,
+Rest of ICR,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,3728,3728,5458
+Rest of ICR,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,1772,1772,5062
+Rest of ICR,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,2807,2807,3444
+Rest of ICR,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,3344,3870,2916
+Rest of ICR,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,2552,5599.4,6127
+Rest of ICR,Descovy,2026-06,Top-K Ensemble (24m),,1,2550,0,5315,0,6325,TRUE,TRUE,,12168,8149
+Rest of ICR,Descovy,2026-07,Top-K Ensemble (24m),,1,2361,0,5107,0,6375,TRUE,TRUE,,2532,6162
+Rest of ICR,Descovy,2026-08,Top-K Ensemble (24m),,1,2168,0,5288,0,6296,TRUE,TRUE,,2154,1944
+Rest of ICR,Descovy,2026-09,Top-K Ensemble (24m),,1,1973,0,5268,0,6825,TRUE,TRUE,,5110,8806
+Rest of ICR,Descovy,2026-10,Top-K Ensemble (24m),,1,1775,0,5087,0,6622,TRUE,TRUE,,2635,2363
+Rest of ICR,Descovy,2026-11,Top-K Ensemble (24m),,1,1575,0,4907,0,6096,TRUE,TRUE,,4759,10679
+Rest of ICR,Descovy,2026-12,Top-K Ensemble (24m),,1,1371,0,4699,0,5830,TRUE,TRUE,,9410.2,2316
+Rest of ICR,Descovy,2027-01,Top-K Ensemble (24m),,1,1165,0,5042,0,6768,TRUE,TRUE,,5137,8237
+Rest of ICR,Descovy,2027-02,Top-K Ensemble (24m),,1,955,0,5104,0,6329,TRUE,TRUE,,2347,2347
+Rest of ICR,Descovy,2027-03,Top-K Ensemble (24m),,1,743,0,4914,0,6472,TRUE,TRUE,,2670,11370
+Rest of ICR,Descovy,2027-04,Top-K Ensemble (24m),,1,528,0,4981,0,6558,TRUE,TRUE,,3158,2158
+Rest of ICR,Descovy,2027-05,Top-K Ensemble (24m),,1,311,0,5002,0,6613,TRUE,TRUE,,10167,10167
+Rest of ICR,Descovy,2027-06,Top-K Ensemble (24m),,1,90,0,4863,0,6976,TRUE,TRUE,,1942,1941
+Rest of ICR,Descovy,2027-07,Top-K Ensemble (24m),,1,0,0,4853,0,6540,TRUE,TRUE,,4012,11012
+Rest of ICR,Descovy,2027-08,Top-K Ensemble (24m),,1,0,0,4901,0,7373,TRUE,TRUE,,2013,1963
+Rest of ICR,Descovy,2027-09,Top-K Ensemble (24m),,1,0,0,5195,0,7967,TRUE,TRUE,,8077,8077
+Rest of ICR,Descovy,2027-10,Top-K Ensemble (24m),,1,0,0,5595,0,7456,TRUE,TRUE,,3784,8284
+Rest of ICR,Descovy,2027-11,Top-K Ensemble (24m),,1,0,0,6052,0,9222,TRUE,TRUE,,4308,4058
+Rest of ICR,Descovy,2027-12,Top-K Ensemble (24m),,1,0,0,5968,0,9375,TRUE,TRUE,,24122,2125
+Spain,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,2739,,
+Spain,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,2316,,
+Spain,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,2415,,
+Spain,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,2261,,
+Spain,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,2517,,
+Spain,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,1902,,
+Spain,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,3311,,
+Spain,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,1518,,
+Spain,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,2085,,
+Spain,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,2250,,
+Spain,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,2015,,
+Spain,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,1893,,
+Spain,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,2488,,
+Spain,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,2027,,
+Spain,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,1785,,
+Spain,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,2227,,
+Spain,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,1997,,
+Spain,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,1918,,
+Spain,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,2330,,
+Spain,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,1698,,
+Spain,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,2200,,
+Spain,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,2073,,
+Spain,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,1685,,
+Spain,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,1914,,
+Spain,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,2285,2285,2332.56
+Spain,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,1802,1802,2307.56
+Spain,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,1975,1975,2277.56
+Spain,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,1878,2257.56,2257.56
+Spain,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,1943,2222.56,2222.56
+Spain,Descovy,2026-06,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1842,1310,2272,1055,2528,FALSE,FALSE,,2197.56,2197.56
+Spain,Descovy,2026-07,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,2147,1429,2672,1171,2811,FALSE,FALSE,,2157.56,2157.56
+Spain,Descovy,2026-08,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1683,1040,2389,870,2649,FALSE,FALSE,,2127.56,2127.56
+Spain,Descovy,2026-09,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1882,1386,2378,1123,2641,FALSE,FALSE,,2092.56,2092.56
+Spain,Descovy,2026-10,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1941,1195,2265,929,2485,FALSE,FALSE,,2052.56,2052.56
+Spain,Descovy,2026-11,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1779,1143,2244,903,2456,FALSE,FALSE,,2012.56,2012.56
+Spain,Descovy,2026-12,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1825,1150,2244,878,2449,FALSE,FALSE,,1972.56,1972.56
+Spain,Descovy,2027-01,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,2029,1402,2589,1127,2867,FALSE,FALSE,,1034,1034
+Spain,Descovy,2027-02,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1879,1270,2431,976,2710,FALSE,FALSE,,628,628
+Spain,Descovy,2027-03,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1904,1265,2433,955,2743,FALSE,FALSE,,285,285
+Spain,Descovy,2027-04,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1890,1090,2375,803,2701,FALSE,FALSE,,205,205
+Spain,Descovy,2027-05,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1861,1066,2383,763,2722,FALSE,FALSE,,163,163
+Spain,Descovy,2027-06,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1774,825,2244,471,2511,FALSE,FALSE,,110,110
+Spain,Descovy,2027-07,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,2040,1158,2931,860,3298,FALSE,FALSE,,77,77
+Spain,Descovy,2027-08,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1688,550,2273,170,2576,FALSE,FALSE,,61,61
+Spain,Descovy,2027-09,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1841,960,2438,567,2830,FALSE,FALSE,,41,41
+Spain,Descovy,2027-10,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1875,915,2492,564,2896,FALSE,FALSE,,40,40
+Spain,Descovy,2027-11,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1773,709,2277,293,2693,FALSE,FALSE,,24,24
+Spain,Descovy,2027-12,"Average of Top 3 (Holt-Winters, XGBoost, ARIMA)",,,1790,731,2341,303,2769,FALSE,FALSE,,24,24
+UK,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,10849,,
+UK,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,10615,,
+UK,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,11008,,
+UK,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,9759,,
+UK,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,11573,,
+UK,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,10298,,
+UK,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,14387,,
+UK,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,7022,,
+UK,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,9765,,
+UK,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,11228,,
+UK,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,11500,,
+UK,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,10417,,
+UK,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,9138,,
+UK,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,10064,,
+UK,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,10143,,
+UK,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,11268,,
+UK,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,10347,,
+UK,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,10296,,
+UK,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,11055,,
+UK,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,9715,,
+UK,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,9933,,
+UK,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,11535,,
+UK,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,10659,,
+UK,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,9151,,
+UK,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,9893,9893,10152
+UK,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,9255,9255,9803
+UK,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,10921,10921,10145
+UK,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,10410,9475,9475
+UK,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,9126,9770,9770
+UK,Descovy,2026-06,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9878,8072,11767,7090,12749,FALSE,FALSE,,9461,9461
+UK,Descovy,2026-07,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9946,8022,11753,7031,12744,FALSE,FALSE,,9610,9610
+UK,Descovy,2026-08,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,10312,7972,11741,6971,12742,FALSE,FALSE,,9669,9669
+UK,Descovy,2026-09,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,10105,7921,11729,6909,12741,FALSE,FALSE,,9603,9603
+UK,Descovy,2026-10,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9622,7868,11718,6845,12741,FALSE,FALSE,,9864,9864
+UK,Descovy,2026-11,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9841,7814,11709,6780,12744,FALSE,FALSE,,9241,9241
+UK,Descovy,2026-12,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9939,7759,11701,6713,12748,FALSE,FALSE,,9168,9168
+UK,Descovy,2027-01,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9696,7704,11693,6644,12753,FALSE,FALSE,,8553,8553
+UK,Descovy,2027-02,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9700,7647,11687,6574,12760,FALSE,FALSE,,8198,8198
+UK,Descovy,2027-03,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9812,7589,11681,6503,12768,FALSE,FALSE,,7864,7864
+UK,Descovy,2027-04,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9949,7531,11677,6430,12778,FALSE,FALSE,,6668,6668
+UK,Descovy,2027-05,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9692,7472,11673,6356,12789,FALSE,FALSE,,6654,6654
+UK,Descovy,2027-06,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9845,7411,11670,6280,12801,FALSE,FALSE,,6143,6143
+UK,Descovy,2027-07,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9687,7350,11668,6204,12815,FALSE,FALSE,,5898,5898
+UK,Descovy,2027-08,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9785,7289,11666,6126,12829,FALSE,FALSE,,5285,5285
+UK,Descovy,2027-09,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9552,7226,11666,6047,12845,FALSE,FALSE,,5316,5316
+UK,Descovy,2027-10,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9598,7163,11666,5967,12862,FALSE,FALSE,,4652,4652
+UK,Descovy,2027-11,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9886,7099,11666,5886,12879,FALSE,FALSE,,4666,4666
+UK,Descovy,2027-12,"Average of Top 3 (RegARIMA, Linear Regression, LightGBM)",,,9585,7035,11668,5804,12898,FALSE,FALSE,,4226,4226
+US,Descovy,2024-01,Actual,,,,,,,,TRUE,TRUE,189403,,
+US,Descovy,2024-02,Actual,,,,,,,,TRUE,TRUE,171274,,
+US,Descovy,2024-03,Actual,,,,,,,,TRUE,TRUE,165629,,
+US,Descovy,2024-04,Actual,,,,,,,,TRUE,TRUE,189359,,
+US,Descovy,2024-05,Actual,,,,,,,,TRUE,TRUE,204683,,
+US,Descovy,2024-06,Actual,,,,,,,,TRUE,TRUE,181081,,
+US,Descovy,2024-07,Actual,,,,,,,,TRUE,TRUE,230863,,
+US,Descovy,2024-08,Actual,,,,,,,,TRUE,TRUE,176378,,
+US,Descovy,2024-09,Actual,,,,,,,,TRUE,TRUE,177776,,
+US,Descovy,2024-10,Actual,,,,,,,,TRUE,TRUE,228364,,
+US,Descovy,2024-11,Actual,,,,,,,,TRUE,TRUE,197446,,
+US,Descovy,2024-12,Actual,,,,,,,,TRUE,TRUE,216698,,
+US,Descovy,2025-01,Actual,,,,,,,,TRUE,TRUE,196453,,
+US,Descovy,2025-02,Actual,,,,,,,,TRUE,TRUE,178231,,
+US,Descovy,2025-03,Actual,,,,,,,,TRUE,TRUE,211683,,
+US,Descovy,2025-04,Actual,,,,,,,,TRUE,TRUE,253975,,
+US,Descovy,2025-05,Actual,,,,,,,,TRUE,TRUE,212247,,
+US,Descovy,2025-06,Actual,,,,,,,,TRUE,TRUE,205528,,
+US,Descovy,2025-07,Actual,,,,,,,,TRUE,TRUE,262627,,
+US,Descovy,2025-08,Actual,,,,,,,,TRUE,TRUE,213634,,
+US,Descovy,2025-09,Actual,,,,,,,,TRUE,TRUE,226824,,
+US,Descovy,2025-10,Actual,,,,,,,,TRUE,TRUE,257313,,
+US,Descovy,2025-11,Actual,,,,,,,,TRUE,TRUE,217720,,
+US,Descovy,2025-12,Actual,,,,,,,,TRUE,TRUE,274726,,
+US,Descovy,2026-01,Actual,,,,,,,,TRUE,TRUE,201472,201472,219230.83
+US,Descovy,2026-02,Actual,,,,,,,,TRUE,TRUE,216952,216952,211035.31
+US,Descovy,2026-03,Actual,,,,,,,,TRUE,TRUE,242611,242611,251134.9
+US,Descovy,2026-04,Actual,,,,,,,,TRUE,TRUE,258715,267276,269472.13
+US,Descovy,2026-05,Actual,,,,,,,,TRUE,TRUE,224953,224395,234109.25
+US,Descovy,2026-06,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,236449,193204,284931,180154,301875,FALSE,FALSE,,230689,257188.59
+US,Descovy,2026-07,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,248739,198267,289182,175409,306287,FALSE,FALSE,,274575,274116.76
+US,Descovy,2026-08,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,250742,193148,291996,173570,309273,FALSE,FALSE,,235665,229239.69
+US,Descovy,2026-09,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,254605,199169,294828,167977,312289,FALSE,FALSE,,282763,271283.77
+US,Descovy,2026-10,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,253971,189257,307576,160812,325230,FALSE,FALSE,,262964,256690.47
+US,Descovy,2026-11,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,258192,180436,310447,156043,328304,FALSE,FALSE,,244725,256188.37
+US,Descovy,2026-12,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,255251,180485,313335,157604,331404,FALSE,FALSE,,301636,317623.61
+US,Descovy,2027-01,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,233237,172528,296665,144507,324685,FALSE,FALSE,,226359,229097.11
+US,Descovy,2027-02,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,236563,176495,292322,143743,325074,FALSE,FALSE,,220511,223309.07
+US,Descovy,2027-03,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,243310,172401,296040,139290,329151,FALSE,FALSE,,239755,268624.96
+US,Descovy,2027-04,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,252620,170735,313699,146004,332706,FALSE,FALSE,,252610,258196.51
+US,Descovy,2027-05,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,247431,164991,316667,127564,340126,FALSE,FALSE,,244739,241175.87
+US,Descovy,2027-06,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,245454,160731,319649,127355,339959,FALSE,FALSE,,263365,284361.54
+US,Descovy,2027-07,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,259757,161315,324103,128659,343897,FALSE,FALSE,,261538,253243.45
+US,Descovy,2027-08,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,256179,160373,327112,117130,349432,FALSE,FALSE,,241045,233343.23
+US,Descovy,2027-09,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,263540,154981,330133,114592,351595,FALSE,FALSE,,249728,294006.82
+US,Descovy,2027-10,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,263440,148425,343062,116638,363705,FALSE,FALSE,,265411,260236.73
+US,Descovy,2027-11,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,264916,136563,346107,92849,372587,FALSE,FALSE,,248838,262575.72
+US,Descovy,2027-12,"Average of Top 3 (LightGBM, LinReg + Quarterly, Theta)",,,267380,140604,349163,91922,373138,FALSE,FALSE,,238502,328396.25
+US Region,Descovy,2024-01,Aggregate,,,,,,,,TRUE,TRUE,189575,,
+US Region,Descovy,2024-02,Aggregate,,,,,,,,TRUE,TRUE,171511,,
+US Region,Descovy,2024-03,Aggregate,,,,,,,,TRUE,TRUE,166073,,
+US Region,Descovy,2024-04,Aggregate,,,,,,,,TRUE,TRUE,189508,,
+US Region,Descovy,2024-05,Aggregate,,,,,,,,TRUE,TRUE,204910,,
+US Region,Descovy,2024-06,Aggregate,,,,,,,,TRUE,TRUE,181329,,
+US Region,Descovy,2024-07,Aggregate,,,,,,,,TRUE,TRUE,231170,,
+US Region,Descovy,2024-08,Aggregate,,,,,,,,TRUE,TRUE,176741,,
+US Region,Descovy,2024-09,Aggregate,,,,,,,,TRUE,TRUE,178347,,
+US Region,Descovy,2024-10,Aggregate,,,,,,,,TRUE,TRUE,228772,,
+US Region,Descovy,2024-11,Aggregate,,,,,,,,TRUE,TRUE,197865,,
+US Region,Descovy,2024-12,Aggregate,,,,,,,,TRUE,TRUE,217442,,
+US Region,Descovy,2025-01,Aggregate,,,,,,,,TRUE,TRUE,196838,,
+US Region,Descovy,2025-02,Aggregate,,,,,,,,TRUE,TRUE,178373,,
+US Region,Descovy,2025-03,Aggregate,,,,,,,,TRUE,TRUE,211930,,
+US Region,Descovy,2025-04,Aggregate,,,,,,,,TRUE,TRUE,254347,,
+US Region,Descovy,2025-05,Aggregate,,,,,,,,TRUE,TRUE,212491,,
+US Region,Descovy,2025-06,Aggregate,,,,,,,,TRUE,TRUE,205828,,
+US Region,Descovy,2025-07,Aggregate,,,,,,,,TRUE,TRUE,262915,,
+US Region,Descovy,2025-08,Aggregate,,,,,,,,TRUE,TRUE,213940,,
+US Region,Descovy,2025-09,Aggregate,,,,,,,,TRUE,TRUE,227040,,
+US Region,Descovy,2025-10,Aggregate,,,,,,,,TRUE,TRUE,257689,,
+US Region,Descovy,2025-11,Aggregate,,,,,,,,TRUE,TRUE,217948,,
+US Region,Descovy,2025-12,Aggregate,,,,,,,,TRUE,TRUE,275242,,
+US Region,Descovy,2026-01,Aggregate,,,,,,,,TRUE,TRUE,202060,202060,219230.83
+US Region,Descovy,2026-02,Aggregate,,,,,,,,TRUE,TRUE,217300,217300,211035.31
+US Region,Descovy,2026-03,Aggregate,,,,,,,,TRUE,TRUE,243115,243115,251134.9
+US Region,Descovy,2026-04,Aggregate,,,,,,,,TRUE,TRUE,259244,267276,269472.13
+US Region,Descovy,2026-05,Aggregate,,,,,,,,TRUE,TRUE,225398,224395,234109.25
+US Region,Descovy,2026-06,Aggregate,,,236893,191029,282757,176032,297754,TRUE,TRUE,,230689,257188.59
+US Region,Descovy,2026-07,Aggregate,,,249204,203746,294662,183764,314644,TRUE,TRUE,,274575,274116.76
+US Region,Descovy,2026-08,Aggregate,,,251221,201797,300645,183369,319073,TRUE,TRUE,,235665,229239.69
+US Region,Descovy,2026-09,Aggregate,,,255059,207228,302889,182902,327215,TRUE,TRUE,,282763,271283.77
+US Region,Descovy,2026-10,Aggregate,,,254431,195271,313591,172221,336641,TRUE,TRUE,,262964,256690.47
+US Region,Descovy,2026-11,Aggregate,,,258676,193670,323682,172545,344807,TRUE,TRUE,,244725,256188.37
+US Region,Descovy,2026-12,Aggregate,,,255767,189342,322192,168866,342668,TRUE,TRUE,,301636,317623.61
+US Region,Descovy,2027-01,Aggregate,,,233731,171661,295800,143641,323820,TRUE,TRUE,,226359,229097.11
+US Region,Descovy,2027-02,Aggregate,,,236992,179078,294906,146326,327658,TRUE,TRUE,,220511,223309.07
+US Region,Descovy,2027-03,Aggregate,,,243690,181870,305510,148759,338622,TRUE,TRUE,,239755,268624.96
+US Region,Descovy,2027-04,Aggregate,,,253027,181544,324510,159675,346379,TRUE,TRUE,,252610,258196.51
+US Region,Descovy,2027-05,Aggregate,,,247826,171988,323664,141544,354108,TRUE,TRUE,,244739,241175.87
+US Region,Descovy,2027-06,Aggregate,,,245839,166379,325299,139537,352142,TRUE,TRUE,,263365,284361.54
+US Region,Descovy,2027-07,Aggregate,,,260138,178743,341533,152519,367758,TRUE,TRUE,,261538,253243.45
+US Region,Descovy,2027-08,Aggregate,,,256570,173200,339940,140418,372722,TRUE,TRUE,,241045,233343.23
+US Region,Descovy,2027-09,Aggregate,,,263907,176330,351483,145404,382409,TRUE,TRUE,,249728,294006.82
+US Region,Descovy,2027-10,Aggregate,,,263828,166510,361147,140294,387363,TRUE,TRUE,,265411,260236.73
+US Region,Descovy,2027-11,Aggregate,,,265304,160532,370077,125434,405174,TRUE,TRUE,,248838,262575.72
+US Region,Descovy,2027-12,Aggregate,,,267833,163553,372113,127224,408442,TRUE,TRUE,,238502,328396.25
+WW Aggregate,Descovy,2024-01,Aggregate,,,,,,,,TRUE,TRUE,239550,,
+WW Aggregate,Descovy,2024-02,Aggregate,,,,,,,,TRUE,TRUE,220005,,
+WW Aggregate,Descovy,2024-03,Aggregate,,,,,,,,TRUE,TRUE,207353,,
+WW Aggregate,Descovy,2024-04,Aggregate,,,,,,,,TRUE,TRUE,233963,,
+WW Aggregate,Descovy,2024-05,Aggregate,,,,,,,,TRUE,TRUE,253039,,
+WW Aggregate,Descovy,2024-06,Aggregate,,,,,,,,TRUE,TRUE,226661,,
+WW Aggregate,Descovy,2024-07,Aggregate,,,,,,,,TRUE,TRUE,290502,,
+WW Aggregate,Descovy,2024-08,Aggregate,,,,,,,,TRUE,TRUE,210467,,
+WW Aggregate,Descovy,2024-09,Aggregate,,,,,,,,TRUE,TRUE,220021,,
+WW Aggregate,Descovy,2024-10,Aggregate,,,,,,,,TRUE,TRUE,275641,,
+WW Aggregate,Descovy,2024-11,Aggregate,,,,,,,,TRUE,TRUE,243884,,
+WW Aggregate,Descovy,2024-12,Aggregate,,,,,,,,TRUE,TRUE,265758,,
+WW Aggregate,Descovy,2025-01,Aggregate,,,,,,,,TRUE,TRUE,239777,,
+WW Aggregate,Descovy,2025-02,Aggregate,,,,,,,,TRUE,TRUE,222875,,
+WW Aggregate,Descovy,2025-03,Aggregate,,,,,,,,TRUE,TRUE,261036,,
+WW Aggregate,Descovy,2025-04,Aggregate,,,,,,,,TRUE,TRUE,299033,,
+WW Aggregate,Descovy,2025-05,Aggregate,,,,,,,,TRUE,TRUE,264766,,
+WW Aggregate,Descovy,2025-06,Aggregate,,,,,,,,TRUE,TRUE,248385,,
+WW Aggregate,Descovy,2025-07,Aggregate,,,,,,,,TRUE,TRUE,304552,,
+WW Aggregate,Descovy,2025-08,Aggregate,,,,,,,,TRUE,TRUE,255432,,
+WW Aggregate,Descovy,2025-09,Aggregate,,,,,,,,TRUE,TRUE,271208,,
+WW Aggregate,Descovy,2025-10,Aggregate,,,,,,,,TRUE,TRUE,308769,,
+WW Aggregate,Descovy,2025-11,Aggregate,,,,,,,,TRUE,TRUE,258967,,
+WW Aggregate,Descovy,2025-12,Aggregate,,,,,,,,TRUE,TRUE,314624,,
+WW Aggregate,Descovy,2026-01,Aggregate,,,,,,,,TRUE,TRUE,242476,242476,261111.5
+WW Aggregate,Descovy,2026-02,Aggregate,,,,,,,,TRUE,TRUE,251951,251951,249827.92
+WW Aggregate,Descovy,2026-03,Aggregate,,,,,,,,TRUE,TRUE,286102,286102,291445.12
+WW Aggregate,Descovy,2026-04,Aggregate,,,,,,,,TRUE,TRUE,298932,306638.45,307760.58
+WW Aggregate,Descovy,2026-05,Aggregate,,,,,,,,TRUE,TRUE,260938,264998.06,279243.91
+WW Aggregate,Descovy,2026-06,Aggregate,,,275460,229369,321551,214253,336667,TRUE,TRUE,,279187.43,299750.02
+WW Aggregate,Descovy,2026-07,Aggregate,,,287668,241928,333408,221823,353513,TRUE,TRUE,,314731.14,318455.9
+WW Aggregate,Descovy,2026-08,Aggregate,,,289356,239634,339079,221057,357655,TRUE,TRUE,,269820.44,263305.13
+WW Aggregate,Descovy,2026-09,Aggregate,,,292802,244630,340974,220162,365441,TRUE,TRUE,,321189.67,312206.44
+WW Aggregate,Descovy,2026-10,Aggregate,,,292148,232691,351605,209499,374797,TRUE,TRUE,,299435.19,292840.66
+WW Aggregate,Descovy,2026-11,Aggregate,,,294983,229677,360288,208416,381549,TRUE,TRUE,,282758.15,300147.52
+WW Aggregate,Descovy,2026-12,Aggregate,,,293144,226397,359891,205790,380498,TRUE,TRUE,,346015.71,354013.83
+WW Aggregate,Descovy,2027-01,Aggregate,,,269476,207036,331915,178923,360029,TRUE,TRUE,,254458.86,267102.29
+WW Aggregate,Descovy,2027-02,Aggregate,,,272529,214202,330856,181395,363663,TRUE,TRUE,,244071.07,251754.46
+WW Aggregate,Descovy,2027-03,Aggregate,,,278501,216279,340724,183094,373909,TRUE,TRUE,,264599.69,307630.97
+WW Aggregate,Descovy,2027-04,Aggregate,,,288425,216582,360267,194571,382278,TRUE,TRUE,,276285.83,285757.66
+WW Aggregate,Descovy,2027-05,Aggregate,,,281717,205542,357891,174992,388442,TRUE,TRUE,,274377.16,275699.35
+WW Aggregate,Descovy,2027-06,Aggregate,,,280446,200654,360237,173679,387213,TRUE,TRUE,,283508.03,311308.89
+WW Aggregate,Descovy,2027-07,Aggregate,,,294219,212482,375957,186120,402318,TRUE,TRUE,,285730.51,288073.28
+WW Aggregate,Descovy,2027-08,Aggregate,,,290471,206769,374173,173866,407076,TRUE,TRUE,,259128.26,256261.81
+WW Aggregate,Descovy,2027-09,Aggregate,,,297516,209613,385419,178544,416487,TRUE,TRUE,,273644.47,324728.61
+WW Aggregate,Descovy,2027-10,Aggregate,,,298129,200506,395752,174142,422116,TRUE,TRUE,,286442.08,289501.13
+WW Aggregate,Descovy,2027-11,Aggregate,,,298543,193482,403603,158243,438842,TRUE,TRUE,,269553.1,287926.14
+WW Aggregate,Descovy,2027-12,Aggregate,,,301902,197313,406491,160837,442967,TRUE,TRUE,,279284.82,352067.39
+Canada,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,1390,,
+Canada,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,1264,,
+Canada,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,1392,,
+Canada,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,1207,,
+Canada,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,1277,,
+Canada,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,1513,,
+Canada,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,1084,,
+Canada,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,1196,,
+Canada,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,1156,,
+Canada,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,1306,,
+Canada,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,1314,,
+Canada,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,1733,,
+Canada,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,1042,,
+Canada,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,1365,,
+Canada,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,1344,,
+Canada,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,1601,,
+Canada,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,1145,,
+Canada,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,1576,,
+Canada,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,1404,,
+Canada,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,1619,,
+Canada,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,1369,,
+Canada,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,1798,,
+Canada,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,1661,,
+Canada,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,1926,,
+Canada,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,1513,1513,1548
+Canada,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,1272,1272,1591
+Canada,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,1837,1837,1658
+Canada,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,1546,1743,1743
+Canada,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,1903,1825,1825
+Canada,Trodelvy,2026-06,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1664,1377,2101,1249,2230,FALSE,FALSE,,1914,1914
+Canada,Trodelvy,2026-07,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1765,1427,2090,1251,2266,FALSE,FALSE,,2003,2003
+Canada,Trodelvy,2026-08,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1723,1433,2121,1250,2303,FALSE,FALSE,,2069,2069
+Canada,Trodelvy,2026-09,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1790,1432,2155,1235,2353,FALSE,FALSE,,2135,2135
+Canada,Trodelvy,2026-10,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1747,1419,2205,1245,2383,FALSE,FALSE,,2215,2215
+Canada,Trodelvy,2026-11,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1800,1446,2219,1241,2425,FALSE,FALSE,,2288,2288
+Canada,Trodelvy,2026-12,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1772,1433,2265,1235,2468,FALSE,FALSE,,2339,2339
+Canada,Trodelvy,2027-01,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1824,1428,2306,1180,2553,FALSE,FALSE,,2378,2378
+Canada,Trodelvy,2027-02,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1849,1453,2325,1151,2619,FALSE,FALSE,,2428,2428
+Canada,Trodelvy,2027-03,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1796,1454,2361,1054,2753,FALSE,FALSE,,2479,2479
+Canada,Trodelvy,2027-04,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1873,1418,2425,1142,2701,FALSE,FALSE,,2528,2528
+Canada,Trodelvy,2027-05,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1821,1455,2434,1194,2695,FALSE,FALSE,,2565,2565
+Canada,Trodelvy,2027-06,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1898,1448,2472,1138,2779,FALSE,FALSE,,2592,2592
+Canada,Trodelvy,2027-07,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1846,1454,2510,1174,2790,FALSE,FALSE,,2612,2612
+Canada,Trodelvy,2027-08,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1910,1410,2580,1109,2880,FALSE,FALSE,,2622,2622
+Canada,Trodelvy,2027-09,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1935,1452,2586,1151,2887,FALSE,FALSE,,2614,2614
+Canada,Trodelvy,2027-10,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1935,1451,2624,1095,2968,FALSE,FALSE,,2612,2612
+Canada,Trodelvy,2027-11,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1907,1406,2693,1054,3046,FALSE,FALSE,,2612,2612
+Canada,Trodelvy,2027-12,"Average of Top 3 (Theta, Linear Regression, XGBoost)",,,1907,1448,2702,1093,3042,FALSE,FALSE,,2610,2610
+China,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,13244,,
+China,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,1545,,
+China,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,5411,,
+China,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,2000,,
+China,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,4199,,
+China,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,2610,,
+China,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,3653,,
+China,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,4017,,
+China,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,5011,,
+China,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,1258,,
+China,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,4683,,
+China,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,3715,,
+China,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,8357,,
+China,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,1558,,
+China,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,2113,,
+China,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,10715,,
+China,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,2693,,
+China,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,4285,,
+China,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,5171,,
+China,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,3059,,
+China,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,3851,,
+China,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,1990,,
+China,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,2680,,
+China,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,6054,6054,4554
+China,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,2807,2807,4381
+China,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,2939,2939,4710
+China,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,2939,2939,4436
+China,Trodelvy,2026-06,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2592,3200
+China,Trodelvy,2026-07,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2788,5655
+China,Trodelvy,2026-08,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2433,5463
+China,Trodelvy,2026-09,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2244,5016
+China,Trodelvy,2026-10,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2747,5671
+China,Trodelvy,2026-11,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2450,5950
+China,Trodelvy,2026-12,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2480,5998
+China,Trodelvy,2027-01,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2770,5804
+China,Trodelvy,2027-02,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2554,6499
+China,Trodelvy,2027-03,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2563,6563
+China,Trodelvy,2027-04,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2733,6496
+China,Trodelvy,2027-05,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2445,6786
+China,Trodelvy,2027-06,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2783,8142
+China,Trodelvy,2027-07,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2822,8812
+China,Trodelvy,2027-08,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,3022,8217
+China,Trodelvy,2027-09,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2782,7814
+China,Trodelvy,2027-10,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,3196,8509
+China,Trodelvy,2027-11,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,2287,8517
+China,Trodelvy,2027-12,SARIMA (9m),,9,2582,200,4965,0,6226,FALSE,TRUE,,4087,8446
+France,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,9691,,
+France,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,9172,,
+France,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,9304,,
+France,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,10144,,
+France,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,9751,,
+France,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,8721,,
+France,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,12084,,
+France,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,7731,,
+France,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,8399,,
+France,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,10398,,
+France,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,9514,,
+France,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,10001,,
+France,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,11740,,
+France,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,9756,,
+France,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,10387,,
+France,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,10968,,
+France,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,10249,,
+France,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,10444,,
+France,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,11582,,
+France,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,9383,,
+France,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,11136,,
+France,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,12160,,
+France,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,10639,,
+France,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,11262,,
+France,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,11941,11941,11384.66
+France,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,10267,10267,11760.26
+France,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,11989,11989,11897.66
+France,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,11905,12006.69,12006.69
+France,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,11075,12106.15,12106.15
+France,Trodelvy,2026-06,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11565,9722,13005,8850,13877,FALSE,FALSE,,12207.17,12207.17
+France,Trodelvy,2026-07,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11615,9023,13666,7790,14900,FALSE,FALSE,,12283.94,12283.94
+France,Trodelvy,2026-08,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11675,8475,14161,6964,15672,FALSE,FALSE,,12046.63,12046.63
+France,Trodelvy,2026-09,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11728,8000,14566,6255,16310,FALSE,FALSE,,11811.14,11811.14
+France,Trodelvy,2026-10,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11787,7568,14909,5618,16859,FALSE,FALSE,,11910.03,11910.03
+France,Trodelvy,2026-11,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11841,7166,15207,5030,17344,FALSE,FALSE,,11996.1,11996.1
+France,Trodelvy,2026-12,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11898,6783,15469,4476,17776,FALSE,FALSE,,12162.58,12162.58
+France,Trodelvy,2027-01,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,11953,6414,15700,3947,18166,FALSE,FALSE,,12578.4,12578.4
+France,Trodelvy,2027-02,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12010,6055,15904,3438,18520,FALSE,FALSE,,12776,12776
+France,Trodelvy,2027-03,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12065,5702,16084,2944,18842,FALSE,FALSE,,12768.57,12768.57
+France,Trodelvy,2027-04,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12121,5354,16243,2462,19135,FALSE,FALSE,,12718.07,12718.07
+France,Trodelvy,2027-05,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12177,5009,16382,1988,19403,FALSE,FALSE,,12662.22,12662.22
+France,Trodelvy,2027-06,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12233,4666,16503,1521,19647,FALSE,FALSE,,12601.52,12601.52
+France,Trodelvy,2027-07,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12289,4322,16607,1060,19870,FALSE,FALSE,,12527.54,12527.54
+France,Trodelvy,2027-08,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12345,3979,16694,601,20071,FALSE,FALSE,,12150.79,12150.79
+France,Trodelvy,2027-09,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12401,3633,16766,145,20254,FALSE,FALSE,,11782.86,11782.86
+France,Trodelvy,2027-10,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12457,3286,16823,0,20418,FALSE,FALSE,,11727.78,11727.78
+France,Trodelvy,2027-11,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12513,2936,16865,0,20565,FALSE,FALSE,,11675.15,11675.15
+France,Trodelvy,2027-12,"Average of Top 3 (Linear Regression, Theta, RegARIMA)",,,12569,2583,16894,0,20695,FALSE,FALSE,,11704.39,11704.39
+Germany,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,8696,,
+Germany,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,7722,,
+Germany,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,7850,,
+Germany,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,8293,,
+Germany,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,8476,,
+Germany,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,8246,,
+Germany,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,12447,,
+Germany,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,5095,,
+Germany,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,8544,,
+Germany,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,8791,,
+Germany,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,8270,,
+Germany,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,9864,,
+Germany,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,7411,,
+Germany,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,7857,,
+Germany,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,7618,,
+Germany,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,8797,,
+Germany,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,8481,,
+Germany,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,8622,,
+Germany,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,9390,,
+Germany,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,8353,,
+Germany,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,8497,,
+Germany,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,9456,,
+Germany,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,9297,,
+Germany,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,10512,,
+Germany,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,8478,8478,7991
+Germany,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,8198,8198,7436
+Germany,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,11102,11102,7898
+Germany,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,6916,8248,8248
+Germany,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,8053,8389,8389
+Germany,Trodelvy,2026-06,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8934,6939,10325,6214,11120,FALSE,FALSE,,8173,8173
+Germany,Trodelvy,2026-07,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9195,7313,10352,6505,11160,FALSE,FALSE,,8934,8934
+Germany,Trodelvy,2026-08,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9196,7288,10381,6467,11203,FALSE,FALSE,,8485,8485
+Germany,Trodelvy,2026-09,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8780,7262,10412,6425,11248,FALSE,FALSE,,8639,8639
+Germany,Trodelvy,2026-10,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9071,7234,11386,6381,12165,FALSE,FALSE,,9260,9260
+Germany,Trodelvy,2026-11,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9072,7204,11425,6334,12220,FALSE,FALSE,,9077,9077
+Germany,Trodelvy,2026-12,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9001,7172,11466,6284,12277,FALSE,FALSE,,9615,9615
+Germany,Trodelvy,2027-01,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8812,7139,10552,6232,11458,FALSE,FALSE,,9226,9226
+Germany,Trodelvy,2027-02,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8938,7105,10590,6179,11516,FALSE,FALSE,,8586,8586
+Germany,Trodelvy,2027-03,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9158,7069,11227,6123,11577,FALSE,FALSE,,9119,9119
+Germany,Trodelvy,2027-04,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8742,6743,10672,5860,11639,FALSE,FALSE,,9522,9522
+Germany,Trodelvy,2027-05,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8940,6716,10714,5814,11703,FALSE,FALSE,,9685,9685
+Germany,Trodelvy,2027-06,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8984,6688,10758,5766,11768,FALSE,FALSE,,9437,9437
+Germany,Trodelvy,2027-07,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9203,6914,10803,5881,11836,FALSE,FALSE,,10314,10314
+Germany,Trodelvy,2027-08,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9006,6872,10848,5816,11904,FALSE,FALSE,,9796,9796
+Germany,Trodelvy,2027-09,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8788,6830,10895,5751,11974,FALSE,FALSE,,9972,9972
+Germany,Trodelvy,2027-10,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9080,6787,11938,5683,12945,FALSE,FALSE,,10691,10691
+Germany,Trodelvy,2027-11,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,9206,6743,11990,5615,13020,FALSE,FALSE,,10480,10480
+Germany,Trodelvy,2027-12,"Average of Top 3 (XGBoost, Linear Regression, Theta)",,,8790,6699,12043,5546,13095,FALSE,FALSE,,11102,11102
+Italy,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,3732,,
+Italy,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,3571,,
+Italy,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,3611,,
+Italy,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,3498,,
+Italy,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,3680,,
+Italy,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,2878,,
+Italy,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,5014,,
+Italy,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,2316,,
+Italy,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,2520,,
+Italy,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,3463,,
+Italy,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,2593,,
+Italy,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,2955,,
+Italy,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,3177,,
+Italy,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,3107,,
+Italy,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,3079,,
+Italy,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,5088,,
+Italy,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,5662,,
+Italy,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,5943,,
+Italy,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,7213,,
+Italy,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,4894,,
+Italy,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,4892,,
+Italy,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,5562,,
+Italy,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,5686,,
+Italy,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,6145,,
+Italy,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,5465,5465,7080
+Italy,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,5188,5188,6992
+Italy,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,5953,5953,7602
+Italy,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,6007,7334,7334
+Italy,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,5258,7840,7840
+Italy,Trodelvy,2026-06,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5618,4185,6675,3525,7335,FALSE,FALSE,,8391,8391
+Italy,Trodelvy,2026-07,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5857,4026,7142,3201,7966,FALSE,FALSE,,9744,9744
+Italy,Trodelvy,2026-08,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5612,3798,7203,2897,8104,FALSE,FALSE,,6328,6328
+Italy,Trodelvy,2026-09,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5509,3587,7374,2585,8376,FALSE,FALSE,,6841,6841
+Italy,Trodelvy,2026-10,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5558,3428,7587,2328,8687,FALSE,FALSE,,8807,8807
+Italy,Trodelvy,2026-11,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5675,3273,7739,2091,8921,FALSE,FALSE,,8350,8350
+Italy,Trodelvy,2026-12,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5866,3122,7877,1863,9136,FALSE,FALSE,,6791,6791
+Italy,Trodelvy,2027-01,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5504,2983,8020,1650,9353,FALSE,FALSE,,8438,8438
+Italy,Trodelvy,2027-02,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5545,2853,8152,1450,9555,FALSE,FALSE,,7928,7928
+Italy,Trodelvy,2027-03,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5728,2727,8276,1259,9745,FALSE,FALSE,,8398,8398
+Italy,Trodelvy,2027-04,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5785,2607,8396,1075,9928,FALSE,FALSE,,7575,7575
+Italy,Trodelvy,2027-05,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5581,2492,8512,899,10105,FALSE,FALSE,,8545,8545
+Italy,Trodelvy,2027-06,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5613,2382,8622,730,10274,FALSE,FALSE,,8666,8666
+Italy,Trodelvy,2027-07,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5693,2275,8729,566,10438,FALSE,FALSE,,9684,9684
+Italy,Trodelvy,2027-08,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5833,2171,8833,408,10596,FALSE,FALSE,,6099,6099
+Italy,Trodelvy,2027-09,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5551,2071,8933,254,10750,FALSE,FALSE,,7640,7640
+Italy,Trodelvy,2027-10,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5545,1973,9031,105,10899,FALSE,FALSE,,8264,8264
+Italy,Trodelvy,2027-11,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5538,1878,9126,0,11044,FALSE,FALSE,,8293,8293
+Italy,Trodelvy,2027-12,"Average of Top 3 (SARIMA, Theta, LightGBM)",,,5673,1785,9218,0,11186,FALSE,FALSE,,6470,6470
+Japan,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,2343,,
+Japan,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,660,,
+Japan,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,2255,,
+Japan,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,2884,,
+Japan,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,3513,,
+Japan,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,5380,,
+Japan,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,3581,,
+Japan,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,4262,,
+Japan,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,5382,,
+Japan,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,3967,,
+Japan,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,4593,,
+Japan,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,5044,,
+Japan,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,4935,,
+Japan,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,5360,,
+Japan,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,3947,3947,4100
+Japan,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,5137,5137,4200
+Japan,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,5308,5308,4700
+Japan,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,7753,7753,5200
+Japan,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,6392,6392,5500
+Japan,Trodelvy,2026-06,Top-K Ensemble (12m),,1,6396,997,7694,508,8150,TRUE,TRUE,,6100,5500
+Japan,Trodelvy,2026-07,Top-K Ensemble (12m),,1,6517,680,4788,155,4788,TRUE,TRUE,,6200,5800
+Japan,Trodelvy,2026-08,Top-K Ensemble (12m),,1,6639,436,4788,0,4788,TRUE,TRUE,,6500,6100
+Japan,Trodelvy,2026-09,Top-K Ensemble (12m),,1,6761,254,4788,0,4788,TRUE,TRUE,,6600,6200
+Japan,Trodelvy,2026-10,Top-K Ensemble (12m),,1,6883,118,4788,0,4788,TRUE,TRUE,,6500,6300
+Japan,Trodelvy,2026-11,Top-K Ensemble (12m),,1,7005,17,4788,0,4788,TRUE,TRUE,,6400,6300
+Japan,Trodelvy,2026-12,Top-K Ensemble (12m),,1,7127,0,22303,0,28403,TRUE,TRUE,,6400,6400
+Japan,Trodelvy,2027-01,Top-K Ensemble (12m),,1,7249,0,4788,0,4788,TRUE,TRUE,,6000,6000
+Japan,Trodelvy,2027-02,Top-K Ensemble (12m),,1,7371,0,4788,0,4788,TRUE,TRUE,,5900,5900
+Japan,Trodelvy,2027-03,Top-K Ensemble (12m),,1,7493,0,4788,0,4788,TRUE,TRUE,,5900,5900
+Japan,Trodelvy,2027-04,Top-K Ensemble (12m),,1,7614,0,30020,0,39068,TRUE,TRUE,,5900,5900
+Japan,Trodelvy,2027-05,Top-K Ensemble (12m),,1,7736,0,4788,0,4788,TRUE,TRUE,,6000,6000
+Japan,Trodelvy,2027-06,Top-K Ensemble (12m),,1,7858,0,4788,0,4788,TRUE,TRUE,,6100,6100
+Japan,Trodelvy,2027-07,Top-K Ensemble (12m),,1,7980,0,4788,0,4788,TRUE,TRUE,,6500,6500
+Japan,Trodelvy,2027-08,Top-K Ensemble (12m),,1,8102,0,4788,0,4788,TRUE,TRUE,,6900,6900
+Japan,Trodelvy,2027-09,Top-K Ensemble (12m),,1,8224,0,4788,0,4788,TRUE,TRUE,,7500,7500
+Japan,Trodelvy,2027-10,Top-K Ensemble (12m),,1,8346,0,4788,0,4788,TRUE,TRUE,,8200,8200
+Japan,Trodelvy,2027-11,Top-K Ensemble (12m),,1,8468,0,4788,0,4788,TRUE,TRUE,,8900,8900
+Japan,Trodelvy,2027-12,Top-K Ensemble (12m),,1,8590,0,45545,0,60537,TRUE,TRUE,,9700,9700
+Rest of ACE,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,10411,,
+Rest of ACE,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,9503,,
+Rest of ACE,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,10035,,
+Rest of ACE,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,11764,,
+Rest of ACE,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,11655,,
+Rest of ACE,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,9580,,
+Rest of ACE,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,15586,,
+Rest of ACE,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,9363,,
+Rest of ACE,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,10466,,
+Rest of ACE,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,14098,,
+Rest of ACE,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,10912,,
+Rest of ACE,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,11222,,
+Rest of ACE,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,13244,,
+Rest of ACE,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,13069,,
+Rest of ACE,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,13097,,
+Rest of ACE,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,14962,,
+Rest of ACE,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,12832,,
+Rest of ACE,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,13055,,
+Rest of ACE,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,15527,,
+Rest of ACE,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,14038,,
+Rest of ACE,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,16900,,
+Rest of ACE,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,14583,,
+Rest of ACE,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,15941,,
+Rest of ACE,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,15534,,
+Rest of ACE,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,15749,15749,15781.72
+Rest of ACE,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,13249,13249,13951.14
+Rest of ACE,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,17447,17447,16943.71
+Rest of ACE,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,14104,8057.18,14398.9
+Rest of ACE,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,18991,16839.04,16745.15
+Rest of ACE,Trodelvy,2026-06,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,15723,11442,19190,10571,20281,FALSE,FALSE,,14015.31,14936.42
+Rest of ACE,Trodelvy,2026-07,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,17518,15186,19916,14067,20947,FALSE,FALSE,,15322.58,14169.69
+Rest of ACE,Trodelvy,2026-08,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,16187,11298,19668,10149,20787,FALSE,FALSE,,13412.6,15043.71
+Rest of ACE,Trodelvy,2026-09,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,17738,15274,19961,14033,21202,FALSE,FALSE,,14225.96,16153.07
+Rest of ACE,Trodelvy,2026-10,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,16631,11311,20229,9997,21391,FALSE,FALSE,,15990.96,16737.07
+Rest of ACE,Trodelvy,2026-11,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,17975,14726,20525,13354,21710,FALSE,FALSE,,14352.82,14776.93
+Rest of ACE,Trodelvy,2026-12,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,17059,11384,20822,9963,22032,FALSE,FALSE,,16231.29,18479.4
+Rest of ACE,Trodelvy,2027-01,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,18227,14307,21122,12846,22358,FALSE,FALSE,,14896.24,14896.24
+Rest of ACE,Trodelvy,2027-02,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,17473,11480,21424,9987,22686,FALSE,FALSE,,17541.03,17541.03
+Rest of ACE,Trodelvy,2027-03,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,18491,13977,21727,12456,23017,FALSE,FALSE,,16210.11,16210.11
+Rest of ACE,Trodelvy,2027-04,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,17876,11584,22033,10040,23350,FALSE,FALSE,,17555.92,17555.92
+Rest of ACE,Trodelvy,2027-05,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,18767,13714,22339,12151,23687,FALSE,FALSE,,16285.83,16285.83
+Rest of ACE,Trodelvy,2027-06,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,14674,6843,21278,6304,22761,FALSE,FALSE,,17153.21,17153.21
+Rest of ACE,Trodelvy,2027-07,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,19051,13502,22958,11909,24365,FALSE,FALSE,,16579.51,16579.51
+Rest of ACE,Trodelvy,2027-08,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,14722,6493,17844,5970,19448,FALSE,FALSE,,16789.64,16789.64
+Rest of ACE,Trodelvy,2027-09,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,19343,13330,23581,11716,25052,FALSE,FALSE,,15993.54,15993.54
+Rest of ACE,Trodelvy,2027-10,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,14762,6167,17999,5659,19622,FALSE,FALSE,,17259.23,17259.23
+Rest of ACE,Trodelvy,2027-11,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,15206,6013,19343,5511,20973,FALSE,FALSE,,16386.48,16386.48
+Rest of ACE,Trodelvy,2027-12,"Average of Top 3 (ARIMA, Linear Regression, Holt Linear)",,,14797,5864,18127,5369,19763,FALSE,FALSE,,19038.44,19038.44
+Rest of ICR,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,7347,,
+Rest of ICR,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,7404,,
+Rest of ICR,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,8477,,
+Rest of ICR,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,6882,,
+Rest of ICR,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,8172,,
+Rest of ICR,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,7078,,
+Rest of ICR,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,10686,,
+Rest of ICR,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,13099,,
+Rest of ICR,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,9765,,
+Rest of ICR,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,15126,,
+Rest of ICR,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,10993,,
+Rest of ICR,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,9147,,
+Rest of ICR,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,13976,,
+Rest of ICR,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,10112,,
+Rest of ICR,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,11474,,
+Rest of ICR,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,13210,,
+Rest of ICR,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,9645,,
+Rest of ICR,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,10829,,
+Rest of ICR,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,12341,,
+Rest of ICR,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,13650,,
+Rest of ICR,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,14544,,
+Rest of ICR,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,12820,,
+Rest of ICR,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,14277,,
+Rest of ICR,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,12568,,
+Rest of ICR,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,12194,12194,15066.5
+Rest of ICR,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,20050,20050,14423.5
+Rest of ICR,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,14753,14753,20593.5
+Rest of ICR,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,15933,15043.5,14215
+Rest of ICR,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,17639,17116,18438
+Rest of ICR,Trodelvy,2026-06,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,16973,13221,21397,11972,22646,FALSE,FALSE,,13098.5,15356
+Rest of ICR,Trodelvy,2026-07,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,17387,13721,21246,12189,23434,FALSE,FALSE,,14195.5,15820
+Rest of ICR,Trodelvy,2026-08,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,17801,13992,22070,12574,23944,FALSE,FALSE,,19226.5,18446
+Rest of ICR,Trodelvy,2026-09,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,5279,19619,4282,21036,FALSE,FALSE,,15803.5,16321
+Rest of ICR,Trodelvy,2026-10,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,18630,14533,23111,12805,25833,FALSE,FALSE,,15745.5,18289
+Rest of ICR,Trodelvy,2026-11,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,4387,20160,3720,21578,FALSE,FALSE,,16014.5,21351
+Rest of ICR,Trodelvy,2026-12,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,4249,20430,3668,21848,FALSE,FALSE,,14931.5,16348
+Rest of ICR,Trodelvy,2027-01,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,3926,13056,3266,13056,FALSE,FALSE,,22256.5,22256.5
+Rest of ICR,Trodelvy,2027-02,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,20286,15615,25669,13855,28804,FALSE,FALSE,,20839,20839
+Rest of ICR,Trodelvy,2027-03,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,20700,15886,26395,14099,29564,FALSE,FALSE,,20025,20025
+Rest of ICR,Trodelvy,2027-04,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,3551,13056,3079,13056,FALSE,FALSE,,20102,20102
+Rest of ICR,Trodelvy,2027-05,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,3345,13056,2675,13056,FALSE,FALSE,,21277,21277
+Rest of ICR,Trodelvy,2027-06,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,3180,13056,2620,13056,FALSE,FALSE,,17837,17837
+Rest of ICR,Trodelvy,2027-07,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,22357,16968,28791,15550,31916,FALSE,FALSE,,21820.5,21820.5
+Rest of ICR,Trodelvy,2027-08,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,22771,17239,29214,15336,33353,FALSE,FALSE,,19605.5,19605.5
+Rest of ICR,Trodelvy,2027-09,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,2848,13056,2287,13056,FALSE,FALSE,,18813.5,18813.5
+Rest of ICR,Trodelvy,2027-10,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,23600,17780,31023,16362,34066,FALSE,FALSE,,22392,22392
+Rest of ICR,Trodelvy,2027-11,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,2474,13056,1936,13056,FALSE,FALSE,,19872,19872
+Rest of ICR,Trodelvy,2027-12,"Average of Top 3 (Holt Linear, Linear Regression, Theta)",,,13056,2464,13056,1898,13056,FALSE,FALSE,,18439,18439
+Spain,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,3162,,
+Spain,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,3279,,
+Spain,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,3444,,
+Spain,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,3569,,
+Spain,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,3946,,
+Spain,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,3529,,
+Spain,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,4762,,
+Spain,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,2742,,
+Spain,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,3200,,
+Spain,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,3717,,
+Spain,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,3386,,
+Spain,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,4170,,
+Spain,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,4486,,
+Spain,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,3782,,
+Spain,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,4489,,
+Spain,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,4571,,
+Spain,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,4986,,
+Spain,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,4705,,
+Spain,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,5312,,
+Spain,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,4258,,
+Spain,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,4250,,
+Spain,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,5037,,
+Spain,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,4560,,
+Spain,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,4822,,
+Spain,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,4731,4731,4855
+Spain,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,4080,4080,4838
+Spain,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,4838,4838,4882
+Spain,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,4320,4927,4927
+Spain,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,4310,4962,4962
+Spain,Trodelvy,2026-06,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4697,3849,5115,3569,5332,FALSE,FALSE,,4965,4965
+Spain,Trodelvy,2026-07,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4556,3783,5011,3487,5244,FALSE,FALSE,,5072,5072
+Spain,Trodelvy,2026-08,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4475,3714,5011,3400,5244,FALSE,FALSE,,4799,4799
+Spain,Trodelvy,2026-09,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4495,3642,5011,3308,5244,FALSE,FALSE,,4785,4785
+Spain,Trodelvy,2026-10,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4569,3567,5058,3212,5258,FALSE,FALSE,,5222,5222
+Spain,Trodelvy,2026-11,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4474,3490,5011,3113,5287,FALSE,FALSE,,5096,5096
+Spain,Trodelvy,2026-12,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4403,3412,5011,3012,5319,FALSE,FALSE,,5130,5130
+Spain,Trodelvy,2027-01,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4512,3332,5037,2908,5352,FALSE,FALSE,,5001,5001
+Spain,Trodelvy,2027-02,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4382,3251,5011,2803,5388,FALSE,FALSE,,4983,4983
+Spain,Trodelvy,2027-03,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4390,3169,5011,2696,5425,FALSE,FALSE,,5028,5028
+Spain,Trodelvy,2027-04,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4433,3086,5011,2588,5463,FALSE,FALSE,,5026,5026
+Spain,Trodelvy,2027-05,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4460,3003,5069,2478,5503,FALSE,FALSE,,5061,5061
+Spain,Trodelvy,2027-06,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4461,2919,5118,2368,5544,FALSE,FALSE,,5064,5064
+Spain,Trodelvy,2027-07,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4319,2834,5011,2256,5585,FALSE,FALSE,,5173,5173
+Spain,Trodelvy,2027-08,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4376,2749,5023,2145,5627,FALSE,FALSE,,4895,4895
+Spain,Trodelvy,2027-09,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4485,2663,5324,2032,5670,FALSE,FALSE,,4881,4881
+Spain,Trodelvy,2027-10,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4304,2577,5055,1919,5713,FALSE,FALSE,,5274,5274
+Spain,Trodelvy,2027-11,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4266,2491,5071,1805,5757,FALSE,FALSE,,5147,5147
+Spain,Trodelvy,2027-12,"Average of Top 3 (Theta, ARIMA, XGBoost)",,,4440,2404,5321,1691,5801,FALSE,FALSE,,5181,5181
+UK,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,3481,,
+UK,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,2900,,
+UK,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,3496,,
+UK,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,2859,,
+UK,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,4069,,
+UK,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,2770,,
+UK,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,4461,,
+UK,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,2552,,
+UK,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,3222,,
+UK,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,3795,,
+UK,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,4335,,
+UK,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,3724,,
+UK,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,3029,,
+UK,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,4104,,
+UK,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,3776,,
+UK,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,3662,,
+UK,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,3815,,
+UK,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,3526,,
+UK,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,4339,,
+UK,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,3613,,
+UK,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,3264,,
+UK,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,4465,,
+UK,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,3756,,
+UK,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,3692,,
+UK,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,4524,4524,3764
+UK,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,4220,4220,3851
+UK,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,4308,4308,4052
+UK,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,4083,3897,3897
+UK,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,4323,3823,3823
+UK,Trodelvy,2026-06,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4367,3519,5164,3083,5599,FALSE,FALSE,,4018,4018
+UK,Trodelvy,2026-07,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4439,3339,5183,2858,5637,FALSE,FALSE,,4134,4134
+UK,Trodelvy,2026-08,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4496,3376,5302,2892,5689,FALSE,FALSE,,3874,3874
+UK,Trodelvy,2026-09,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4554,3360,5423,2841,5840,FALSE,FALSE,,4150,4150
+UK,Trodelvy,2026-10,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4611,3277,5547,2719,5955,FALSE,FALSE,,4169,4169
+UK,Trodelvy,2026-11,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4668,3250,5674,2674,6108,FALSE,FALSE,,4094,4094
+UK,Trodelvy,2026-12,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4726,3239,5802,2643,6263,FALSE,FALSE,,4069,4069
+UK,Trodelvy,2027-01,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4783,3205,5933,2583,6420,FALSE,FALSE,,3912,3912
+UK,Trodelvy,2027-02,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4841,3174,6064,2531,6580,FALSE,FALSE,,4089,4089
+UK,Trodelvy,2027-03,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4898,3154,6197,2492,6742,FALSE,FALSE,,4224,4224
+UK,Trodelvy,2027-04,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4956,3132,6331,2449,6905,FALSE,FALSE,,4361,4361
+UK,Trodelvy,2027-05,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,5013,3107,6466,2405,7069,FALSE,FALSE,,4132,4132
+UK,Trodelvy,2027-06,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,5070,3086,6601,2366,7234,FALSE,FALSE,,4372,4372
+UK,Trodelvy,2027-07,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,5128,3067,6737,2328,7401,FALSE,FALSE,,4438,4438
+UK,Trodelvy,2027-08,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,5185,3047,6874,2290,7568,FALSE,FALSE,,4388,4388
+UK,Trodelvy,2027-09,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4730,1648,6017,1368,6729,FALSE,FALSE,,4633,4633
+UK,Trodelvy,2027-10,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4761,1588,6096,1309,6793,FALSE,FALSE,,4591,4591
+UK,Trodelvy,2027-11,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4793,1531,6047,1252,6856,FALSE,FALSE,,4732,4732
+UK,Trodelvy,2027-12,"Average of Top 3 (RegARIMA, Theta, Linear Regression)",,,4824,1477,6093,1198,6918,FALSE,FALSE,,4632,4632
+US,Trodelvy,2024-01,Actual,,,,,,,,TRUE,TRUE,31992,,
+US,Trodelvy,2024-02,Actual,,,,,,,,TRUE,TRUE,39648,,
+US,Trodelvy,2024-03,Actual,,,,,,,,TRUE,TRUE,34248,,
+US,Trodelvy,2024-04,Actual,,,,,,,,TRUE,TRUE,33816,,
+US,Trodelvy,2024-05,Actual,,,,,,,,TRUE,TRUE,42840,,
+US,Trodelvy,2024-06,Actual,,,,,,,,TRUE,TRUE,36966,,
+US,Trodelvy,2024-07,Actual,,,,,,,,TRUE,TRUE,39312,,
+US,Trodelvy,2024-08,Actual,,,,,,,,TRUE,TRUE,38952,,
+US,Trodelvy,2024-09,Actual,,,,,,,,TRUE,TRUE,35208,,
+US,Trodelvy,2024-10,Actual,,,,,,,,TRUE,TRUE,40879,,
+US,Trodelvy,2024-11,Actual,,,,,,,,TRUE,TRUE,31631,,
+US,Trodelvy,2024-12,Actual,,,,,,,,TRUE,TRUE,48826,,
+US,Trodelvy,2025-01,Actual,,,,,,,,TRUE,TRUE,24238,,
+US,Trodelvy,2025-02,Actual,,,,,,,,TRUE,TRUE,31753,,
+US,Trodelvy,2025-03,Actual,,,,,,,,TRUE,TRUE,33646,,
+US,Trodelvy,2025-04,Actual,,,,,,,,TRUE,TRUE,38184,,
+US,Trodelvy,2025-05,Actual,,,,,,,,TRUE,TRUE,36576,,
+US,Trodelvy,2025-06,Actual,,,,,,,,TRUE,TRUE,35932,,
+US,Trodelvy,2025-07,Actual,,,,,,,,TRUE,TRUE,37664,,
+US,Trodelvy,2025-08,Actual,,,,,,,,TRUE,TRUE,31752,,
+US,Trodelvy,2025-09,Actual,,,,,,,,TRUE,TRUE,37656,,
+US,Trodelvy,2025-10,Actual,,,,,,,,TRUE,TRUE,41424,,
+US,Trodelvy,2025-11,Actual,,,,,,,,TRUE,TRUE,39000,,
+US,Trodelvy,2025-12,Actual,,,,,,,,TRUE,TRUE,40805,,
+US,Trodelvy,2026-01,Actual,,,,,,,,TRUE,TRUE,37280,37280,41055.41
+US,Trodelvy,2026-02,Actual,,,,,,,,TRUE,TRUE,37600,37600,36615.84
+US,Trodelvy,2026-03,Actual,,,,,,,,TRUE,TRUE,44784,44784.01,37668.94
+US,Trodelvy,2026-04,Actual,,,,,,,,TRUE,TRUE,49603,47892,36071.57
+US,Trodelvy,2026-05,Actual,,,,,,,,TRUE,TRUE,48783,43405,37310.47
+US,Trodelvy,2026-06,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,46006,34383,54059,30472,57063,FALSE,FALSE,,40419,35919.32
+US,Trodelvy,2026-07,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45571,34347,55292,30371,58791,FALSE,FALSE,,42166,39871.54
+US,Trodelvy,2026-08,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45368,34301,56409,30256,60341,FALSE,FALSE,,40967,33644.23
+US,Trodelvy,2026-09,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45157,34245,57445,30125,61766,FALSE,FALSE,,43042,38024.42
+US,Trodelvy,2026-10,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45065,34180,58420,29981,63098,FALSE,FALSE,,38100,34998.96
+US,Trodelvy,2026-11,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44972,34107,59346,29824,64356,FALSE,FALSE,,34145,32940.65
+US,Trodelvy,2026-12,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44941,34027,60234,29655,65555,FALSE,FALSE,,43591,36374.65
+US,Trodelvy,2027-01,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44911,33938,61089,29475,66704,FALSE,FALSE,,43508,32579.04
+US,Trodelvy,2027-02,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44914,33843,61916,29284,67811,FALSE,FALSE,,44755,40275.79
+US,Trodelvy,2027-03,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44918,33741,62719,29083,68881,FALSE,FALSE,,43886,42183.32
+US,Trodelvy,2027-04,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44938,33633,63502,28872,69919,FALSE,FALSE,,41648,40822.21
+US,Trodelvy,2027-05,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44960,33519,64266,28653,70929,FALSE,FALSE,,41240,35644.01
+US,Trodelvy,2027-06,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,44991,33400,65013,28425,71913,FALSE,FALSE,,41798,37423.54
+US,Trodelvy,2027-07,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45022,33276,65746,28190,72875,FALSE,FALSE,,45056,41191.7
+US,Trodelvy,2027-08,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45058,33147,66465,27947,73816,FALSE,FALSE,,43426,35165.73
+US,Trodelvy,2027-09,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45095,33014,67172,27698,74738,FALSE,FALSE,,45471,42897.26
+US,Trodelvy,2027-10,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45134,32876,67867,27442,75643,FALSE,FALSE,,44579,35990.01
+US,Trodelvy,2027-11,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45173,32735,68552,27180,76533,FALSE,FALSE,,40361,36363.84
+US,Trodelvy,2027-12,"Average of Top 3 (SARIMA, Linear Regression, Theta)",,,45214,32590,69228,26913,77407,FALSE,FALSE,,50955,40252.19
+US Region,Trodelvy,2024-01,Aggregate,,,,,,,,TRUE,TRUE,31992,,
+US Region,Trodelvy,2024-02,Aggregate,,,,,,,,TRUE,TRUE,39648,,
+US Region,Trodelvy,2024-03,Aggregate,,,,,,,,TRUE,TRUE,34248,,
+US Region,Trodelvy,2024-04,Aggregate,,,,,,,,TRUE,TRUE,33816,,
+US Region,Trodelvy,2024-05,Aggregate,,,,,,,,TRUE,TRUE,42840,,
+US Region,Trodelvy,2024-06,Aggregate,,,,,,,,TRUE,TRUE,36966,,
+US Region,Trodelvy,2024-07,Aggregate,,,,,,,,TRUE,TRUE,39312,,
+US Region,Trodelvy,2024-08,Aggregate,,,,,,,,TRUE,TRUE,38952,,
+US Region,Trodelvy,2024-09,Aggregate,,,,,,,,TRUE,TRUE,35208,,
+US Region,Trodelvy,2024-10,Aggregate,,,,,,,,TRUE,TRUE,40879,,
+US Region,Trodelvy,2024-11,Aggregate,,,,,,,,TRUE,TRUE,31631,,
+US Region,Trodelvy,2024-12,Aggregate,,,,,,,,TRUE,TRUE,48826,,
+US Region,Trodelvy,2025-01,Aggregate,,,,,,,,TRUE,TRUE,24238,,
+US Region,Trodelvy,2025-02,Aggregate,,,,,,,,TRUE,TRUE,31753,,
+US Region,Trodelvy,2025-03,Aggregate,,,,,,,,TRUE,TRUE,33646,,
+US Region,Trodelvy,2025-04,Aggregate,,,,,,,,TRUE,TRUE,38184,,
+US Region,Trodelvy,2025-05,Aggregate,,,,,,,,TRUE,TRUE,36576,,
+US Region,Trodelvy,2025-06,Aggregate,,,,,,,,TRUE,TRUE,35932,,
+US Region,Trodelvy,2025-07,Aggregate,,,,,,,,TRUE,TRUE,37664,,
+US Region,Trodelvy,2025-08,Aggregate,,,,,,,,TRUE,TRUE,31752,,
+US Region,Trodelvy,2025-09,Aggregate,,,,,,,,TRUE,TRUE,37656,,
+US Region,Trodelvy,2025-10,Aggregate,,,,,,,,TRUE,TRUE,41424,,
+US Region,Trodelvy,2025-11,Aggregate,,,,,,,,TRUE,TRUE,39000,,
+US Region,Trodelvy,2025-12,Aggregate,,,,,,,,TRUE,TRUE,40805,,
+US Region,Trodelvy,2026-01,Aggregate,,,,,,,,TRUE,TRUE,37280,37280,41055.41
+US Region,Trodelvy,2026-02,Aggregate,,,,,,,,TRUE,TRUE,37600,37600,36615.84
+US Region,Trodelvy,2026-03,Aggregate,,,,,,,,TRUE,TRUE,44784,44784.01,37668.94
+US Region,Trodelvy,2026-04,Aggregate,,,,,,,,TRUE,TRUE,49603,47892,36071.57
+US Region,Trodelvy,2026-05,Aggregate,,,,,,,,TRUE,TRUE,48783,43405,37310.47
+US Region,Trodelvy,2026-06,Aggregate,,,46006,36168,55844,32711,59301,TRUE,TRUE,,40419,35919.32
+US Region,Trodelvy,2026-07,Aggregate,,,45571,35099,56044,31362,59781,TRUE,TRUE,,42166,39871.54
+US Region,Trodelvy,2026-08,Aggregate,,,45368,34314,56422,30325,60411,TRUE,TRUE,,40967,33644.23
+US Region,Trodelvy,2026-09,Aggregate,,,45157,33557,56757,29336,60977,TRUE,TRUE,,43042,38024.42
+US Region,Trodelvy,2026-10,Aggregate,,,45065,32945,57184,28506,61623,TRUE,TRUE,,38100,34998.96
+US Region,Trodelvy,2026-11,Aggregate,,,44972,32353,57591,27706,62238,TRUE,TRUE,,34145,32940.65
+US Region,Trodelvy,2026-12,Aggregate,,,44941,31837,58044,26991,62891,TRUE,TRUE,,43591,36374.65
+US Region,Trodelvy,2027-01,Aggregate,,,44911,31336,58487,26297,63526,TRUE,TRUE,,43508,32579.04
+US Region,Trodelvy,2027-02,Aggregate,,,44914,30877,58950,25650,64177,TRUE,TRUE,,44755,40275.79
+US Region,Trodelvy,2027-03,Aggregate,,,44918,30429,59407,25019,64817,TRUE,TRUE,,43886,42183.32
+US Region,Trodelvy,2027-04,Aggregate,,,44938,30004,59873,24415,65462,TRUE,TRUE,,41648,40822.21
+US Region,Trodelvy,2027-05,Aggregate,,,44960,29587,60334,23822,66098,TRUE,TRUE,,41240,35644.01
+US Region,Trodelvy,2027-06,Aggregate,,,44991,29184,60797,23247,66735,TRUE,TRUE,,41798,37423.54
+US Region,Trodelvy,2027-07,Aggregate,,,45022,28788,61257,22680,67365,TRUE,TRUE,,45056,41191.7
+US Region,Trodelvy,2027-08,Aggregate,,,45058,28400,61717,22124,67993,TRUE,TRUE,,43426,35165.73
+US Region,Trodelvy,2027-09,Aggregate,,,45095,28016,62174,21575,68616,TRUE,TRUE,,45471,42897.26
+US Region,Trodelvy,2027-10,Aggregate,,,45134,27639,62630,21033,69235,TRUE,TRUE,,44579,35990.01
+US Region,Trodelvy,2027-11,Aggregate,,,45173,27265,63082,20497,69850,TRUE,TRUE,,40361,36363.84
+US Region,Trodelvy,2027-12,Aggregate,,,45214,26895,63533,19967,70461,TRUE,TRUE,,50955,40252.19
+WW Aggregate,Trodelvy,2024-01,Aggregate,,,,,,,,TRUE,TRUE,93146,,
+WW Aggregate,Trodelvy,2024-02,Aggregate,,,,,,,,TRUE,TRUE,86008,,
+WW Aggregate,Trodelvy,2024-03,Aggregate,,,,,,,,TRUE,TRUE,87268,,
+WW Aggregate,Trodelvy,2024-04,Aggregate,,,,,,,,TRUE,TRUE,84032,,
+WW Aggregate,Trodelvy,2024-05,Aggregate,,,,,,,,TRUE,TRUE,98065,,
+WW Aggregate,Trodelvy,2024-06,Aggregate,,,,,,,,TRUE,TRUE,83891,,
+WW Aggregate,Trodelvy,2024-07,Aggregate,,,,,,,,TRUE,TRUE,109089,,
+WW Aggregate,Trodelvy,2024-08,Aggregate,,,,,,,,TRUE,TRUE,87063,,
+WW Aggregate,Trodelvy,2024-09,Aggregate,,,,,,,,TRUE,TRUE,87491,,
+WW Aggregate,Trodelvy,2024-10,Aggregate,,,,,,,,TRUE,TRUE,102831,,
+WW Aggregate,Trodelvy,2024-11,Aggregate,,,,,,,,TRUE,TRUE,89974,,
+WW Aggregate,Trodelvy,2024-12,Aggregate,,,,,,,,TRUE,TRUE,106017,,
+WW Aggregate,Trodelvy,2025-01,Aggregate,,,,,,,,TRUE,TRUE,92955,,
+WW Aggregate,Trodelvy,2025-02,Aggregate,,,,,,,,TRUE,TRUE,89347,,
+WW Aggregate,Trodelvy,2025-03,Aggregate,,,,,,,,TRUE,TRUE,94536,,
+WW Aggregate,Trodelvy,2025-04,Aggregate,,,,,,,,TRUE,TRUE,117138,,
+WW Aggregate,Trodelvy,2025-05,Aggregate,,,,,,,,TRUE,TRUE,99665,,
+WW Aggregate,Trodelvy,2025-06,Aggregate,,,,,,,,TRUE,TRUE,103179,,
+WW Aggregate,Trodelvy,2025-07,Aggregate,,,,,,,,TRUE,TRUE,115325,,
+WW Aggregate,Trodelvy,2025-08,Aggregate,,,,,,,,TRUE,TRUE,98586,,
+WW Aggregate,Trodelvy,2025-09,Aggregate,,,,,,,,TRUE,TRUE,110952,,
+WW Aggregate,Trodelvy,2025-10,Aggregate,,,,,,,,TRUE,TRUE,112349,,
+WW Aggregate,Trodelvy,2025-11,Aggregate,,,,,,,,TRUE,TRUE,111742,,
+WW Aggregate,Trodelvy,2025-12,Aggregate,,,,,,,,TRUE,TRUE,115306,,
+WW Aggregate,Trodelvy,2026-01,Aggregate,,,,,,,,TRUE,TRUE,111876,111876,117180.29
+WW Aggregate,Trodelvy,2026-02,Aggregate,,,,,,,,TRUE,TRUE,112068,112068,110039.74
+WW Aggregate,Trodelvy,2026-03,Aggregate,,,,,,,,TRUE,TRUE,125258,125258.01,122605.81
+WW Aggregate,Trodelvy,2026-04,Aggregate,,,,,,,,TRUE,TRUE,122170,116901.37,113018.16
+WW Aggregate,Trodelvy,2026-05,Aggregate,,,,,,,,TRUE,TRUE,120501,116471.19,121374.77
+WW Aggregate,Trodelvy,2026-06,Aggregate,,,124525,112127,136923,108043,141008,TRUE,TRUE,,115892.98,114579.91
+WW Aggregate,Trodelvy,2026-07,Aggregate,,,127003,114723,139282,110059,143947,TRUE,TRUE,,122843.02,123487.17
+WW Aggregate,Trodelvy,2026-08,Aggregate,,,125754,112290,139218,107404,144104,TRUE,TRUE,,120140.73,116298.57
+WW Aggregate,Trodelvy,2026-09,Aggregate,,,122148,107290,137007,102357,141940,TRUE,TRUE,,120276.6,120075.63
+WW Aggregate,Trodelvy,2026-10,Aggregate,,,127134,112289,141980,106676,147593,TRUE,TRUE,,120666.49,123579.06
+WW Aggregate,Trodelvy,2026-11,Aggregate,,,123119,106717,139521,101361,144878,TRUE,TRUE,,114263.42,122219.68
+WW Aggregate,Trodelvy,2026-12,Aggregate,,,122430,101911,142950,95522,149338,TRUE,TRUE,,123740.37,123706.63
+WW Aggregate,Trodelvy,2027-01,Aggregate,,,123413,107235,139591,101360,145466,TRUE,TRUE,,130964.14,123069.18
+WW Aggregate,Trodelvy,2027-02,Aggregate,,,130190,112992,147389,106328,154053,TRUE,TRUE,,132379.03,131844.82
+WW Aggregate,Trodelvy,2027-03,Aggregate,,,132220,114719,149722,107832,156608,TRUE,TRUE,,130600.68,132898
+WW Aggregate,Trodelvy,2027-04,Aggregate,,,123977,100535,147418,92565,155389,TRUE,TRUE,,129668.99,132606.2
+WW Aggregate,Trodelvy,2027-05,Aggregate,,,125093,106670,143517,99866,150320,TRUE,TRUE,,129898.05,128643.06
+WW Aggregate,Trodelvy,2027-06,Aggregate,,,121420,101641,141199,94846,147994,TRUE,TRUE,,128403.73,129388.27
+WW Aggregate,Trodelvy,2027-07,Aggregate,,,135471,115747,155195,108050,162892,TRUE,TRUE,,137526.55,139652.25
+WW Aggregate,Trodelvy,2027-08,Aggregate,,,131892,111454,152331,103454,160331,TRUE,TRUE,,129693.93,126628.66
+WW Aggregate,Trodelvy,2027-09,Aggregate,,,126190,105665,146716,98054,154327,TRUE,TRUE,,132082.9,134541.16
+WW Aggregate,Trodelvy,2027-10,Aggregate,,,132506,110868,154144,102809,162203,TRUE,TRUE,,138786.01,135510.02
+WW Aggregate,Trodelvy,2027-11,Aggregate,,,122708,100793,144622,93082,152334,TRUE,TRUE,,130745.63,132978.47
+WW Aggregate,Trodelvy,2027-12,Aggregate,,,122441,90732,154150,79872,165010,TRUE,TRUE,,143918.83,137575.02
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
